@@ -591,9 +591,9 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/how-can-i-get-gastric-bypass-surgery" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/how-long-does-it-take-to-recover-from-bariatric-surgery" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Previous: How can I get Gastric Bypass Surgery?
+                        Previous: How Long Does It Take to Recover from Bariatric Surgery?
                     </a>
                     <a href="/blog/why-obesity-is-health-problem" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
                         Next: Why Obesity is Health Problem? {Full Guide}
