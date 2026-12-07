@@ -225,8 +225,13 @@ include __DIR__ . '/../includes/header.php';
                         </a>
                     </li>
                     <li>
+                        <a href="#final-thoughts" class="text-scod hover:text-blue-700 font-medium hover:underline flex items-center gap-2">
+                            <span class="text-gray-400">11.</span> Final Thoughts
+                        </a>
+                    </li>
+                    <li>
                         <a href="#frequently-asked-questions" class="text-scod hover:text-blue-700 font-medium hover:underline flex items-center gap-2">
-                            <span class="text-gray-400">11.</span> Frequently Asked Questions (FAQs)
+                            <span class="text-gray-400">12.</span> Frequently Asked Questions (FAQs)
                         </a>
                     </li>
                 </ul>
@@ -431,17 +436,25 @@ include __DIR__ . '/../includes/header.php';
                         However, experienced counselors encourage patients to reframe how they view this change. Loose skin is tangible evidence of pounds lost, life gained, and chronic conditions resolved. It represents the space where visceral fat once strained your heart, lungs, and liver while <a href="/blog/why-obesity-is-health-problem" class="text-scod font-semibold hover:underline">treating underlying obesity complications</a>.
                     </p>
                     <p>
-                        Focus on the non-scale victories you experience daily: climbing stairs effortlessly, playing with family, and enjoying normal blood sugar levels. When <a href="/blog/how-much-weight-loss-after-bariatric-surgery" class="text-scod font-semibold hover:underline">tracking your weight loss</a>, celebrate your renewed vitality and health first.
+                        Focus on daily non-scale victories: climbing stairs easily, playing with family, and enjoying healthy blood sugar levels. When <a href="/blog/how-much-weight-loss-after-bariatric-surgery" class="text-scod font-semibold hover:underline">tracking your weight loss</a>, celebrate your renewed vitality first.
                     </p>
                 </section>
 
                 <section id="expert-guidance-delhi" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Clinical Guidance by SCOD Clinic</h2>
                     <p>
-                        Navigating body changes after weight loss surgery is a journey that deserves experienced, compassionate guidance. At SCOD Clinic in Delhi, Dr. Arush Sabharwal and his multidisciplinary team provide patient care supporting you through every phase of metabolic transformation.
+                        At SCOD Clinic in Delhi, Dr. Arush Sabharwal and his multidisciplinary team support you through every stage of metabolic transformation—from minimally invasive surgery and nutrition counseling to exercise guidance and plastic reconstructive referrals when needed.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Sagging skin after bariatric surgery is a completely normal sign of dramatic, life-saving weight loss rather than a surgical complication. Your skin continues to retract gradually for up to 18 months as your body weight stabilizes.
                     </p>
                     <p>
-                        From pre-operative planning and minimally invasive surgery to nutritional counseling, exercise guidance, and plastic reconstructive referrals, SCOD Clinic ensures you feel supported, educated, and confident at every step of your recovery.
+                        Staying hydrated, prioritizing daily protein, building lean muscle, and practicing good skin hygiene keep you comfortable every day. Once your weight remains steady for several months, body contouring options are always available if excess folds affect your comfort or confidence.
                     </p>
                 </section>
 

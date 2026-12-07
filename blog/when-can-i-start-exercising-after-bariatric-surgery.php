@@ -225,8 +225,13 @@ include __DIR__ . '/../includes/header.php';
                         </a>
                     </li>
                     <li>
+                        <a href="#final-thoughts" class="text-scod hover:text-blue-700 font-medium hover:underline flex items-center gap-2">
+                            <span class="text-gray-400">11.</span> Final Thoughts
+                        </a>
+                    </li>
+                    <li>
                         <a href="#frequently-asked-questions" class="text-scod hover:text-blue-700 font-medium hover:underline flex items-center gap-2">
-                            <span class="text-gray-400">11.</span> Frequently Asked Questions (FAQs)
+                            <span class="text-gray-400">12.</span> Frequently Asked Questions (FAQs)
                         </a>
                     </li>
                 </ul>
@@ -443,20 +448,28 @@ include __DIR__ . '/../includes/header.php';
                     </p>
                     <ul class="list-disc pl-6 space-y-2">
                         <li>Comparing your recovery speed to others who began with different fitness levels.</li>
-                        <li>Skipping planned rest days, which are essential for muscle repair on a reduced-calorie diet.</li>
-                        <li>Relying solely on cardio while neglecting resistance training, which preserves lean muscle.</li>
-                        <li>Pushing through sharp abdominal discomfort; soreness in limbs is expected, but abdominal pain demands prompt review.</li>
-                        <li>Missing daily bariatric vitamins, which provide the iron, calcium, and B-vitamins your body needs.</li>
+                        <li>Skipping rest days, which are vital for muscle repair on a low-calorie diet.</li>
+                        <li>Doing only cardio while skipping resistance training, which preserves lean muscle.</li>
+                        <li>Pushing through sharp abdominal pain, which requires prompt medical review.</li>
+                        <li>Missing daily bariatric vitamins needed for energy and tissue recovery.</li>
                     </ul>
                 </section>
 
                 <section id="expert-guidance-delhi" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Professional Supervision and Clinical Support</h2>
                     <p>
-                        Achieving long-term health after surgery is a partnership between medical care and guided lifestyle habits. When preparing for your <a href="/blog/how-can-i-get-gastric-bypass-surgery" class="text-scod font-semibold hover:underline">gastric bypass surgery journey</a> or sleeve gastrectomy, an experienced surgical team provides personalized exercise milestones.
+                        When preparing for your <a href="/blog/how-can-i-get-gastric-bypass-surgery" class="text-scod font-semibold hover:underline">gastric bypass surgery journey</a> or sleeve gastrectomy, an experienced team provides personalized exercise milestones. At SCOD Clinic in Delhi, Dr. Arush Sabharwal and his team combine minimally invasive surgery, clinical nutrition, and fitness guidance to help you build strength safely while <a href="/blog/why-obesity-is-health-problem" class="text-scod font-semibold hover:underline">treating underlying obesity complications</a>.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Starting exercise after bariatric surgery works best when you respect your body's natural healing timeline—beginning with Day 1 walking, adding low-impact cardio around week 3, and easing into strength training after week 6 to 8.
                     </p>
                     <p>
-                        At SCOD Clinic in Delhi, Dr. Arush Sabharwal and his team combine advanced laparoscopic surgery, certified clinical nutrition, and post-operative fitness guidance to ensure you build strength safely while <a href="/blog/why-obesity-is-health-problem" class="text-scod font-semibold hover:underline">treating underlying obesity complications</a>.
+                        Consistency matters far more than intensity in year one. Pairing daily movement with hydration, adequate protein, and surgical follow-ups protects incisions and preserves lean muscle.
                     </p>
                 </section>
 

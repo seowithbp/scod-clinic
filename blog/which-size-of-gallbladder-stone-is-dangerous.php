@@ -183,6 +183,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#warning-symptoms-to-watch" class="hover:text-scod hover:underline">Warning Symptoms That Require Urgent Medical Care</a></li>
                     <li><a href="#when-surgery-is-needed" class="hover:text-scod hover:underline">When Is Gallbladder Removal Surgery Recommended?</a></li>
                     <li><a href="#expert-gallbladder-care" class="hover:text-scod hover:underline">Safe Laparoscopic Treatment at SCOD Clinic</a></li>
+                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
                     <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
                 </ol>
             </div>
@@ -319,17 +320,17 @@ include __DIR__ . '/../includes/header.php';
                         If you have silent gallstones (no pain or symptoms at all) measuring between 6 mm and 15 mm, your doctor may discuss careful observation. However, surgical removal—called laparoscopic cholecystectomy—is strongly advised in the following situations:
                     </p>
                     <ul class="list-disc list-inside space-y-2 pl-2">
-                        <li>You have had one or more episodes of gallbladder pain, bloating, or nausea after meals</li>
-                        <li>Your stones measure 20 to 30 mm (2 to 3 cm) or larger, even if they are currently painless</li>
-                        <li>You have multiple small stones under 5 mm with a history of pancreatitis or bile duct sludge</li>
-                        <li>Ultrasound reveals a thickened gallbladder wall, polyps alongside stones, or a porcelain gallbladder</li>
-                        <li>You have diabetes, as diabetic patients face higher risks of severe silent gallbladder infections</li>
+                        <li>Pain, bloating, or nausea after meals</li>
+                        <li>Stones measuring 20 to 30 mm (2 to 3 cm) or larger, even if painless</li>
+                        <li>Multiple small stones under 5 mm with pancreatitis or bile duct sludge</li>
+                        <li>Thickened gallbladder wall, polyps with stones, or a porcelain gallbladder</li>
+                        <li>Diabetes, which increases silent gallbladder infection risk</li>
                     </ul>
                     <p>
-                        Unlike kidney stones, gallstones cannot be blasted safely with shockwaves, and dissolving pills rarely work on stones larger than 5 mm. Today, patients feel reassured learning about the <a href="/blog/is-laparoscopic-surgery-safe" class="text-scod font-semibold hover:underline">safety of keyhole surgery</a>, which removes the stone-forming gallbladder through tiny incisions in under an hour.
+                        Unlike kidney stones, gallstones cannot be blasted with shockwaves, and dissolving pills rarely work on larger stones. Learning about the <a href="/blog/is-laparoscopic-surgery-safe" class="text-scod font-semibold hover:underline">safety of keyhole surgery</a> reassures patients, as tiny-incision removal takes under an hour.
                     </p>
                     <p>
-                        Recovery is fast and straightforward: most people go home within 24 hours, ease temporary bloating by <a href="/blog/how-to-get-rid-of-co2-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">managing post-operative gas pain</a>, and follow simple <a href="/blog/what-to-eat-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">post-surgery digestive diet guidelines</a> for a couple of weeks. You can also plan comfortably ahead by <a href="/blog/is-laparoscopic-surgery-covered-by-insurance" class="text-scod font-semibold hover:underline">understanding surgical insurance coverage</a> before your procedure.
+                        Most patients go home within 24 hours, ease bloating by <a href="/blog/how-to-get-rid-of-co2-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">managing post-operative gas pain</a>, follow simple <a href="/blog/what-to-eat-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">post-surgery digestive diet guidelines</a>, and check <a href="/blog/is-laparoscopic-surgery-covered-by-insurance" class="text-scod font-semibold hover:underline">understanding surgical insurance coverage</a> beforehand.
                     </p>
                 </section>
 
@@ -337,10 +338,18 @@ include __DIR__ . '/../includes/header.php';
                 <section id="expert-gallbladder-care" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Safe Laparoscopic Treatment at SCOD Clinic</h2>
                     <p>
-                        Evaluating your ultrasound report with an experienced surgeon helps you act before a silent or small stone turns into an emergency. For patients seeking <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod font-semibold hover:underline">Laparoscopic Gallbladder Surgery in Delhi</a>, SCOD Clinic offers precision minimally invasive cholecystectomy with minimal pain, tiny scars, and rapid discharge.
+                        For patients seeking <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod font-semibold hover:underline">Laparoscopic Gallbladder Surgery in Delhi</a>, SCOD Clinic offers precision keyhole cholecystectomy with minimal discomfort and fast discharge. Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our surgical team reviews stone size and bile duct health to recommend safe, personalized care.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Both very small gallstones under 5 mm and large stones over 20 mm carry serious medical risks if ignored. While tiny stones can migrate and block your bile or pancreatic duct, large stones stay trapped inside and trigger painful gallbladder inflammation over time.
                     </p>
                     <p>
-                        Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our surgical team carefully reviews stone size, bile duct health, and symptom history to recommend the safest, most personalized treatment plan for your long-term digestive wellness.
+                        Understanding your ultrasound measurements early allows you to act calmly before a silent stone turns into an emergency. Choosing timely laparoscopic gallbladder removal provides a permanent cure, minimal discomfort, and a quick return to normal meals.
                     </p>
                 </section>
 

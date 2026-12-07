@@ -182,6 +182,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#returning-to-work-and-driving" class="hover:text-scod hover:underline">Returning to Work, Driving, and Exercise</a></li>
                     <li><a href="#factors-that-affect-healing" class="hover:text-scod hover:underline">Factors That Affect How Fast You Heal</a></li>
                     <li><a href="#expert-recovery-care" class="hover:text-scod hover:underline">Guided Recovery Support at SCOD Clinic</a></li>
+                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
                     <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
                 </ol>
             </div>
@@ -311,10 +312,10 @@ include __DIR__ . '/../includes/header.php';
                         While 2 to 4 weeks for daily routines and 6 to 8 weeks for full healing is the standard timeline, several personal factors can speed up or slow down your recovery:
                     </p>
                     <ul class="list-disc list-inside space-y-2 pl-2">
-                        <li>Procedure Type: Returning to work after gastric sleeve surgery is sometimes a few days quicker than after a <a href="/blog/how-can-i-get-gastric-bypass-surgery" class="text-scod font-semibold hover:underline">gastric bypass surgical process</a>, because sleeve surgery does not involve rerouting the small intestine.</li>
-                        <li>Protein and Hydration Habits: Meeting daily protein and fluid targets directly accelerates collagen repair and reduces early dizziness or weakness.</li>
-                        <li>Smoking and Nicotine Use: Tobacco starves healing tissues of oxygen and delays recovery significantly. Strictly <a href="/blog/can-you-smoke-after-bariatric-surgery" class="text-scod font-semibold hover:underline">avoiding smoking during recovery</a> protects your staple lines from ulcers and leaks.</li>
-                        <li>Existing Medical Conditions: Well-controlled blood sugar and blood pressure before surgery support smoother, faster postoperative healing with fewer complications.</li>
+                        <li>Procedure Type: Returning to work after gastric sleeve surgery is often slightly quicker than after a <a href="/blog/how-can-i-get-gastric-bypass-surgery" class="text-scod font-semibold hover:underline">gastric bypass surgical process</a>, as sleeve surgery does not reroute the intestine.</li>
+                        <li>Protein and Hydration: Meeting daily protein and fluid goals speeds up tissue repair and reduces weakness.</li>
+                        <li>Smoking and Nicotine: Tobacco starves healing tissues of oxygen; <a href="/blog/can-you-smoke-after-bariatric-surgery" class="text-scod font-semibold hover:underline">avoiding smoking during recovery</a> protects staple lines from ulcers and leaks.</li>
+                        <li>Medical Conditions: Well-controlled blood sugar and blood pressure support smoother postoperative healing.</li>
                     </ul>
                 </section>
 
@@ -326,6 +327,17 @@ include __DIR__ . '/../includes/header.php';
                     </p>
                     <p>
                         Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our multidisciplinary team of surgeons, clinical nutritionists, and patient coordinators monitors your healing closely through every stage—from hospital discharge and liquid diet progression to long-term metabolic wellness.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Recovery from bariatric surgery is a steady, manageable journey—most patients return to desk work within 2 weeks while internal stomach healing completes smoothly over 6 to 8 weeks. Modern keyhole techniques keep hospital stays brief and postoperative discomfort mild.
+                    </p>
+                    <p>
+                        Giving your body time to heal without rushing heavy lifting or solid foods protects your new stomach for life. By following your staged diet, staying hydrated, and keeping regular follow-up visits, you set the stage for lasting weight loss and renewed energy.
                     </p>
                 </section>
 

@@ -182,6 +182,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#proven-cardiovascular-benefits" class="hover:text-scod hover:underline">Proven Long-Term Cardiovascular Benefits of Metabolic Surgery</a></li>
                     <li><a href="#postoperative-recovery-and-rehab" class="hover:text-scod hover:underline">Postoperative Recovery, Fluid Balance, and Cardiac Rehabilitation</a></li>
                     <li><a href="#expert-multidisciplinary-care" class="hover:text-scod hover:underline">The Importance of an Experienced Specialized Surgical Team</a></li>
+                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
                     <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
                 </ol>
             </div>
@@ -367,13 +368,18 @@ include __DIR__ . '/../includes/header.php';
                 <section id="expert-multidisciplinary-care" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">The Importance of an Experienced Specialized Surgical Team</h2>
                     <p>
-                        Performing bariatric surgery on patients with a documented history of heart attack requires an exceptional degree of clinical coordination, modern laparoscopic expertise, and specialized anesthetic support. Partnering with the <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Best Bariatric Surgeon in Delhi</a> ensures that every facet of your cardiovascular history is factored into your surgical roadmap.
+                        Partnering with the <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Best Bariatric Surgeon in Delhi</a> ensures every aspect of your heart history is factored into your surgical plan. At SCOD Clinic, <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a> leads a multidisciplinary team of surgeons, cardiologists, and bariatric anesthesiologists dedicated to safe cardiovascular care.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Having a heart attack does not close the door on bariatric surgery. With proper cardiac clearance after 6 to 12 months and coordinated blood thinner management, weight loss surgery can be performed safely even for patients with coronary stents.
                     </p>
                     <p>
-                        At SCOD Clinic, our clinical philosophy is rooted in individualized, patient-centered care. Renowned bariatric specialist <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a> leads a multidisciplinary team of surgeons, cardiologists, bariatric anesthesiologists, and registered clinical dietitians dedicated to delivering the highest standards of safety.
-                    </p>
-                    <p>
-                        From initial risk stratification and preoperative stent verification to minimally invasive surgical execution and lifelong cardiovascular follow-up, SCOD Clinic provides the advanced infrastructure necessary to make life-saving weight loss surgery a smooth and secure reality for cardiac patients.
+                        Beyond shedding excess weight, metabolic surgery relieves strain on the heart muscle, improves blood pressure and diabetes, and significantly lowers the risk of future cardiac events—helping you protect your heart for years to come.
                     </p>
                 </section>
 

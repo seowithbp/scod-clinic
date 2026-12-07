@@ -182,6 +182,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#red-flag-symptoms" class="hover:text-scod hover:underline">Red-Flag Symptoms That Require Immediate Emergency Care</a></li>
                     <li><a href="#planned-vs-emergency-repair" class="hover:text-scod hover:underline">Why Planned Laparoscopic Repair Is Safer Than Emergency Surgery</a></li>
                     <li><a href="#expert-hernia-care" class="hover:text-scod hover:underline">Safe Laparoscopic Hernia Care at SCOD Clinic</a></li>
+                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
                     <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
                 </ol>
             </div>
@@ -310,6 +311,17 @@ include __DIR__ . '/../includes/header.php';
                     </p>
                     <p>
                         Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our surgical team evaluates inguinal, umbilical, ventral, and incisional hernias carefully to recommend the safest, most durable repair tailored to your health and lifestyle.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Leaving a hernia untreated never allows the muscle opening to heal—instead, it gives the bulge time to grow larger and risk sudden incarceration or strangulation. Even a small, painless lump can gradually trap tissue or a loop of intestine during everyday coughing, straining, or lifting.
+                    </p>
+                    <p>
+                        Choosing planned laparoscopic hernia repair early keeps surgery simple, comfortable, and far safer than waiting for an unexpected emergency operation. If you notice a persistent bulge in your groin, navel, or along a previous surgical scar, scheduling a timely evaluation protects your digestive health and gets you back to normal life quickly.
                     </p>
                 </section>
 
@@ -444,9 +456,9 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/index.php" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/can-i-smoke-after-gallbladder-surgery" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Back to All Blogs
+                        Previous: Can I Smoke After Gallbladder Surgery? {Complete Guide}
                     </a>
                     <a href="/blog/which-size-of-gallbladder-stone-is-dangerous" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
                         Next: Which Size of Gallbladder Stone Is Dangerous? {Simple Guide}

@@ -183,6 +183,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#recommended-timeline-for-cessation" class="hover:text-scod hover:underline">Required Timeline for Smoking Cessation Before and After Surgery</a></li>
                     <li><a href="#practical-strategies-to-quit-smoking" class="hover:text-scod hover:underline">Effective Medical Strategies to Quit Smoking Permanently</a></li>
                     <li><a href="#expert-guidance-at-scod-clinic" class="hover:text-scod hover:underline">Compassionate Surgical Guidance at SCOD Clinic</a></li>
+                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
                     <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
                 </ol>
             </div>
@@ -345,13 +346,18 @@ include __DIR__ . '/../includes/header.php';
                 <section id="expert-guidance-at-scod-clinic" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Compassionate Surgical Guidance at SCOD Clinic</h2>
                     <p>
-                        Achieving sustainable weight loss and metabolic freedom requires expert surgical skill combined with comprehensive patient support. For patients seeking <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Top Bariatric Surgery in Delhi</a>, SCOD Clinic provides a compassionate, evidence-based environment dedicated to your overall health and safety.
+                        For patients seeking <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Top Bariatric Surgery in Delhi</a>, SCOD Clinic provides a supportive environment dedicated to your safety. Under <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our multidisciplinary team guides you through smoking cessation, minimally invasive surgery, and lifelong nutritional follow-up.
+                    </p>
+                </section>
+
+                <!-- Final Thoughts -->
+                <section id="final-thoughts" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
+                    <p>
+                        Avoiding cigarettes, vapes, and all nicotine products is one of the most important ways to protect your healing stomach after bariatric surgery. Even occasional smoking restricts blood flow and dramatically increases the risk of painful marginal ulcers and staple line leaks.
                     </p>
                     <p>
-                        Under the leadership of renowned bariatric and metabolic specialist <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our multidisciplinary medical team guides patients through personalized smoking cessation counseling, advanced minimally invasive surgery, and lifelong nutritional support.
-                    </p>
-                    <p>
-                        By eliminating nicotine and embracing guided lifestyle changes, you give your body the best possible foundation to heal smoothly, lose weight sustainably, and enjoy an active, healthier life free from preventable surgical complications.
+                        Quitting at least 6 to 8 weeks before your operation—and staying completely smoke-free afterward—gives your body the oxygen and healing strength it needs for a safe recovery and lasting metabolic health.
                     </p>
                 </section>
 
