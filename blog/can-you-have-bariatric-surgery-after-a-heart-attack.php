@@ -1,8 +1,8 @@
 <?php
 $path_prefix = '../';
 $is_home = false;
-$page_title = 'Can You Have Bariatric Surgery After a Heart Attack? {2026 Guide}';
-$meta_title = 'Can You Have Bariatric Surgery After a Heart Attack? {2026 Guide}';
+$page_title = 'Can You have Bariatric Surgery after a Heart attack?';
+$meta_title = 'Can You have Bariatric Surgery after a Heart attack?';
 $meta_description = 'Can you have bariatric surgery after a heart attack? Learn about waiting timelines, cardiac clearance, surgical safety, medication management, and heart health benefits by Dr. Arush Sabharwal.';
 $canonical_url = 'https://scodclinic.com/blog/can-you-have-bariatric-surgery-after-a-heart-attack';
 $meta_robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
@@ -92,7 +92,7 @@ include __DIR__ . '/../includes/header.php';
         "@type": "WebPage",
         "@id": "https://scodclinic.com/blog/can-you-have-bariatric-surgery-after-a-heart-attack"
       },
-      "headline": "Can You Have Bariatric Surgery After a Heart Attack? {2026 Guide}",
+      "headline": "Can You have Bariatric Surgery after a Heart attack?",
       "description": "Can you have bariatric surgery after a heart attack? Learn about waiting timelines, cardiac clearance, surgical safety, medication management, and heart health benefits by Dr. Arush Sabharwal.",
       "image": "https://scodclinic.com/blog/media/images/can-you-have-bariatric-surgery-after-a-heart-attack.jpg",
       "author": {
@@ -108,8 +108,8 @@ include __DIR__ . '/../includes/header.php';
           "url": "https://scodclinic.com/assets/scod/favicon/scod-favicon.PNG"
         }
       },
-      "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15"
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09"
     }
     </script>
 
@@ -132,7 +132,7 @@ include __DIR__ . '/../includes/header.php';
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2">
                         <i data-feather="calendar" class="w-4 h-4"></i>
-                        15 November, 2026
+                        9 December, 2026
                     </span>
                     <span class="flex items-center gap-2">
                         <i data-feather="user" class="w-4 h-4"></i>
@@ -150,7 +150,7 @@ include __DIR__ . '/../includes/header.php';
 
             <!-- Featured Image -->
             <figure class="mb-10">
-                <img src="/blog/media/images/can-you-have-bariatric-surgery-after-a-heart-attack.jpg" alt="Can You Have Bariatric Surgery After a Heart Attack? {2026 Guide}" class="w-full rounded-2xl shadow-lg border border-gray-100">
+                <img src="/blog/media/images/can-you-have-bariatric-surgery-after-a-heart-attack.jpg" alt="Can You have Bariatric Surgery after a Heart attack?" class="w-full rounded-2xl shadow-lg border border-gray-100">
                 <figcaption class="text-xs text-gray-500 mt-2 text-center italic">
                     <span class="font-semibold text-gray-600">[Clinical Insight]</span> Exploring surgical safety, cardiac clearance guidelines, and long-term cardiovascular benefits of weight loss surgery following a heart attack.
                 </figcaption>
@@ -368,7 +368,7 @@ include __DIR__ . '/../includes/header.php';
                 <section id="expert-multidisciplinary-care" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">The Importance of an Experienced Specialized Surgical Team</h2>
                     <p>
-                        Partnering with the <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Best Bariatric Surgeon in Delhi</a> ensures every aspect of your heart history is factored into your surgical plan. At SCOD Clinic, <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a> leads a multidisciplinary team of surgeons, cardiologists, and bariatric anesthesiologists dedicated to safe cardiovascular care.
+                        Choosing <a href="https://scodclinic.com/services/bariatric-surgery" class="text-scod font-semibold hover:underline">Bariatric Surgery in Delhi NCR</a> ensures every aspect of your heart history is factored into your surgical plan. At SCOD Clinic, <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a> leads a multidisciplinary team of surgeons, cardiologists, and bariatric anesthesiologists dedicated to safe cardiovascular care.
                     </p>
                 </section>
 
@@ -514,12 +514,12 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/is-sagging-skin-after-bariatric-surgery-normal" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/index.php" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Previous: Is Sagging Skin After Bariatric Surgery Normal?
+                        Back to All Blogs
                     </a>
-                    <a href="/blog/can-you-smoke-after-bariatric-surgery" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
-                        Next: Can You Smoke After Bariatric Surgery?
+                    <a href="/blog/how-long-does-appendix-surgery-take" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
+                        Next: How long Does Appendix Surgery take?
                         <i data-feather="arrow-right" class="w-4 h-4"></i>
                     </a>
                 </nav>
