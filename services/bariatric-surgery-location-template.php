@@ -181,8 +181,8 @@ include __DIR__ . '/../includes/header.php';
                         <div class="h-px w-10 bg-scod"></div><span
                             class="uppercase tracking-widest text-sm font-bold text-scod">Overview</span>
                     </div>
-                    <h2 class="text-4xl font-bold text-gray-900 mb-6 leading-tight">Understanding <br><span
-                            class="text-scod">Bariatric Surgery</span></h2>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6 leading-tight">What is <br><span
+                            class="text-scod">Bariatric Surgery?</span></h2>
                     <p class="text-lg text-gray-600 mb-6 leading-relaxed">Bariatric surgery, often referred to as weight loss surgery, involves making changes to your digestive system to help you lose weight. It is not just about reducing the size of the stomach; it involves complex metabolic changes that affect hunger hormones and insulin sensitivity. Bariatric Surgery in <?php echo htmlspecialchars($location); ?> has become an advanced and widely available treatment option for people struggling with severe obesity and related health conditions.</p>
                     <p class="text-lg text-gray-600 mb-8 leading-relaxed">These procedures are performed when diet and exercise haven't worked or when you have serious health problems because of your weight. At SCOD, we view surgery as a powerful tool that, when combined with lifestyle changes, offers the best chance for long-term weight management and disease resolution.</p>
                     <div class="flex items-center space-x-8 text-gray-800 font-medium">
@@ -304,29 +304,50 @@ include __DIR__ . '/../includes/header.php';
             </div>
         </div>
     </section>
-    <!-- SURGICAL OPTIONS TABS -->
+    <!-- SURGICAL OPTIONS BOXES -->
     <section class="py-12 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
                 <span class="uppercase tracking-widest text-sm font-bold text-scod">Our Expertise</span>
-                <h2 class="text-4xl font-bold text-gray-900 mt-2">Surgical Options</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Surgical Options for Bariatric Surgery in <span class="text-scod"><?php echo htmlspecialchars($location); ?></span></h2>
             </div>
-            <div class="flex flex-wrap justify-center gap-4 mb-10">
-                <button
-                    class="procedure-tab px-8 py-4 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-sm border-2 bg-scod text-white border-scod shadow-lg scale-105"
-                    data-tab="sleeve">Gastric Sleeve</button>
-                <button
-                    class="procedure-tab px-8 py-4 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-sm border-2 bg-white text-gray-600 border-gray-100 hover:border-scod hover:text-scod"
-                    data-tab="rygb">Gastric Bypass</button>
-                <button
-                    class="procedure-tab px-8 py-4 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-sm border-2 bg-white text-gray-600 border-gray-100 hover:border-scod hover:text-scod"
-                    data-tab="mgb">Mini Gastric Bypass</button>
-                <button
-                    class="procedure-tab px-8 py-4 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-sm border-2 bg-white text-gray-600 border-gray-100 hover:border-scod hover:text-scod"
-                    data-tab="revision">Revisional</button>
-            </div>
-            <div class="min-h-[500px]" id="procedure-content-container">
-                <!-- Populated by JS -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <button type="button"
+                    class="procedure-tab text-left rounded-2xl p-6 transition-all duration-300 border-2 bg-blue-50/40 border-scod shadow-lg ring-2 ring-scod/20 flex flex-col justify-between h-full"
+                    data-tab="sleeve">
+                    <div>
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-scod bg-blue-100 px-3 py-1 rounded-full mb-3">Restrictive Gold Standard</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Gastric Sleeve (LSG)</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Removes ~80% of the stomach to limit portion size and suppress hunger hormones naturally.</p>
+                    </div>
+                </button>
+                <button type="button"
+                    class="procedure-tab text-left rounded-2xl p-6 transition-all duration-300 border-2 bg-white border-gray-200 hover:border-scod hover:shadow-md flex flex-col justify-between h-full"
+                    data-tab="rygb">
+                    <div>
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-scod bg-blue-50 px-3 py-1 rounded-full mb-3">Metabolic Gold Standard</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Gastric Bypass (RYGB)</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Creates a small stomach pouch and reroutes the intestine for strong diabetes and reflux control.</p>
+                    </div>
+                </button>
+                <button type="button"
+                    class="procedure-tab text-left rounded-2xl p-6 transition-all duration-300 border-2 bg-white border-gray-200 hover:border-scod hover:shadow-md flex flex-col justify-between h-full"
+                    data-tab="mgb">
+                    <div>
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-scod bg-blue-50 px-3 py-1 rounded-full mb-3">Single Anastomosis</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Mini Gastric Bypass</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Streamlined bypass with shorter operating time and high long-term weight loss efficacy.</p>
+                    </div>
+                </button>
+                <button type="button"
+                    class="procedure-tab text-left rounded-2xl p-6 transition-all duration-300 border-2 bg-white border-gray-200 hover:border-scod hover:shadow-md flex flex-col justify-between h-full"
+                    data-tab="revision">
+                    <div>
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-scod bg-blue-50 px-3 py-1 rounded-full mb-3">Corrective Care</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Revisional Surgery</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Restorative procedures to address weight regain or complications after an earlier bariatric surgery.</p>
+                    </div>
+                </button>
             </div>
         </div>
     </section>
@@ -357,49 +378,6 @@ include __DIR__ . '/../includes/header.php';
                     <a href="<?php echo $path_prefix; ?>about.php"
                         class="inline-flex items-center space-x-2 bg-scod text-white px-8 py-4 rounded-full font-bold hover:bg-blue-700 transition-all shadow-lg"><span>View
                             Full Profile</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- DIABETES REMISSION -->
-    <section class="py-12 bg-scod text-white relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="observe-animate" data-animation="fade-in-left">
-                    <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight text-white">Type 2 Diabetes <br><span
-                            class="text-emerald-300">Remission</span></h2>
-                    <p class="text-xl text-blue-100 mb-8 leading-relaxed">Metabolic surgery is currently the most
-                        effective treatment for Type 2 Diabetes. Unlike medication which manages symptoms, surgery
-                        targets the root metabolic cause.</p>
-                    <div class="grid grid-cols-2 gap-8 mb-8">
-                        <div>
-                            <div class="text-4xl font-bold text-white mb-1">85%</div>
-                            <div class="text-blue-200 text-sm font-medium">Patients achieve remission</div>
-                        </div>
-                        <div>
-                            <div class="text-4xl font-bold text-white mb-1">&lt;7.0</div>
-                            <div class="text-blue-200 text-sm font-medium">Target HbA1c Levels</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 observe-animate"
-                    data-animation="scale-in">
-                    <h3 class="text-2xl font-bold mb-4 text-white">Why it works?</h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start"><span
-                                class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center mr-4 flex-shrink-0 font-bold">1</span>
-                            <p class="text-blue-50">Caloric restriction leads to immediate blood sugar reduction.</p>
-                        </li>
-                        <li class="flex items-start"><span
-                                class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center mr-4 flex-shrink-0 font-bold">2</span>
-                            <p class="text-blue-50">Gut hormone changes (GLP-1 increase) enhance insulin production.</p>
-                        </li>
-                        <li class="flex items-start"><span
-                                class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center mr-4 flex-shrink-0 font-bold">3</span>
-                            <p class="text-blue-50">Weight loss reduces insulin resistance long-term.</p>
-                        </li>
-                    </ul>
                 </div>
             </div>
         </div>
@@ -460,98 +438,335 @@ include __DIR__ . '/../includes/header.php';
             </div>
         </div>
     </section>
-    <!-- MEDICAL AWARENESS (Slider) -->
-    <section class="py-12 bg-white overflow-hidden" id="awareness-section">
+
+    <!-- Getting to SCOD Clinic -->
+    <?php
+    $travel_guidance = [
+        'adarsh-nagar' => [
+            'drive' => 'Take Ring Road / Outer Ring Road via Dhaula Kuan and Rao Tula Ram Marg, ~40–45 mins (23 km) to Block D, Vasant Vihar.',
+            'metro' => 'Yellow Line from Adarsh Nagar to Hauz Khas, interchange to Magenta Line directly to Vasant Vihar Metro Station, followed by a 5-min auto ride.'
+        ],
+        'badarpur' => [
+            'drive' => 'Take Outer Ring Road via Kalkaji, Nehru Place, and IIT Flyover toward Munirka Marg, ~35–40 mins (19 km) to Vasant Vihar.',
+            'metro' => 'Violet Line from Badarpur Border to Kalkaji Mandir, interchange to Magenta Line directly to Vasant Vihar Metro Station, then a 5-min cab/auto.'
+        ],
+        'bawana' => [
+            'drive' => 'Take UER-II / Outer Ring Road via Peeragarhi and Dhaula Kuan onto Rao Tula Ram Marg, ~55–65 mins (34 km) to Vasant Vihar.',
+            'metro' => 'Yellow Line from Samaypur Badli to Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station, followed by a 5-min auto ride.'
+        ],
+        'bijwasan' => [
+            'drive' => 'Take Najafgarh–Bijwasan Road via NH-48 (Delhi–Gurugram Expressway) and Mahipalpur, ~20–25 mins (11 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Magenta Line from Terminal 1 IGI Airport / Palam directly to Vasant Vihar Metro Station, followed by a 5-minute cab or auto ride.'
+        ],
+        'burari' => [
+            'drive' => 'Take Outer Ring Road / Ring Road south via Majnu Ka Tila, ISBT, and Dhaula Kuan, ~45–55 mins (26 km) to Block D, Vasant Vihar.',
+            'metro' => 'Pink Line / Yellow Line via Azadpur and Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station, then a 5-min auto ride.'
+        ],
+        'chandni-chowk' => [
+            'drive' => 'Take Netaji Subhash Marg via India Gate, Teen Murti Marg, and Shanti Path to Rao Tula Ram Marg, ~30–35 mins (14 km) to Vasant Vihar.',
+            'metro' => 'Yellow Line from Chandni Chowk to Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station, followed by a 5-min auto ride.'
+        ],
+        'chhatarpur' => [
+            'drive' => 'Take Mehrauli–Mahipalpur Road or Aurobindo Marg via Andheria Mod and Nelson Mandela Marg, ~20–25 mins (9.5 km) to Paschimi Marg.',
+            'metro' => 'Yellow Line from Chhatarpur to Hauz Khas (2 stops), interchange to Magenta Line to Vasant Vihar Metro Station, then a 5-min cab or auto.'
+        ],
+        'deoli' => [
+            'drive' => 'Take MB Road and Outer Ring Road via Saket, IIT Flyover, and Munirka, ~25–30 mins (12 km) to Block D, Vasant Vihar.',
+            'metro' => 'Yellow Line from Saket to Hauz Khas (1 stop), interchange to Magenta Line directly to Vasant Vihar Metro Station, then a 5-min auto.'
+        ],
+        'dwarka' => [
+            'drive' => 'Take Dwarka Road / UER-II to NH-48 via Mahipalpur and Rao Tula Ram Marg, ~25–30 mins (14 km) to our Vasant Vihar clinic.',
+            'metro' => 'Direct Magenta Line from Janakpuri West / Dabri Mor / Palam straight to Vasant Vihar Metro Station, followed by a 5-minute auto or cab.'
+        ],
+        'gandhi-nagar' => [
+            'drive' => 'Take Ring Road via ITO, Sarai Kale Khan, AIIMS, and Bhikaji Cama Place, ~35–40 mins (18 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Pink Line from East Azad Nagar / Krishna Nagar to South Extension, or Blue/Yellow Line via Hauz Khas to Vasant Vihar Metro Station.'
+        ],
+        'gokal-puri' => [
+            'drive' => 'Take Wazirabad Road and Ring Road via Sarai Kale Khan, AIIMS, and Moti Bagh, ~45–55 mins (25 km) to Block D, Vasant Vihar.',
+            'metro' => 'Pink Line from Gokulpuri to Durgabai Deshmukh South Campus or Hauz Khas interchange onto Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'janakpuri' => [
+            'drive' => 'Take Pankha Road / Jail Road to Ring Road via Dhaula Kuan and Moti Bagh, ~25–30 mins (13.5 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Direct Magenta Line from Janakpuri West / Janakpuri East straight to Vasant Vihar Metro Station (no interchanges), then a 5-min auto.'
+        ],
+        'jangpura' => [
+            'drive' => 'Take Lala Lajpat Rai Marg and Ring Road via AIIMS and Bhikaji Cama Place, ~20–25 mins (10.5 km) to Block D, Vasant Vihar.',
+            'metro' => 'Violet Line from Jangpura to Kalkaji Mandir, interchange to Magenta Line to Vasant Vihar Metro Station, followed by a 5-min cab/auto.'
+        ],
+        'kalkaji' => [
+            'drive' => 'Take Outer Ring Road via Nehru Place, Chirag Delhi, IIT Flyover, and Munirka, ~22–28 mins (11.5 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Direct Magenta Line from Kalkaji Mandir straight to Vasant Vihar Metro Station (5 stops), followed by a 5-minute cab or auto ride.'
+        ],
+        'karawal-nagar' => [
+            'drive' => 'Take Karawal Nagar Road to Ring Road via ISBT, AIIMS, and Dhaula Kuan, ~50–60 mins (29 km) to Block D, Vasant Vihar.',
+            'metro' => 'Pink Line from Shiv Vihar / Johri Enclave to Hauz Khas / South Campus, then Magenta Line to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'karol-bagh' => [
+            'drive' => 'Take Ridge Road / Sardar Patel Marg via Dhaula Kuan and Rao Tula Ram Marg, ~25–30 mins (12.5 km) to Block D, Vasant Vihar.',
+            'metro' => 'Blue Line from Karol Bagh to Janakpuri West or Rajiv Chowk (Yellow Line to Hauz Khas), then Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'kirari' => [
+            'drive' => 'Take Rohtak Road / Outer Ring Road via Peeragarhi, Maya Puri, and Dhaula Kuan, ~45–55 mins (26 km) to Vasant Vihar.',
+            'metro' => 'Green Line from Nangloi / Peeragarhi to Punjabi Bagh West, then Pink/Magenta Line to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'malviya-nagar' => [
+            'drive' => 'Take Outer Ring Road via Panchsheel, IIT Flyover, and Munirka, ~15–18 mins (7.5 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Yellow Line from Malviya Nagar to Hauz Khas (1 stop), interchange to Magenta Line directly to Vasant Vihar Metro Station (3 stops).'
+        ],
+        'matiala' => [
+            'drive' => 'Take Dwarka Sector 1–9 Road to NH-48 via Mahipalpur and Rao Tula Ram Marg, ~30–35 mins (16 km) to Block D, Vasant Vihar.',
+            'metro' => 'Blue Line from Dwarka Mor to Janakpuri West, interchange to Magenta Line directly to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'mehrauli' => [
+            'drive' => 'Take Mehrauli–Mahipalpur Road via Vasant Kunj and Nelson Mandela Marg, ~15–20 mins (7.8 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Yellow Line from Qutab Minar / Chhatarpur to Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station (5-min cab/auto).'
+        ],
+        'model-town' => [
+            'drive' => 'Take Ring Road via Azadpur, Punjabi Bagh, and Dhaula Kuan onto Rao Tula Ram Marg, ~35–45 mins (20 km) to Vasant Vihar.',
+            'metro' => 'Yellow Line from Model Town to Hauz Khas, interchange to Magenta Line directly to Vasant Vihar Metro Station, then a 5-min auto.'
+        ],
+        'mundka' => [
+            'drive' => 'Take NH-9 and Outer Ring Road via Peeragarhi and Dhaula Kuan, ~45–55 mins (27 km) to Block D, Vasant Vihar.',
+            'metro' => 'Green Line from Mundka to Punjabi Bagh West, interchange via Pink Line / Janakpuri West to Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'najafgarh' => [
+            'drive' => 'Take Najafgarh–Kapashera Road or Dwarka Expressway via Mahipalpur and NH-48, ~35–45 mins (21 km) to Vasant Vihar.',
+            'metro' => 'Grey Line from Najafgarh to Dwarka, Blue Line to Janakpuri West, then direct Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'nangloi-jat' => [
+            'drive' => 'Take Outer Ring Road via Peeragarhi, Janakpuri, and Dhaula Kuan onto Rao Tula Ram Marg, ~40–45 mins (22 km) to Vasant Vihar.',
+            'metro' => 'Green Line from Nangloi to Peeragarhi / Punjabi Bagh West, then connect to Magenta Line directly to Vasant Vihar Metro Station.'
+        ],
+        'narela' => [
+            'drive' => 'Take NH-44 (GT Karnal Road) and Outer Ring Road via Azadpur and Dhaula Kuan, ~55–65 mins (36 km) to Vasant Vihar.',
+            'metro' => 'Yellow Line from Samaypur Badli / Jahangirpuri to Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'patel-nagar' => [
+            'drive' => 'Take Patel Road and Ring Road via Naraina and Dhaula Kuan onto Rao Tula Ram Marg, ~22–28 mins (11.5 km) to Vasant Vihar.',
+            'metro' => 'Blue Line from Patel Nagar to Janakpuri West (or Rajiv Chowk to Hauz Khas), then Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'patparganj' => [
+            'drive' => 'Take NH-24 and Ring Road via Sarai Kale Khan, AIIMS, and Bhikaji Cama Place, ~35–40 mins (19 km) to Block D, Vasant Vihar.',
+            'metro' => 'Pink Line from IP Extension / Mandawali to South Extension / Durgabai Deshmukh South Campus, followed by a 10-min cab to Vasant Vihar.'
+        ],
+        'rajouri-garden' => [
+            'drive' => 'Take Ring Road south via Mayapuri, Naraina, and Dhaula Kuan onto Rao Tula Ram Marg, ~22–28 mins (12.5 km) to Vasant Vihar.',
+            'metro' => 'Pink Line from Rajouri Garden to Durgabai Deshmukh South Campus (or Blue Line to Janakpuri West + Magenta Line to Vasant Vihar).'
+        ],
+        'rohini' => [
+            'drive' => 'Take Outer Ring Road via Peeragarhi, Dhaula Kuan, and Rao Tula Ram Marg, ~40–45 mins (23 km) to Block D, Vasant Vihar.',
+            'metro' => 'Red Line from Rohini West / Rithala to Netaji Subhash Place, Pink Line to South Campus, or Yellow/Magenta Line to Vasant Vihar.'
+        ],
+        'sadar-bazar' => [
+            'drive' => 'Take Desh Bandhu Gupta Road and Sardar Patel Marg via Dhaula Kuan, ~28–35 mins (13.5 km) to Paschimi Marg, Vasant Vihar.',
+            'metro' => 'Yellow Line from New Delhi / Chawri Bazar to Hauz Khas, interchange to Magenta Line to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'shahdara' => [
+            'drive' => 'Take GT Road and Ring Road via ITO, AIIMS, and Bhikaji Cama Place, ~40–45 mins (22 km) to Block D, Vasant Vihar.',
+            'metro' => 'Red Line from Shahdara to Kashmere Gate, Yellow Line to Hauz Khas, then Magenta Line directly to Vasant Vihar Metro Station.'
+        ],
+        'shakur-basti' => [
+            'drive' => 'Take Ring Road via Punjabi Bagh, Rajouri Garden, and Dhaula Kuan, ~30–35 mins (17 km) to Block D, Vasant Vihar.',
+            'metro' => 'Green Line from Shakurpur / Punjabi Bagh to Janakpuri West via Rajouri Garden, then Magenta Line directly to Vasant Vihar Metro Station.'
+        ],
+        'shalimar-bagh' => [
+            'drive' => 'Take Ring Road south via Netaji Subhash Place, Punjabi Bagh, and Dhaula Kuan, ~35–40 mins (19.5 km) to Vasant Vihar.',
+            'metro' => 'Pink Line from Shalimar Bagh directly to Durgabai Deshmukh South Campus, followed by an 8–10 minute cab or auto to Vasant Vihar.'
+        ],
+        'vikaspuri' => [
+            'drive' => 'Take Outer Ring Road / Jail Road via Janakpuri and Dhaula Kuan onto Rao Tula Ram Marg, ~28–35 mins (16 km) to Vasant Vihar.',
+            'metro' => 'Blue Line from Tilak Nagar / Janakpuri West, interchange to Magenta Line directly to Vasant Vihar Metro Station (5-min auto).'
+        ],
+        'vishwas-nagar' => [
+            'drive' => 'Take Vikas Marg and Ring Road via Sarai Kale Khan, AIIMS, and Bhikaji Cama Place, ~35–42 mins (20 km) to Vasant Vihar.',
+            'metro' => 'Pink Line from Karkardooma Court to South Extension / South Campus, or Blue/Magenta Line to Vasant Vihar Metro Station.'
+        ],
+        'yamuna-vihar' => [
+            'drive' => 'Take Wazirabad Road and Ring Road via ISBT, AIIMS, and Moti Bagh, ~45–50 mins (24 km) to Block D, Vasant Vihar.',
+            'metro' => 'Pink Line from Maujpur–Babarpur / Jafrabad to Durgabai Deshmukh South Campus, followed by an 8–10 minute cab or auto to Vasant Vihar.'
+        ]
+    ];
+    $default_route = [
+        'drive' => 'Easy road access via Ring Road, Outer Ring Road, or NH-48 to Rao Tula Ram Marg and Paschimi Marg, Block D, Vasant Vihar.',
+        'metro' => 'Magenta Line directly to Vasant Vihar Metro Station (Gate 2) or Munirka Metro Station, followed by a quick 5-minute cab or auto ride.'
+    ];
+    $route_info = isset($travel_guidance[$slug]) ? $travel_guidance[$slug] : $default_route;
+    ?>
+    <section class="py-16 bg-[#fdfaf5] border-t border-gray-100" id="getting-to-clinic">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-6">
-                <div class="text-left">
-                    <span class="uppercase tracking-widest text-sm font-bold text-scod">Expert Insights</span>
-                    <h2 class="text-4xl font-bold text-gray-900 mt-2">Medical <span class="text-scod">Awareness</span>
-                    </h2>
-                    <p class="text-gray-600 mt-4 max-w-2xl">Empowering you with knowledge. Watch Dr. Arush Sabharwal
-                        explain complex medical topics in simple terms.</p>
-                </div>
-                <div class="flex flex-col items-end gap-4">
-                    <div class="flex items-center gap-3">
-                        <button id="awareness-prev-btn"
-                            class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-scod hover:text-white hover:border-scod transition-all duration-300 shadow-sm bg-white"><i
-                                data-feather="chevron-left" class="w-5 h-5"></i></button>
-                        <button id="awareness-next-btn"
-                            class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-scod hover:text-white hover:border-scod transition-all duration-300 shadow-sm bg-white"><i
-                                data-feather="chevron-right" class="w-5 h-5"></i></button>
+            <div class="max-w-3xl">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">
+                    Getting to SCOD Clinic from <span class="text-scod"><?php echo htmlspecialchars($location); ?></span>
+                </h2>
+                <p class="text-gray-600 mt-3 text-base md:text-lg leading-relaxed">
+                    SCOD Clinic is located at 87, Paschimi Marg, Block D, Vasant Vihar, New Delhi – 110057. Travel guidance for your consultation and procedure day:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <!-- Card 1: Driving Route & Real Distance -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-scod flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 17h14v-5l-2-5H7L5 12v5z" />
+                                <circle cx="7.5" cy="17.5" r="1.5" />
+                                <circle cx="16.5" cy="17.5" r="1.5" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base md:text-lg font-bold text-gray-900">Driving Route &amp; Real Distance</h3>
                     </div>
-                    <a href="https://www.youtube.com/@drarushsabharwal" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center space-x-2 text-scod font-bold hover:text-blue-700 transition-colors"><span>Visit
-                            YouTube Channel</span><i data-feather="youtube" class="w-5 h-5"></i></a>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        From <?php echo htmlspecialchars($location); ?>: <?php echo htmlspecialchars($route_info['drive']); ?>
+                    </p>
+                </div>
+
+                <!-- Card 2: Transit & Metro Details -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-scod flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="4" y="3" width="16" height="14" rx="3" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 11h16M8 17l-2 4m10-4l2 4" />
+                                <circle cx="8.5" cy="14" r="1" />
+                                <circle cx="15.5" cy="14" r="1" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base md:text-lg font-bold text-gray-900">Transit &amp; Metro Details</h3>
+                    </div>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        <?php echo htmlspecialchars($route_info['metro']); ?>
+                    </p>
+                </div>
+
+                <!-- Card 3: Parking & Accessibility -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0 font-extrabold text-sm">
+                            P
+                        </div>
+                        <h3 class="text-base md:text-lg font-bold text-gray-900">Parking &amp; Accessibility</h3>
+                    </div>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Convenient on-site patient parking near Block D, Paschimi Marg with step-free ground-level entry.
+                    </p>
                 </div>
             </div>
-            <div class="-mx-4 overflow-hidden px-4 md:px-0">
-                <div id="awareness-slider"
-                    class="flex transition-transform duration-500 ease-out cursor-grab active:cursor-grabbing">
-                    <!-- Populated by JS -->
-                </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                <a href="https://maps.app.goo.gl/g8LvvV2SuTfJihyJ6" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 bg-scod hover:bg-blue-700 text-white font-bold text-sm px-6 py-3.5 rounded-full shadow-md transition-all">
+                    <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    <span>Open Clinic on Google Maps for Turn-by-Turn Navigation</span>
+                </a>
+                <span class="text-sm text-gray-500">Step-free ground-level access available at the clinic entrance.</span>
             </div>
         </div>
     </section>
-    <!-- Bariatric Surgery Near Me -->
-    <section class="py-16 bg-white border-t border-gray-100" id="bariatric-surgery-near-me">
+
+    <!-- Planning Your Visits -->
+    <?php
+    $local_metro_stations = [
+        'adarsh-nagar' => 'Adarsh Nagar & Azadpur (Yellow Line)',
+        'badarpur' => 'Badarpur Border & Tughlakabad (Violet Line)',
+        'bawana' => 'Samaypur Badli & Rithala (Yellow & Red Lines)',
+        'bijwasan' => 'Dwarka Sector 21 & IGI Terminal 1 (Airport / Magenta Line)',
+        'burari' => 'Majlis Park & Jahangirpuri (Pink & Yellow Lines)',
+        'chandni-chowk' => 'Chandni Chowk & Chawri Bazar (Yellow Line)',
+        'chhatarpur' => 'Chhatarpur & Qutab Minar (Yellow Line)',
+        'deoli' => 'Saket & Tughlakabad (Yellow & Violet Lines)',
+        'dwarka' => 'Dwarka Mor, Dwarka Sector 10 & Dabri Mor (Blue & Magenta Lines)',
+        'gandhi-nagar' => 'East Azad Nagar & Shastri Park (Pink & Red Lines)',
+        'gokal-puri' => 'Gokulpuri & Johri Enclave (Pink Line)',
+        'janakpuri' => 'Janakpuri West & Janakpuri East (Magenta & Blue Lines)',
+        'jangpura' => 'Jangpura & Lajpat Nagar (Violet & Pink Lines)',
+        'kalkaji' => 'Kalkaji Mandir & Nehru Enclave (Magenta & Violet Lines)',
+        'karawal-nagar' => 'Shiv Vihar & Johri Enclave (Pink Line)',
+        'karol-bagh' => 'Karol Bagh & Jhandewalan (Blue Line)',
+        'kirari' => 'Nangloi & Mundka (Green Line)',
+        'malviya-nagar' => 'Malviya Nagar & Hauz Khas (Yellow & Magenta Lines)',
+        'matiala' => 'Dwarka Mor & Nawada (Blue Line)',
+        'mehrauli' => 'Qutab Minar & Chhatarpur (Yellow Line)',
+        'model-town' => 'Model Town & Azadpur (Yellow Line)',
+        'mundka' => 'Mundka & Mundka Industrial Area (Green Line)',
+        'najafgarh' => 'Najafgarh & Dhansa Bus Stand (Grey Line)',
+        'nangloi-jat' => 'Nangloi & Nangloi Railway Station (Green Line)',
+        'narela' => 'Samaypur Badli & Jahangirpuri (Yellow Line)',
+        'patel-nagar' => 'Patel Nagar & Shadipur (Blue Line)',
+        'patparganj' => 'IP Extension & Mandawali West Vinod Nagar (Pink Line)',
+        'rajouri-garden' => 'Rajouri Garden (Blue & Pink Lines)',
+        'rohini' => 'Rohini West, Rohini East & Rithala (Red Line)',
+        'sadar-bazar' => 'Tis Hazari & RK Ashram Marg (Red & Blue Lines)',
+        'shahdara' => 'Shahdara & Welcome (Red & Pink Lines)',
+        'shakur-basti' => 'Shakurpur & Punjabi Bagh West (Pink & Green Lines)',
+        'shalimar-bagh' => 'Shalimar Bagh (Pink Line)',
+        'vikaspuri' => 'Janakpuri West & Tilak Nagar (Blue & Magenta Lines)',
+        'vishwas-nagar' => 'Karkardooma & Karkardooma Court (Blue & Pink Lines)',
+        'yamuna-vihar' => 'Maujpur–Babarpur & Jafrabad (Pink Line)'
+    ];
+    $nearby_metro = isset($local_metro_stations[$slug]) ? $local_metro_stations[$slug] : 'Vasant Vihar & Munirka (Magenta Line)';
+    ?>
+    <section class="py-16 bg-gradient-to-b from-slate-50 to-blue-50/40 border-t border-gray-100" id="planning-your-visits">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <span class="uppercase tracking-widest text-sm font-bold text-scod">Location Services</span>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Bariatric Surgery <span class="text-scod">Near Me</span></h2>
-                <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Explore top-rated bariatric surgery services and specialist consultations available across neighboring locations in Delhi NCR.</p>
+            <div class="max-w-4xl">
+                <span class="uppercase tracking-widest text-xs md:text-sm font-bold text-rose-700">Planning Your Visits</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight mt-2">
+                    Planning Your Visits From <span class="text-scod"><?php echo htmlspecialchars($location); ?></span>
+                </h2>
+                <p class="text-gray-600 mt-4 text-base md:text-lg leading-relaxed">
+                    One medical evaluation, your procedure stay, a first-week follow-up to check healing and nutrition, then scheduled progress reviews through the first year — all at SCOD Clinic, Vasant Vihar. Metro stations near <?php echo htmlspecialchars($location); ?>: <?php echo htmlspecialchars($nearby_metro); ?>.
+                </p>
             </div>
-            
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-                <?php
-                $all_locations = [
-                    'Adarsh Nagar' => 'adarsh-nagar',
-                    'Badarpur' => 'badarpur',
-                    'Bawana' => 'bawana',
-                    'Bijwasan' => 'bijwasan',
-                    'Burari' => 'burari',
-                    'Chandni Chowk' => 'chandni-chowk',
-                    'Chhatarpur' => 'chhatarpur',
-                    'Deoli' => 'deoli',
-                    'Dwarka' => 'dwarka',
-                    'Gandhi Nagar' => 'gandhi-nagar',
-                    'Gokal Puri' => 'gokal-puri',
-                    'Janakpuri' => 'janakpuri',
-                    'Jangpura' => 'jangpura',
-                    'Kalkaji' => 'kalkaji',
-                    'Karawal Nagar' => 'karawal-nagar',
-                    'Karol Bagh' => 'karol-bagh',
-                    'Kirari' => 'kirari',
-                    'Malviya Nagar' => 'malviya-nagar',
-                    'Matiala' => 'matiala',
-                    'Mehrauli' => 'mehrauli',
-                    'Model Town' => 'model-town',
-                    'Mundka' => 'mundka',
-                    'Najafgarh' => 'najafgarh',
-                    'Nangloi Jat' => 'nangloi-jat',
-                    'Narela' => 'narela',
-                    'Patel Nagar' => 'patel-nagar',
-                    'Patparganj' => 'patparganj',
-                    'Rajouri Garden' => 'rajouri-garden',
-                    'Rohini' => 'rohini',
-                    'Sadar Bazar' => 'sadar-bazar',
-                    'Shahdara' => 'shahdara',
-                    'Shakur Basti' => 'shakur-basti',
-                    'Shalimar Bagh' => 'shalimar-bagh',
-                    'Vikaspuri' => 'vikaspuri',
-                    'Vishwas Nagar' => 'vishwas-nagar',
-                    'Yamuna Vihar' => 'yamuna-vihar'
-                ];
-                $current_slug = isset($slug) ? $slug : '';
-                foreach ($all_locations as $loc_name => $loc_slug):
-                    if ($loc_slug === $current_slug) continue;
-                ?>
-                    <a href="/bariatric-surgeon-in-<?php echo $loc_slug; ?>" 
-                       class="group bg-gray-50 hover:bg-scod border border-gray-200 hover:border-scod rounded-xl p-4 flex items-center gap-3 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5">
-                        <i data-feather="map-pin" class="w-4 h-4 text-scod group-hover:text-white shrink-0 transition-colors"></i>
-                        <span class="text-xs font-semibold text-gray-700 group-hover:text-white transition-colors line-clamp-1"><?php echo htmlspecialchars($loc_name); ?></span>
-                    </a>
-                <?php endforeach; ?>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 mt-10">
+                <!-- Item 1 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 flex items-center justify-center text-rose-700 mb-3">
+                        <i data-feather="search" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 leading-snug">Evaluation<br>Before Any Plan</p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 flex items-center justify-center text-rose-700 mb-3">
+                        <i data-feather="calendar" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 leading-snug">1–2 Day<br>Hospital Stay</p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 flex items-center justify-center text-rose-700 mb-3">
+                        <i data-feather="user" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 leading-snug">Desk Jobs<br>Resume in Days</p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 flex items-center justify-center text-rose-700 mb-3">
+                        <i data-feather="activity" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 leading-snug">Reviews Over<br>12 Months</p>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 flex items-center justify-center text-rose-700 mb-3">
+                        <i data-feather="clock" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 leading-snug">Open Mon–Sat,<br>09:00 – 18:00</p>
+                </div>
+
+                <!-- Item 6 -->
+                <a href="https://wa.me/918130130489" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-white shadow-md border border-gray-100 group-hover:border-scod flex items-center justify-center text-rose-700 group-hover:text-scod transition-colors mb-3">
+                        <i data-feather="message-circle" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 group-hover:text-scod transition-colors leading-snug">Connect on<br>WhatsApp</p>
+                </a>
             </div>
         </div>
     </section>
@@ -856,6 +1071,7 @@ include __DIR__ . '/../includes/header.php';
         // 3. Render Awareness Slider (Matches React Card Design - Framer Motion Style)
         function renderAwarenessSlider() {
             const container = document.getElementById('awareness-slider');
+            if (!container) return;
             const totalItems = awarenessVideos.length;
             // React: style={{ width: `${(awarenessVideos.length * 100) / itemsPerView}%` }}
             const containerWidth = (totalItems * 100) / itemsPerView;
@@ -886,6 +1102,7 @@ include __DIR__ . '/../includes/header.php';
         }
         function updateAwarenessSliderPosition() {
             const container = document.getElementById('awareness-slider');
+            if (!container) return;
             const totalItems = awarenessVideos.length;
             // React: animate={{ x: `-${awarenessIndex * (100 / awarenessVideos.length)}%` }}
             const translateX = activeAwarenessIndex * (100 / totalItems);
@@ -1127,11 +1344,11 @@ include __DIR__ . '/../includes/header.php';
         document.querySelectorAll('.procedure-tab').forEach(tab => {
             tab.addEventListener('click', function () {
                 document.querySelectorAll('.procedure-tab').forEach(t => {
-                    t.classList.remove('bg-scod', 'text-white', 'border-scod', 'shadow-lg', 'scale-105');
-                    t.classList.add('bg-white', 'text-gray-600', 'border-gray-100');
+                    t.classList.remove('bg-blue-50/40', 'border-scod', 'shadow-lg', 'ring-2', 'ring-scod/20');
+                    t.classList.add('bg-white', 'border-gray-200');
                 });
-                this.classList.add('bg-scod', 'text-white', 'border-scod', 'shadow-lg', 'scale-105');
-                this.classList.remove('bg-white', 'text-gray-600', 'border-gray-100');
+                this.classList.add('bg-blue-50/40', 'border-scod', 'shadow-lg', 'ring-2', 'ring-scod/20');
+                this.classList.remove('bg-white', 'border-gray-200');
                 renderProcedure(this.dataset.tab);
             });
         });
