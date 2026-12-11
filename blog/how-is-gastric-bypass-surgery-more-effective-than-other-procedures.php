@@ -474,5 +474,6 @@ include __DIR__ . '/../includes/header.php';
 <?php include __DIR__ . '/../includes/footer.php'; ?>
 
     <script>feather.replace();</script>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmxj227pf0002k5buoju2cf1d" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>
