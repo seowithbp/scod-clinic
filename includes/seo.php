@@ -25,7 +25,7 @@ $seoPages = [
     'dr-shivani-sabharwal' => ['Dr. Shivani Sabharwal | Gynaecologist, SCOD Clinic', 'Dr. Shivani Sabharwal is a consultant gynaecologist and laparoscopic surgeon at SCOD Clinic, Delhi, with a focus on minimally invasive procedures.', 'Dr. Shivani Sabharwal'],
     'feel-great-system' => ['Feel Great System | Metabolic Wellness at SCOD Clinic', 'Read about the Feel Great System at SCOD Clinic, Delhi: what it is, how it works and how it fits into metabolic health and weight care.', 'Feel Great System'],
     'international-bariatric' => ['International Bariatric Centers | SCOD Clinic', 'SCOD Clinic’s international work in bariatric and metabolic surgery, and how patients outside India can reach our surgical team.', 'International Bariatric Surgery'],
-    'international-patients' => ['International Patient Services | SCOD Clinic, India', 'Bariatric and metabolic surgery in Delhi for international patients, with help for travel, stay, reports and follow-up at SCOD Clinic.', 'International Patients'],
+    'international-patients' => ['International Patient Services | SCOD Clinic, India', 'Bariatric and metabolic surgery in Delhi for international patients, with help for travel, stay and follow-up at SCOD Clinic.', 'International Patients'],
     'patient-journey' => ['Your Bariatric Surgery Journey, Step by Step | SCOD', 'What happens before, during and after bariatric surgery at SCOD Clinic, from the first consultation to long-term follow-up.', 'Patient Journey'],
     'privacy-policy' => ['Privacy Policy | SCOD Clinic', 'How SCOD Clinic collects, uses and protects your personal and health data under India’s Digital Personal Data Protection Act, 2023.', 'Privacy Policy'],
     'resources' => ['Patient Resources & FAQs | Preparing for Surgery - SCOD', 'Checklists, FAQs and guides from SCOD Clinic to help you prepare for bariatric surgery and recover after it.', 'Patient Resources'],
@@ -48,7 +48,7 @@ $seoPages = [
 
 // Blog posts whose own title or description was missing or too long. null keeps the post's own.
 $seoPosts = [
-    'are-weight-loss-injections-safe' => [null, 'Are weight loss injections safe? How they work, common side effects, who should avoid them and why medical supervision matters.'],
+    'are-weight-loss-injections-safe' => [null, 'Are weight loss injections safe? How they work, common side effects and why medical supervision matters.'],
     'bariatric-surgery-in-hindi' => ['बेरिएट्रिक सर्जरी: लक्षण और रिकवरी | SCOD Clinic', 'बेरिएट्रिक सर्जरी क्या है, किसे ज़रूरत हो सकती है, इसके प्रकार, जोखिम और रिकवरी के बारे में आसान हिंदी में जानें।'],
     'can-a-person-drink-alcohol-after-bariatric-surgery' => ['Can You Drink Alcohol After Bariatric Surgery? {2026}', null],
     'can-b12-injections-cause-weight-loss' => [null, 'Can B12 injections cause weight loss? What vitamin B12 does in the body, who may need it and what it can and cannot do for weight.'],
