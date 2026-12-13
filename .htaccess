@@ -5,6 +5,10 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://scodclinic.com%{REQUEST_URI} [L,R=301]
 
+# Old copies and working files that are not pages
+RewriteRule ^(includes|html_backup|__MACOSX)(/|$) - [R=404,L]
+RewriteRule ^(error_log|router\.php|.*\.(md|csv))$ - [R=404,L]
+
 # 301 Redirection Rules
 RewriteRule ^blog/rabochie-zerkala-kazino-vavada-dlia-dostupa-k-igram/?$ /blog/ [R=301,L]
 RewriteRule ^blog/aplikacja-vavada-dla-graczy-mobilnych-w-2026-roku/?$ /blog/ [R=301,L]
