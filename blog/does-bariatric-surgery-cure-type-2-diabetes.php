@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">Does Bariatric Surgery Cure Type 2 Diabetes?</span>
         </nav>
@@ -107,7 +107,7 @@ include __DIR__ . '/../includes/header.php';
 
                 <p class="text-gray-600 mb-6">Type 2 diabetes is one of the most common lifestyle-related diseases in the world. It develops when the body either does not produce enough insulin or cannot properly use the insulin it makes. Over time, high blood sugar levels can affect important organs such as the heart, kidneys, eyes, and nerves. While many people manage diabetes with medicines, diet, and exercise, some patients continue to struggle despite following treatment plans. For such individuals, bariatric surgery has emerged as a highly effective option that not only supports weight loss but also helps improve overall metabolic health and diabetes management.</p>
 
-                <p class="text-gray-600 mb-6">For people considering weight loss surgery, consulting an experienced <a href="/services/bariatric-surgery.php" class="text-scod hover:text-blue-700 font-semibold">Bariatric Surgeon in Delhi</a>, like <a href="/about.php" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a>, can help in understanding whether surgery is the right option for diabetes management and long-term health improvement.</p>
+                <p class="text-gray-600 mb-6">For people considering weight loss surgery, consulting an experienced <a href="/services/bariatric-surgery" class="text-scod hover:text-blue-700 font-semibold">Bariatric Surgeon in Delhi</a>, like <a href="/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a>, can help in understanding whether surgery is the right option for diabetes management and long-term health improvement.</p>
 
                 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Understanding Type 2 Diabetes</h2>
 
@@ -287,7 +287,7 @@ include __DIR__ . '/../includes/header.php';
 
                 <p class="text-gray-600 mb-6">So, does bariatric surgery cure type 2 diabetes? In many patients, bariatric surgery can lead to long-term diabetes remission and significantly reduce the need for medications. However, maintaining healthy habits after surgery is important to preserve the results.</p>
 
-                <p class="text-gray-600 mb-6">Weight loss surgery is not just about appearance. It is a medical treatment that can improve metabolism, reduce health risks, and help patients live healthier lives. Consulting an experienced Bariatric Surgeon like <a href="/about.php" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> can help patients understand the most suitable treatment options for obesity and diabetes management.</p>
+                <p class="text-gray-600 mb-6">Weight loss surgery is not just about appearance. It is a medical treatment that can improve metabolism, reduce health risks, and help patients live healthier lives. Consulting an experienced Bariatric Surgeon like <a href="/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> can help patients understand the most suitable treatment options for obesity and diabetes management.</p>
 
                                 <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">

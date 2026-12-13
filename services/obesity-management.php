@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dietician in Delhi | Nutrition Counselling - Dr. Arush Sabharwal</title>
-    <meta name="description"
-        content="Seeking expert dietician in Delhi? Get personalized nutrition counselling with Dr. Arush Sabharwal for weight management and healthy eating plans.">
+    <?php include __DIR__ . '/../includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -64,7 +62,7 @@
                     nutrition is the fuel. Our comprehensive program combines medical nutrition therapy with behavioral
                     counselling to ensure lifelong success.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
-                    <a href="../contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-3 rounded-full font-bold text-base hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                             data-feather="clipboard" class="w-5 h-5"></i><span>Book Diet Consult</span></a>
                 </div>
@@ -328,10 +326,10 @@
             <p class="text-xl text-blue-100 mb-8">Whether you are preparing for surgery or need help getting back on
                 track, our nutritionists and counsellors are here for you.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="../contact.php"
+                <a href="/contact"
                     class="bg-white text-scod px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1 flex items-center justify-center space-x-2"><i
                         data-feather="calendar" class="w-5 h-5"></i><span>Book Nutrition Consult</span></a>
-                <a href="../contact.php"
+                <a href="/contact"
                     class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                         data-feather="users" class="w-5 h-5"></i><span>Join Support Group</span></a>
             </div>
@@ -555,7 +553,7 @@
                             </div>
                             <div class="mt-8 text-center">
                                 <p class="text-blue-100 text-sm mb-4">Ready to calculate your BMI?</p>
-                                <a href="../contact.php" class="inline-flex items-center space-x-2 bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg">
+                                <a href="/contact" class="inline-flex items-center space-x-2 bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg">
                                     <span>Consult Our Experts</span><i data-feather="check-circle" class="w-5 h-5"></i>
                                 </a>
                             </div>

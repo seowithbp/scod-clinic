@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Body Contouring Treatment in Delhi | Dr. Arush Sabharwal</title>
-    <meta name="description"
-        content="Seeking Body Contouring Treatment in Delhi? Get safe, sculpted results with expert care by Dr. Arush Sabharwal, offering personalized body shaping solutions.">
+    <?php include __DIR__ . '/../includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -60,7 +58,7 @@
                     transformation. Remove excess skin, restore natural contours, and reveal the body you've worked so
                     hard for.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
-                    <a href="../contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-3 rounded-full font-bold text-base hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                             data-feather="calendar" class="w-5 h-5"></i><span>Book Consultation</span></a>
                     <a href="#gallery"
@@ -240,7 +238,7 @@
                     <blockquote class="text-xl font-medium text-gray-800 italic mb-8 relative z-10">"The journey doesn't
                         end at weight loss. Restoring your body's form is the final step in reclaiming your confidence
                         and life."</blockquote>
-                    <a href="../about.php"
+                    <a href="/about"
                         class="inline-flex items-center space-x-2 bg-scod text-white px-8 py-4 rounded-full font-bold hover:bg-blue-700 transition-all shadow-lg"><span>View
                             Full Profile</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>
@@ -265,7 +263,7 @@
                             class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-scod hover:text-white hover:border-scod transition-all duration-300 shadow-sm bg-white"><i
                                 data-feather="chevron-right" class="w-5 h-5"></i></button>
                     </div>
-                    <a href="../resources.php"
+                    <a href="/resources"
                         class="inline-flex items-center space-x-2 text-scod font-bold hover:text-blue-700 transition-colors"><span>View
                             All Stories</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>

@@ -117,9 +117,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium"><?php echo $page_title; ?></span>
         </nav>
@@ -441,7 +441,7 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/index.php" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
                         Back to All Blogs
                     </a>

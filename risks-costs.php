@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bariatric Surgery Risks & Costs | Transparent Pricing - SCOD</title>
-    <meta name="description"
-        content="Get reliable information on bariatric surgery risks, safety protocols, and transparent costs at SCOD Clinic. We prioritize patient education and financial clarity.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -38,7 +36,7 @@
                     transparency. Understand the safety protocols, financial aspects, and insurance eligibility before
                     you begin.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                             data-feather="file-text" class="w-5 h-5"></i><span>Get Personalised Quote</span></a>
                 </div>

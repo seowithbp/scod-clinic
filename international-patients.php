@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>International Patient Services | SCOD Clinic India</title>
-    <meta name="description"
-        content="World-class bariatric care for international patients at SCOD Clinic, India. Dedicated support for travel, luxury accommodation, and global-standard surgical treatment.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link href="./css/custom.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -45,7 +43,7 @@
                     make your healing journey comfortable and successful.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-5 items-start">
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2">
                         <i data-feather="send" class="w-5 h-5"></i>
                         <span>Get a Quote</span>
@@ -146,7 +144,7 @@
                             <span>Direct flight connectivity to New Delhi</span>
                         </li>
                     </ul>
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="inline-flex items-center bg-emerald-500 text-white px-8 py-4 rounded-full font-bold hover:bg-emerald-600 transition-all shadow-lg">
                         <span>Check Next OPD Dates</span>
                         <i data-feather="calendar" class="ml-2 w-5 h-5"></i>

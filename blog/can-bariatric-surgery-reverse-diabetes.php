@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">Can Bariatric Surgery Reverse Diabetes? {Surgeon Guide}</span>
         </nav>
@@ -105,7 +105,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="blog-content">
 <p>Diabetes, especially type 2 diabetes, has become one of the most common lifestyle-related health conditions worldwide. It affects millions of people and often leads to serious complications such as heart disease, kidney problems, nerve damage, vision loss, and reduced quality of life. Many individuals with diabetes try to manage their condition through medications, insulin therapy, diet changes, and exercise. While these methods help control blood sugar, they often do not address the root cause of the disease—excess body weight and insulin resistance.</p>
 
-<p>This has led many patients to ask an important question: can bariatric surgery reverse diabetes? Over the past two decades, medical research has shown that bariatric surgery does much more than support weight loss. It can significantly improve blood sugar control and, in many cases, lead to remission of type 2 diabetes. With advanced treatment options and experienced specialists, <a href="https://scodclinic.com/services/bariatric-surgery.php" target="_blank" rel="noreferrer noopener"><strong>Bariatric Surgery in Delhi</strong></a> is increasingly being considered not only for weight management but also for long-term diabetes control.</p>
+<p>This has led many patients to ask an important question: can bariatric surgery reverse diabetes? Over the past two decades, medical research has shown that bariatric surgery does much more than support weight loss. It can significantly improve blood sugar control and, in many cases, lead to remission of type 2 diabetes. With advanced treatment options and experienced specialists, <a href="/services/bariatric-surgery" target="_blank" rel="noreferrer noopener"><strong>Bariatric Surgery in Delhi</strong></a> is increasingly being considered not only for weight management but also for long-term diabetes control.</p>
 
 <h2 class="wp-block-heading">Understanding Type 2 Diabetes</h2>
 
@@ -269,7 +269,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>So, can bariatric surgery reverse diabetes? For many individuals with type 2 diabetes, bariatric surgery offers a powerful metabolic benefit that goes far beyond weight loss alone. By improving insulin sensitivity, altering gut hormones, and reducing excess body fat, bariatric surgery can lead to significant improvement in blood sugar control and, in many cases, long-term diabetes remission.</p>
 
-<p>However, diabetes reversal after bariatric surgery is not guaranteed for every patient and depends on factors such as the type and duration of diabetes, overall health, and long-term commitment to dietary and lifestyle guidelines. Consulting an experienced bariatric specialist like <a href="https://scodclinic.com/about.php" target="_blank" rel="noreferrer noopener"><strong>Dr. Arush Sabharwal</strong></a> ensures proper evaluation, personalized treatment planning, and ongoing medical support. With expert care and follow-up, <a href="https://scodclinic.com/services/bariatric-surgery.php" target="_blank" rel="noreferrer noopener"><strong>Bariatric Surgery in Delhi</strong></a> has become an effective option for patients seeking sustainable diabetes control and improved quality of life.</p>
+<p>However, diabetes reversal after bariatric surgery is not guaranteed for every patient and depends on factors such as the type and duration of diabetes, overall health, and long-term commitment to dietary and lifestyle guidelines. Consulting an experienced bariatric specialist like <a href="/about" target="_blank" rel="noreferrer noopener"><strong>Dr. Arush Sabharwal</strong></a> ensures proper evaluation, personalized treatment planning, and ongoing medical support. With expert care and follow-up, <a href="/services/bariatric-surgery" target="_blank" rel="noreferrer noopener"><strong>Bariatric Surgery in Delhi</strong></a> has become an effective option for patients seeking sustainable diabetes control and improved quality of life.</p>
 
                 <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">

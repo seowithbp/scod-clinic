@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Managing Weight Regain | SCOD Clinic</title>
-    <meta name="description"
-        content="Expert bariatric nutrition and weight regain management at SCOD Clinic. Personalized diet plans and long-term support to maintain weight loss.">
+    <?php include __DIR__ . '/../includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -46,7 +44,7 @@
                     support to get
                     you back on track.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
-                    <a href="../contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-3 rounded-full font-bold text-base hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                             data-feather="calendar" class="w-5 h-5"></i><span>Book Regain Assessment</span></a>
                 </div>
@@ -303,7 +301,7 @@
             <p class="text-xl text-gray-600 mb-8">Don't let shame or hesitation stop you. Our Regain Assessment Clinic
                 is a judgment-free zone dedicated to your health.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="../contact.php"
+                <a href="/contact"
                     class="bg-scod text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-xl hover:-translate-y-1 flex items-center justify-center space-x-2"><i
                         data-feather="shield" class="w-5 h-5"></i><span>Book "Regain Assessment Clinic"</span></a>
             </div>
@@ -409,7 +407,7 @@
                              <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 group"><div class="flex items-start space-x-4"><div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-scod group-hover:scale-110 transition-all duration-300"><i data-feather="activity" class="w-8 h-8 text-scod group-hover:text-white transition-colors"></i></div><div class="flex-grow"><h3 class="text-2xl font-bold text-gray-900 mb-3">Body Mass Index (BMI)</h3><p class="text-gray-600 leading-relaxed mb-4">BMI is a measure of body fat based on height and weight. It helps determine if you are at a healthy weight for your height.</p><div class="bg-blue-50 px-4 py-3 rounded-xl border-l-4 border-scod"><p class="text-sm font-mono text-gray-700">BMI = Weight (kg) / Height² (m²)</p></div></div></div></div>
                              <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 group"><div class="flex items-start space-x-4"><div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-scod group-hover:scale-110 transition-all duration-300"><i data-feather="trending-up" class="w-8 h-8 text-scod group-hover:text-white transition-colors"></i></div><div class="flex-grow"><h3 class="text-2xl font-bold text-gray-900 mb-3">Healthy Weight Range</h3><p class="text-gray-600 leading-relaxed mb-4">Maintaining a healthy weight reduces the risk of chronic diseases like diabetes, heart disease, and certain cancers.</p><div class="bg-blue-50 px-4 py-3 rounded-xl border-l-4 border-scod"><p class="text-sm font-mono text-gray-700">Ideal Weight varies by individual factors</p></div></div></div></div>
                         </div>
-                        <div class="bg-gradient-to-br from-scod to-blue-700 p-10 rounded-3xl shadow-2xl text-white"><div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center"><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">📏</span></div><h4 class="text-lg font-bold mb-2">Height</h4><p class="text-blue-100 text-sm">Measured in meters or feet</p></div><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">⚖️</span></div><h4 class="text-lg font-bold mb-2">Weight</h4><p class="text-blue-100 text-sm">Measured in kilograms or pounds</p></div><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">📊</span></div><h4 class="text-lg font-bold mb-2">BMI Result</h4><p class="text-blue-100 text-sm">Your body mass index score</p></div></div><div class="mt-8 text-center"><p class="text-blue-100 text-sm mb-4">Ready to calculate your BMI?</p><a href="../contact.php" class="inline-flex items-center space-x-2 bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg"><span>Consult Our Experts</span><i data-feather="check-circle" class="w-5 h-5"></i></a></div></div>
+                        <div class="bg-gradient-to-br from-scod to-blue-700 p-10 rounded-3xl shadow-2xl text-white"><div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center"><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">📏</span></div><h4 class="text-lg font-bold mb-2">Height</h4><p class="text-blue-100 text-sm">Measured in meters or feet</p></div><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">⚖️</span></div><h4 class="text-lg font-bold mb-2">Weight</h4><p class="text-blue-100 text-sm">Measured in kilograms or pounds</p></div><div class="text-center"><div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="text-3xl font-bold">📊</span></div><h4 class="text-lg font-bold mb-2">BMI Result</h4><p class="text-blue-100 text-sm">Your body mass index score</p></div></div><div class="mt-8 text-center"><p class="text-blue-100 text-sm mb-4">Ready to calculate your BMI?</p><a href="/contact" class="inline-flex items-center space-x-2 bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg"><span>Consult Our Experts</span><i data-feather="check-circle" class="w-5 h-5"></i></a></div></div>
                     </div>`;
             } else {
                 tabBmiFn.classList.remove('active'); tabBmiFn.classList.add('text-gray-600');

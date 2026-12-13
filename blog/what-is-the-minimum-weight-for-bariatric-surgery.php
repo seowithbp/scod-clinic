@@ -10,9 +10,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">What is the Minimum Weight for Bariatric Surgery?</span>
         </nav>

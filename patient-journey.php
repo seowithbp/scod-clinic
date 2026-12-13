@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Bariatric Journey | Step-by-Step Guide - SCOD Clinic</title>
-    <meta name="description"
-        content="Walk through your weight loss transformation at SCOD Clinic. From your initial consultation to lifelong success, we guide you through every step.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link href="./css/custom.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -55,7 +53,7 @@
                     Explore our structured pathway to transformation.
                 </p>
                 <div class="mt-8">
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="inline-flex items-center space-x-2 bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
                         <span>Start Your Journey</span>
                         <i data-feather="arrow-right" class="w-5 h-5"></i>
@@ -93,7 +91,7 @@
                 healthier, happier you.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-start">
-                <a href="contact.php"
+                <a href="/contact"
                     class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:bg-gray-50 transition-all transform hover:scale-105">Book
                     Consultation</a>
                 <a href="tel:+918130130489"

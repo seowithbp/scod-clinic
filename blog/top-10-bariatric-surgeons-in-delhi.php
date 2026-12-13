@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">Bariatric Surgeons in Delhi: Selection Guide {2026}</span>
         </nav>
@@ -181,7 +181,7 @@ include __DIR__ . '/../includes/header.php';
 
 <h3 class="wp-block-heading"><strong>1. Dr. Arush Sabharwal</strong></h3>
 
-<p><strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong> is one of the most trusted names in bariatric surgery in Delhi. He is known for his patient-centric approach and expertise in performing advanced laparoscopic weight loss surgeries. His focus on safety and long-term results makes him a preferred choice among patients.</p>
+<p><strong><a href="/about">Dr. Arush Sabharwal</a></strong> is one of the most trusted names in bariatric surgery in Delhi. He is known for his patient-centric approach and expertise in performing advanced laparoscopic weight loss surgeries. His focus on safety and long-term results makes him a preferred choice among patients.</p>
 
 <ul class="wp-block-list">
 <li>15+ Years of Surgical Experience</li>
@@ -323,7 +323,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>Choosing the right bariatric surgeon can make a big difference in your weight loss journey. Delhi offers some of the best options with experienced doctors and advanced medical facilities.</p>
 
-<p>If you are planning for surgery, it is important to consult a trusted and experienced specialist like the Best Bariatric Surgeon in Delhi, <a href="https://scodclinic.com/about.php"><strong>Dr. Arush Sabharwal</strong></a>. With the right guidance and proper care, bariatric surgery can help you achieve a healthier and more confident life.</p>
+<p>If you are planning for surgery, it is important to consult a trusted and experienced specialist like the Best Bariatric Surgeon in Delhi, <a href="/about"><strong>Dr. Arush Sabharwal</strong></a>. With the right guidance and proper care, bariatric surgery can help you achieve a healthier and more confident life.</p>
 
 
     

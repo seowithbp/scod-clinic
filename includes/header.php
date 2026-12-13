@@ -2,44 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title><?php echo isset($meta_title) ? $meta_title : (isset($page_title) ? $page_title . ' | SCOD Clinic' : 'SCOD Clinic'); ?></title>
-    <?php if (isset($meta_description)): ?>
-    <meta name="description" content="<?php echo htmlspecialchars($meta_description); ?>">
-    <?php endif; ?>
-    <?php if (isset($canonical_url)): ?>
-    <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>">
-    <?php elseif (isset($canonical)): ?>
-    <link rel="canonical" href="<?php echo htmlspecialchars($canonical); ?>">
-    <?php endif; ?>
-
-    <!-- Meta Robots -->
-    <meta name="robots" content="<?php echo isset($meta_robots) ? htmlspecialchars($meta_robots) : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'; ?>">
-
-    <!-- Open Graph / Social Metas -->
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="SCOD Clinic">
-    <meta property="og:title" content="<?php echo htmlspecialchars(isset($meta_title) ? $meta_title : (isset($page_title) ? $page_title : 'SCOD Clinic')); ?>">
-    <?php if (isset($meta_description)): ?>
-    <meta property="og:description" content="<?php echo htmlspecialchars($meta_description); ?>">
-    <?php endif; ?>
-    <?php if (isset($canonical_url)): ?>
-    <meta property="og:url" content="<?php echo htmlspecialchars($canonical_url); ?>">
-    <?php elseif (isset($canonical)): ?>
-    <meta property="og:url" content="<?php echo htmlspecialchars($canonical); ?>">
-    <?php endif; ?>
-    <?php if (isset($og_image)): ?>
-    <meta property="og:image" content="<?php echo htmlspecialchars($og_image); ?>">
-    <?php endif; ?>
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="<?php echo htmlspecialchars(isset($meta_title) ? $meta_title : (isset($page_title) ? $page_title : 'SCOD Clinic')); ?>">
-    <?php if (isset($meta_description)): ?>
-    <meta name="twitter:description" content="<?php echo htmlspecialchars($meta_description); ?>">
-    <?php endif; ?>
-    <?php if (isset($og_image)): ?>
-    <meta name="twitter:image" content="<?php echo htmlspecialchars($og_image); ?>">
-    <?php endif; ?>
+    <?php include __DIR__ . '/seo.php'; ?>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -99,14 +62,14 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-20">
             <!-- Logo -->
-            <a href="/index.php" class="flex items-center z-50">
+            <a href="/" class="flex items-center z-50">
                 <img src="/assets/scod/Scod-Logo-Big-Size-180x74.webp" alt="SCOD Logo"
                     class="nav-logo h-12 md:h-14 w-auto object-contain transition-all duration-300 <?php echo $logo_class; ?>">
             </a>
 
             <!-- Desktop Nav -->
             <div class="hidden lg:flex items-center space-x-6">
-                <a href="/index.php"
+                <a href="/"
                     class="nav-link relative font-medium <?php echo $text_class . ' ' . $hover_class; ?> transition-colors duration-300">Home</a>
 
                 <!-- About Dropdown -->
@@ -118,17 +81,17 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </button>
                     <div
                         class="dropdown-menu absolute top-full left-0 mt-2 w-64 bg-white rounded-xl shadow-xl border-t-4 border-scod ring-1 ring-black/5 overflow-hidden">
-                        <a href="/about.php"
+                        <a href="/about"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="user" class="w-4 h-4 mr-3 text-gray-400"></i><span class="text-sm">About
                                 Dr.
                                 Arush</span></a>
-                        <a href="/dr-shivani-sabharwal.php"
+                        <a href="/dr-shivani-sabharwal"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="heart" class="w-4 h-4 mr-3 text-gray-400"></i><span class="text-sm">About
                                 Dr.
                                 Shivani</span></a>
-                        <a href="/about-clinic.php"
+                        <a href="/about-clinic"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="activity" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">About SCOD
@@ -145,25 +108,25 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </button>
                     <div
                         class="dropdown-menu absolute top-full left-0 mt-2 w-72 bg-white rounded-xl shadow-xl border-t-4 border-scod ring-1 ring-black/5 overflow-hidden">
-                        <a href="/services/index.php"
+                        <a href="/services/"
                             class="flex items-center px-4 py-3 text-gray-900 font-medium border-b border-gray-100 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="activity" class="w-4 h-4 mr-3 text-scod"></i><span class="text-sm">Surgery
                                 Overview</span></a>
-                        <a href="/services/bariatric-surgery.php"
+                        <a href="/services/bariatric-surgery"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="trending-up" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Bariatric
                                 Surgery</span></a>
-                        <a href="/services/laparoscopic-surgery.php"
+                        <a href="/services/laparoscopic-surgery"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="activity" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Laparoscopic
                                 Surgery</span></a>
-                        <a href="/services/body-contouring.php"
+                        <a href="/services/body-contouring"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="users" class="w-4 h-4 mr-3 text-gray-400"></i><span class="text-sm">Body
                                 Contouring</span></a>
-                        <a href="/feel-great-system.php"
+                        <a href="/feel-great-system"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="zap" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Plant-Based Nutrition
@@ -180,21 +143,21 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </button>
                     <div
                         class="dropdown-menu absolute top-full left-0 mt-2 w-80 bg-white rounded-xl shadow-xl border-t-4 border-scod ring-1 ring-black/5 overflow-hidden">
-                        <a href="/services/metabolic-surgery.php"
+                        <a href="/services/metabolic-surgery"
                             class="flex items-center px-4 py-3 text-gray-900 font-medium border-b border-gray-100 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="shield" class="w-4 h-4 mr-3 text-scod"></i><span
                                 class="text-sm">Metabolic
                                 Management</span></a>
-                        <a href="/services/weight-loss-injectables.php"
+                        <a href="/services/weight-loss-injectables"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="activity" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Weight Loss
                                 Injectables</span></a>
-                        <a href="/services/obesity-management.php"
+                        <a href="/services/obesity-management"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="heart" class="w-4 h-4 mr-3 text-gray-400"></i><span class="text-sm">Diet &
                                 Counselling</span></a>
-                        <a href="/services/weight-regain.php"
+                        <a href="/services/weight-regain"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="trending-up" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Weight Regain
@@ -211,17 +174,17 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </button>
                     <div
                         class="dropdown-menu absolute top-full left-0 mt-2 w-72 bg-white rounded-xl shadow-xl border-t-4 border-scod ring-1 ring-black/5 overflow-hidden">
-                        <a href="/international-patients.php"
+                        <a href="/international-patients"
                             class="flex items-center px-4 py-3 text-gray-900 font-medium border-b border-gray-100 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="globe" class="w-4 h-4 mr-3 text-scod"></i><span class="text-sm">Overseas
                                 Patient
                                 Guide</span></a>
-                        <a href="/international-bariatric.php"
+                        <a href="/international-bariatric"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="navigation" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">Bariatric
                                 Medical Travel</span></a>
-                        <a href="/patient-journey.php"
+                        <a href="/patient-journey"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="activity" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">International
@@ -238,12 +201,12 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </button>
                     <div
                         class="dropdown-menu absolute top-full left-0 mt-2 w-72 bg-white rounded-xl shadow-xl border-t-4 border-scod ring-1 ring-black/5 overflow-hidden">
-                        <a href="/resources.php"
+                        <a href="/resources"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="help-circle" class="w-4 h-4 mr-3 text-gray-400"></i><span
                                 class="text-sm">FAQs &
                                 Guides</span></a>
-                        <a href="/testimonials.php"
+                        <a href="/testimonials"
                             class="flex items-center px-4 py-3 text-gray-600 hover:bg-gray-50 hover:text-scod transition-colors"><i
                                 data-feather="users" class="w-4 h-4 mr-3 text-gray-400"></i><span class="text-sm">Success
                                 Stories</span></a>
@@ -254,7 +217,7 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                     </div>
                 </div>
 
-                <a href="/contact.php"
+                <a href="/contact"
                     class="nav-link relative font-medium <?php echo $text_class . ' ' . $hover_class; ?> transition-colors duration-300">Contact</a>
             </div>
 
@@ -282,7 +245,7 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
         <div id="mobile-menu"
             class="mobile-menu lg:hidden absolute top-20 left-0 w-full bg-white shadow-2xl border-t border-gray-100 rounded-b-2xl overflow-hidden max-h-[85vh] overflow-y-auto z-50">
             <div class="px-4 py-6 space-y-2">
-                <a href="/index.php"
+                <a href="/"
                     class="block font-bold text-lg px-2 py-2 rounded-lg text-gray-700 hover:text-scod">Home</a>
 
                 <!-- About Accordion -->
@@ -292,12 +255,12 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                         <i data-feather="plus" class="accordion-icon w-5 h-5 transition-transform"></i>
                     </button>
                     <div class="mobile-submenu overflow-hidden pl-4 space-y-1 bg-gray-50 rounded-lg mb-2">
-                        <a href="/about.php" class="block px-3 py-3 text-gray-600 font-medium">About Dr.
+                        <a href="/about" class="block px-3 py-3 text-gray-600 font-medium">About Dr.
                             Arush</a>
-                        <a href="/dr-shivani-sabharwal.php"
+                        <a href="/dr-shivani-sabharwal"
                             class="block px-3 py-3 text-gray-600 font-medium">About Dr.
                             Shivani</a>
-                        <a href="/about-clinic.php"
+                        <a href="/about-clinic"
                             class="block px-3 py-3 text-gray-600 font-medium">About SCOD Clinic</a>
                     </div>
                 </div>
@@ -309,17 +272,17 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                         <i data-feather="plus" class="accordion-icon w-5 h-5 transition-transform"></i>
                     </button>
                     <div class="mobile-submenu overflow-hidden pl-4 space-y-1 bg-gray-50 rounded-lg mb-2">
-                        <a href="/services/index.php"
+                        <a href="/services/"
                             class="block px-3 py-3 text-gray-600 font-medium">Surgery Overview</a>
-                        <a href="/services/bariatric-surgery.php"
+                        <a href="/services/bariatric-surgery"
                             class="block px-3 py-3 text-gray-600 font-medium">Bariatric
                             Surgery</a>
-                        <a href="/services/laparoscopic-surgery.php"
+                        <a href="/services/laparoscopic-surgery"
                             class="block px-3 py-3 text-gray-600 font-medium">Laparoscopic Surgery</a>
-                        <a href="/services/body-contouring.php"
+                        <a href="/services/body-contouring"
                             class="block px-3 py-3 text-gray-600 font-medium">Body
                             Contouring</a>
-                        <a href="/feel-great-system.php"
+                        <a href="/feel-great-system"
                             class="block px-3 py-3 text-gray-600 font-medium">Plant-Based Nutrition
                             (FGS)</a>
                     </div>
@@ -332,16 +295,16 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                         <i data-feather="plus" class="accordion-icon w-5 h-5 transition-transform"></i>
                     </button>
                     <div class="mobile-submenu overflow-hidden pl-4 space-y-1 bg-gray-50 rounded-lg mb-2">
-                        <a href="/services/metabolic-surgery.php"
+                        <a href="/services/metabolic-surgery"
                             class="block px-3 py-3 text-gray-600 font-medium">Metabolic
                             Management</a>
-                        <a href="/services/weight-loss-injectables.php"
+                        <a href="/services/weight-loss-injectables"
                             class="block px-3 py-3 text-gray-600 font-medium">Weight
                             Loss Injectables</a>
-                        <a href="/services/obesity-management.php"
+                        <a href="/services/obesity-management"
                             class="block px-3 py-3 text-gray-600 font-medium">Diet &
                             Counselling</a>
-                        <a href="/services/weight-regain.php"
+                        <a href="/services/weight-regain"
                             class="block px-3 py-3 text-gray-600 font-medium">Weight Regain
                             Support</a>
                     </div>
@@ -354,13 +317,13 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                         <i data-feather="plus" class="accordion-icon w-5 h-5 transition-transform"></i>
                     </button>
                     <div class="mobile-submenu overflow-hidden pl-4 space-y-1 bg-gray-50 rounded-lg mb-2">
-                        <a href="/international-patients.php"
+                        <a href="/international-patients"
                             class="block px-3 py-3 text-gray-600 font-medium">Overseas Patient
                             Guide</a>
-                        <a href="/international-bariatric.php"
+                        <a href="/international-bariatric"
                             class="block px-3 py-3 text-gray-600 font-medium">Bariatric Medical
                             Travel</a>
-                        <a href="/patient-journey.php"
+                        <a href="/patient-journey"
                             class="block px-3 py-3 text-gray-600 font-medium">International Patient
                             Journey</a>
                     </div>
@@ -373,14 +336,14 @@ $mobile_btn_class = $is_home ? 'text-white' : 'text-gray-700';
                         <i data-feather="plus" class="accordion-icon w-5 h-5 transition-transform"></i>
                     </button>
                     <div class="mobile-submenu overflow-hidden pl-4 space-y-1 bg-gray-50 rounded-lg mb-2">
-                        <a href="/resources.php"
+                        <a href="/resources"
                             class="block px-3 py-3 text-gray-600 font-medium">FAQs & Guides</a>
-                        <a href="/testimonials.php"
+                        <a href="/testimonials"
                             class="block px-3 py-3 text-gray-600 font-medium">Success Stories</a>
                     </div>
                 </div>
 
-                <a href="/contact.php"
+                <a href="/contact"
                     class="block font-bold text-lg px-2 py-3 rounded-lg text-gray-700">Contact</a>
 
                 <div class="pt-4">

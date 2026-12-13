@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | SCOD Clinic (DPDP Act 2023 Compliant)</title>
-    <meta name="description"
-        content="Read SCOD Clinic's Privacy Policy compliant with India's Digital Personal Data Protection (DPDP) Act, 2023. Learn how your health and personal data is collected, secured, and managed.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"

@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">When is Bariatric Surgery Recommended?</span>
         </nav>
@@ -112,14 +112,14 @@ include __DIR__ . '/../includes/header.php';
     <p class="pigmentation-cta-text">
     Learn when bariatric surgery is recommended, including BMI criteria, health conditions, and eligibility factors for safe and effective weight loss treatment.
     </p>
-    <a class="pigmentation-cta-button" href="https://scodclinic.com/contact.php" target="_blank">
+    <a class="pigmentation-cta-button" href="/contact" target="_blank">
       Book Your Appointment Today
     </a>
 
 
 <h2 class="wp-block-heading"><strong>Understanding Bariatric Surgery</strong></h2>
 
-<p><strong><a href="https://scodclinic.com/services/bariatric-surgery.php">Bariatric Surgery in Delhi</a></strong> refers to a group of surgical procedures designed to help individuals lose weight by altering the digestive system. These procedures work by reducing the size of the stomach, limiting food intake, and in some cases, changing how the body absorbs nutrients. It is especially beneficial for people who are unable to achieve long-term weight loss through traditional methods and are at risk of serious health conditions.</p>
+<p><strong><a href="/services/bariatric-surgery">Bariatric Surgery in Delhi</a></strong> refers to a group of surgical procedures designed to help individuals lose weight by altering the digestive system. These procedures work by reducing the size of the stomach, limiting food intake, and in some cases, changing how the body absorbs nutrients. It is especially beneficial for people who are unable to achieve long-term weight loss through traditional methods and are at risk of serious health conditions.</p>
 
 <p>The primary goal of bariatric surgery is not just weight reduction but also improving obesity-related diseases such as diabetes, high blood pressure, and sleep apnea. With advancements in medical technology, most bariatric procedures today are performed using minimally invasive techniques, making them safer and ensuring faster recovery.</p>
 
@@ -303,7 +303,7 @@ include __DIR__ . '/../includes/header.php';
 <li>Need for lifelong supplements</li>
 </ul>
 
-<p>However, when done by an expert like <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong>, risks are minimized significantly.</p>
+<p>However, when done by an expert like <strong><a href="/about">Dr. Arush Sabharwal</a></strong>, risks are minimized significantly.</p>
 
 <h2 class="wp-block-heading"><strong>Pre-Surgery Evaluation</strong></h2>
 
@@ -368,7 +368,7 @@ include __DIR__ . '/../includes/header.php';
     <p class="pigmentation-cta-text">
     Learn when bariatric surgery is recommended, including BMI criteria, health conditions, and eligibility factors for safe and effective weight loss treatment.
     </p>
-    <a class="pigmentation-cta-button" href="https://scodclinic.com/contact.php" target="_blank">
+    <a class="pigmentation-cta-button" href="/contact" target="_blank">
       Book Your Appointment Today
     </a>
 
@@ -377,7 +377,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>Deciding when is bariatric surgery recommended depends on multiple factors including BMI, health conditions, and lifestyle challenges. It is not a cosmetic procedure but a medically necessary treatment for obesity and related diseases.</p>
 
-<p>If you are struggling with long-term weight issues and associated health risks, consulting an experienced specialist like <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong> can help you understand the right time and type of surgery for your condition.</p>
+<p>If you are struggling with long-term weight issues and associated health risks, consulting an experienced specialist like <strong><a href="/about">Dr. Arush Sabharwal</a></strong> can help you understand the right time and type of surgery for your condition.</p>
 
                 <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">

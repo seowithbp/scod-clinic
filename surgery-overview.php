@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Surgical Services | SCOD Clinic Bariatric & Metabolic Care</title>
-    <meta name="description"
-        content="Explore SCOD Clinic's comprehensive range of surgical services. From bariatric and metabolic surgery to advanced laparoscopic procedures.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -154,7 +152,7 @@
                     <div class="p-8 flex flex-col flex-grow justify-between">
                         <p class="text-gray-600 mb-6 leading-relaxed flex-grow">Procedures like Sleeve Gastrectomy and
                             Gastric Bypass to restrict food intake and reduce hunger.</p><a
-                            href="services/bariatric-surgery.php"
+                            href="/services/bariatric-surgery"
                             class="inline-flex items-center font-bold text-blue-700 hover:underline mt-auto">Learn More
                             <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
                     </div>
@@ -173,7 +171,7 @@
                     <div class="p-8 flex flex-col flex-grow justify-between">
                         <p class="text-gray-600 mb-6 leading-relaxed flex-grow">Minimally invasive solutions for
                             gallstones, hernias, and other abdominal conditions.</p><a
-                            href="services/laparoscopic-surgery.php"
+                            href="/services/laparoscopic-surgery"
                             class="inline-flex items-center font-bold text-indigo-700 hover:underline mt-auto">Learn
                             More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
                     </div>
@@ -192,7 +190,7 @@
                     <div class="p-8 flex flex-col flex-grow justify-between">
                         <p class="text-gray-600 mb-6 leading-relaxed flex-grow">Reconstructive procedures to remove
                             excess skin and restore body shape after weight loss.</p><a
-                            href="services/body-contouring.php"
+                            href="/services/body-contouring"
                             class="inline-flex items-center font-bold text-purple-700 hover:underline mt-auto">Learn
                             More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
                     </div>
@@ -255,10 +253,10 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-3xl md:text-4xl font-bold mb-8">Ready to Take the Next Step?</h2>
             <div class="flex flex-col sm:flex-row gap-6 justify-center">
-                <a href="services/bariatric-surgery.php"
+                <a href="/services/bariatric-surgery"
                     class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                         data-feather="activity" class="w-5 h-5"></i><span>View Bariatric Surgery</span></a>
-                <a href="contact.php"
+                <a href="/contact"
                     class="bg-transparent border-2 border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center space-x-2"><i
                         data-feather="clipboard" class="w-5 h-5"></i><span>Book Appointment</span></a>
             </div>

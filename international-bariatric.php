@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Bariatric Excellence | International Centers - SCOD</title>
-    <meta name="description"
-        content="Bringing SCOD Clinic's surgical excellence to the world. Learn about our international footprint and dedication to providing high-quality bariatric and metabolic care.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link href="./css/custom.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -45,7 +43,7 @@
                     dedicated team for international patients.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-5 items-start">
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2">
                         <i data-feather="send" class="w-5 h-5"></i>
                         <span>Get a Quote</span>
@@ -311,7 +309,7 @@
             <h2 class="text-4xl font-bold mb-6 text-gray-900">Start Your Transformation</h2>
             <p class="text-lg text-gray-600 mb-8">Get a free quote and treatment plan. Our international team responds
                 within 24 hours.</p>
-            <a href="contact.php"
+            <a href="/contact"
                 class="bg-scod text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-lg">Enquire
                 Now</a>
         </div>

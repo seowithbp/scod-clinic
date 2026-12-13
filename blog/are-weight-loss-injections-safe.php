@@ -10,9 +10,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium"><?php echo $page_title; ?></span>
         </nav>
@@ -131,8 +131,8 @@ include __DIR__ . '/../includes/header.php';
 
                 <div class="bg-blue-50 rounded-xl p-6 border border-blue-200 mt-8">
                     <h3 class="font-bold text-lg text-gray-900 mb-3">Consult an Expert</h3>
-                    <p class="text-gray-600 mb-4">This is why consulting an expert like a <a href="/services/bariatric-surgery.php" class="text-scod hover:text-blue-700 font-semibold">Weight Loss Doctor in Delhi</a> is very important before starting treatment.</p>
-                    <a href="/contact.php" class="inline-flex items-center gap-2 bg-scod text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                    <p class="text-gray-600 mb-4">This is why consulting an expert like a <a href="/services/bariatric-surgery" class="text-scod hover:text-blue-700 font-semibold">Weight Loss Doctor in Delhi</a> is very important before starting treatment.</p>
+                    <a href="/contact" class="inline-flex items-center gap-2 bg-scod text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
                         <i data-feather="phone" class="w-4 h-4"></i>
                         Book a Consultation
                     </a>

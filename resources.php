@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patient Resources & FAQs | Preparing for Surgery - SCOD</title>
-    <meta name="description"
-        content="Comprehensive resources for SCOD Clinic patients. Access pre-op checklists, FAQs, and essential guides to ensure a smooth, informed, and successful bariatric surgery journey from start to finish.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link href="./css/custom.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -122,7 +120,7 @@
                         <div class="hidden lg:block mt-8 bg-blue-50 p-6 rounded-2xl border border-blue-100">
                             <h4 class="font-bold text-scod mb-2">Still have questions?</h4>
                             <p class="text-sm text-gray-600 mb-4">Our dedicated coordinators are here to help.</p>
-                            <a href="contact.php"
+                            <a href="/contact"
                                 class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center">
                                 Contact Support <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
                             </a>
@@ -170,7 +168,7 @@
                         specific medical needs.
                     </p>
                     <div class="flex flex-col sm:flex-row justify-start gap-6">
-                        <a href="contact.php"
+                        <a href="/contact"
                             class="bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center">
                             <i data-feather="activity" class="w-5 h-5 mr-2"></i>
                             Book Consultation

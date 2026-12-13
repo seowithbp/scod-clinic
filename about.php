@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Arush Sabharwal | Chairman & Chief Surgeon at SCOD Clinic</title>
-    <meta name="description"
-        content="Meet Dr. Arush Sabharwal, a pioneer in bariatric and metabolic surgery with 15+ years of global experience.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -481,7 +479,7 @@
             <p class="text-blue-100 mb-8 max-w-2xl mx-auto">Book a consultation with Dr. Arush Sabharwal to discuss your
                 personalized weight loss plan.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="contact.php"
+                <a href="/contact"
                     class="inline-flex items-center bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg"><i
                         data-feather="calendar" class="w-5 h-5 mr-2"></i>Book Consultation</a>
                 <a href="tel:+918130130489"

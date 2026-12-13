@@ -10,16 +10,12 @@ if (!isset($location) || !isset($slug)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallbladder Surgeon in <?php echo htmlspecialchars($location); ?> | Dr. Arush Sabharwal</title>
-    <meta name="description"
-        content="Seeking an experienced gallbladder surgeon in <?php echo htmlspecialchars($location); ?>? Consult Dr. Arush Sabharwal for safe, painless laparoscopic gallbladder stone surgery (cholecystectomy) and rapid recovery.">
+    <?php include __DIR__ . '/../includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <meta name="robots" content="index, follow">   
-    <link rel="canonical" href="https://scodclinic.com/gallbladder-surgeon-in-<?php echo htmlspecialchars($slug); ?>" />
     <script>tailwind.config = { theme: { extend: { colors: { scod: '#1876AA' }, fontFamily: { sans: ['"Nunito Sans"', 'sans-serif'] } } } }</script>
     <script src="https://unpkg.com/feather-icons"></script>
     <link rel="stylesheet" href="<?php echo $path_prefix; ?>css/custom.css">
@@ -46,30 +42,6 @@ if (!isset($location) || !isset($slug)) {
     </style>
     
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Dr. Arush Sabharwal: Gallbladder Surgeon in <?php echo htmlspecialchars($location); ?>, Delhi, India | Laparoscopic Cholecystectomy & Gallstone Removal Specialist",
-  "image": "https://scodclinic.com/assets/scod/dr-arush-final-image.png",
-  "@id": "https://scodclinic.com/gallbladder-surgeon-in-<?php echo htmlspecialchars($slug); ?>",
-  "url": "https://scodclinic.com/gallbladder-surgeon-in-<?php echo htmlspecialchars($slug); ?>",
-  "telephone": "8130130489",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "66A/2, New Rohtak Rd, Block 67, Karol Bagh",
-    "addressLocality": "New Delhi",
-    "postalCode": "110005",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 28.6583642,
-    "longitude": 77.1937378
-  }  
-}
-</script>
-
-<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -332,7 +304,7 @@ if (!isset($location) || !isset($slug)) {
                     </p>
                     <p class="text-gray-600 leading-relaxed mb-6 text-lg">Using high-definition 4K endoscopic visualization and ultra-fine instrumentation, Dr. Sabharwal ensures gentle handling of delicate biliary anatomy, eliminating the risk of recurrent attacks and enabling same-day or 24-hour discharge.</p>
                     <blockquote class="text-xl font-medium text-gray-800 italic mb-8 relative z-10">"Gallbladder surgery through modern laparoscopy allows patients to return to their normal lives pain-free in just days, completely eliminating the fear of sudden, debilitating gallstone attacks."</blockquote>
-                    <a href="<?php echo $path_prefix; ?>about.php"
+                    <a href="/about"
                         class="inline-flex items-center space-x-2 bg-scod text-white px-8 py-4 rounded-full font-bold hover:bg-blue-700 transition-all shadow-lg"><span>View Full Profile</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>
             </div>
@@ -448,7 +420,7 @@ if (!isset($location) || !isset($slug)) {
                             class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-scod hover:text-white hover:border-scod transition-all duration-300 shadow-sm bg-white"><i
                                 data-feather="chevron-right" class="w-5 h-5"></i></button>
                     </div>
-                    <a href="<?php echo $path_prefix; ?>resources.php"
+                    <a href="/resources"
                         class="inline-flex items-center space-x-2 text-scod font-bold hover:text-blue-700 transition-colors"><span>View All Stories</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>
             </div>

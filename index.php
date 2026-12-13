@@ -3,10 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SCOD Clinic- Surgical Center for Obesity and Diabetes</title>
-  <meta name="description"
-    content="Transform your life at SCOD Clinic, Delhi's premier institute for bariatric & metabolic surgery. Led by Dr. Arush Sabharwal, we offer advanced, minimally invasive weight loss solutions.">
-  <link rel="canonical" href="https://scodclinic.com/">
+  <?php include __DIR__ . '/includes/seo.php'; ?>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +59,7 @@
             you need to achieve lasting results.
           </p>
           <div class="flex flex-col sm:flex-row gap-5 items-start w-full sm:w-auto">
-            <a href="contact.php"
+            <a href="/contact"
               class="group bg-scod text-white px-8 py-4 rounded-full font-bold text-sm uppercase tracking-wider hover:bg-blue-700 transition-all duration-300 shadow-[0_0_20px_rgba(24,118,170,0.4)] hover:shadow-[0_0_30px_rgba(24,118,170,0.6)] min-w-[260px] text-center flex justify-center items-center border-2 border-transparent">
               <span>Book Consultation</span>
               <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
@@ -95,7 +92,7 @@
             care, surgical excellence, and long-term treatment for a healthier future.
           </p>
           <div class="flex items-center space-x-8 relative">
-            <a href="about.php"
+            <a href="/about"
               class="bg-scod text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-800 transition-colors z-20 shadow-lg">
               More About Us
             </a>
@@ -230,11 +227,11 @@
               </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 pt-6 border-t border-gray-100">
-              <a href="services/bariatric-surgery.php"
+              <a href="/services/bariatric-surgery"
                 class="inline-flex items-center justify-center space-x-2 bg-scod text-white px-8 py-4 rounded-xl text-base font-bold hover:bg-scod/90 transition-all duration-300 shadow-lg shadow-blue-900/10">
                 <span>Schedule Consultation</span><i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
               </a>
-              <a href="services/bariatric-surgery.php"
+              <a href="/services/bariatric-surgery"
                 class="inline-flex items-center justify-center space-x-2 bg-white text-gray-700 px-8 py-4 rounded-xl text-base font-bold border border-gray-200 hover:bg-gray-50 hover:border-gray-300 transition-all duration-300">
                 <span>Learn More</span>
               </a>
@@ -298,10 +295,10 @@
               </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 pt-6 border-t border-gray-100"><a
-                href="services/laparoscopic-surgery.php"
+                href="/services/laparoscopic-surgery"
                 class="inline-flex items-center justify-center space-x-2 bg-scod text-white px-8 py-4 rounded-xl text-base font-bold hover:bg-scod/90 transition-all duration-300 shadow-lg shadow-blue-900/10"><span>Schedule
                   Consultation</span><i data-feather="arrow-right" class="w-4 h-4 ml-1"></i></a><a
-                href="services/laparoscopic-surgery.php"
+                href="/services/laparoscopic-surgery"
                 class="inline-flex items-center justify-center space-x-2 bg-white text-gray-700 px-8 py-4 rounded-xl text-base font-bold border border-gray-200 hover:bg-gray-50 hover:border-gray-300 transition-all duration-300"><span>Learn
                   More</span></a></div>
           </div>
@@ -363,10 +360,10 @@
               </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 pt-6 border-t border-gray-100"><a
-                href="services/body-contouring.php"
+                href="/services/body-contouring"
                 class="inline-flex items-center justify-center space-x-2 bg-scod text-white px-8 py-4 rounded-xl text-base font-bold hover:bg-scod/90 transition-all duration-300 shadow-lg shadow-blue-900/10"><span>Schedule
                   Consultation</span><i data-feather="arrow-right" class="w-4 h-4 ml-1"></i></a><a
-                href="services/body-contouring.php"
+                href="/services/body-contouring"
                 class="inline-flex items-center justify-center space-x-2 bg-white text-gray-700 px-8 py-4 rounded-xl text-base font-bold border border-gray-200 hover:bg-gray-50 hover:border-gray-300 transition-all duration-300"><span>Learn
                   More</span></a></div>
           </div>
@@ -423,7 +420,7 @@
                 in Single-Incision Surgery</span></div>
           </div>
           <div class="flex items-center gap-6">
-            <a href="about.php"
+            <a href="/about"
               class="inline-flex items-center space-x-3 bg-scod text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-scod/90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
               <span>View Full Profile</span><i data-feather="arrow-right" class="w-5 h-5"></i>
             </a>
@@ -540,7 +537,7 @@
               class="text-scod">stories</span></h2>
           <p class="text-xl text-gray-500">Real patients, real results.</p>
         </div>
-        <div class="mb-4 md:mb-0"><a href="testimonials.php"
+        <div class="mb-4 md:mb-0"><a href="/testimonials"
             class="group flex items-center gap-2 text-scod font-bold text-lg hover:gap-3 transition-all"><span>View All
               Stories</span><i data-feather="arrow-right" class="w-5 h-5"></i></a></div>
       </div>
@@ -757,7 +754,7 @@
           <h2 class="text-4xl md:text-5xl font-bold text-gray-900">Read more <span class="text-scod">stories</span></h2>
         </div>
         <div class="mb-2 md:mb-0">
-          <a href="testimonials.php"
+          <a href="/testimonials"
             class="group flex items-center gap-2 text-scod font-bold text-lg hover:gap-3 transition-all">
             <span>View All Reviews</span>
             <i data-feather="arrow-right" class="w-5 h-5"></i>

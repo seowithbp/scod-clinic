@@ -10,16 +10,12 @@ if (!isset($location) || !isset($slug)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bariatric Surgeon in <?php echo htmlspecialchars($location); ?> | Dr. Arush Sabharwal</title>
-    <meta name="description"
-        content="Seeking an experienced bariatric surgeon in <?php echo htmlspecialchars($location); ?>? Dr. Arush Sabharwal offers advanced weight loss surgery, safe procedures, and personalized bariatric care.">
+    <?php include __DIR__ . '/../includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-     <meta name="robots" content="index, follow">   
-    <link rel="canonical" href="https://scodclinic.com/bariatric-surgeon-in-<?php echo htmlspecialchars($slug); ?>" />
     <script>tailwind.config = { theme: { extend: { colors: { scod: '#1876AA' }, fontFamily: { sans: ['"Nunito Sans"', 'sans-serif'] } } } }</script>
     <script src="https://unpkg.com/feather-icons"></script>
     <link rel="stylesheet" href="<?php echo $path_prefix; ?>css/custom.css">
@@ -46,30 +42,6 @@ if (!isset($location) || !isset($slug)) {
     </style>
     
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Dr. Arush Sabharwal: Bariatric Surgeon in <?php echo htmlspecialchars($location); ?>, India | Diabetes, Weight Loss, Body Contouring, Dietician in <?php echo htmlspecialchars($location); ?>",
-  "image": "",
-  "@id": "",
-  "url": "",
-  "telephone": "8130130489",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "66A/2, New Rohtak Rd, Block 67, Karol Bagh",
-    "addressLocality": "New Delhi",
-    "postalCode": "110005",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 28.6583642,
-    "longitude": 77.1937378
-  }  
-}
-</script>
-
-<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -162,10 +134,10 @@ include __DIR__ . '/../includes/header.php';
                     for sustainable weight loss, diabetes remission, and PCOD management. Reclaim your health with
                     minimally invasive precision.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
-                    <a href="<?php echo $path_prefix; ?>contact.php"
+                    <a href="/contact"
                         class="bg-white text-scod px-8 py-3 rounded-full font-bold text-base hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
                             data-feather="calendar" class="w-5 h-5"></i><span>Book Assessment</span></a>
-                    <a href="<?php echo $path_prefix; ?>resources.php"
+                    <a href="/resources"
                         class="bg-transparent border-2 border-white/30 backdrop-blur-sm text-white px-8 py-3 rounded-full font-bold text-base hover:bg-white/10 transition-all flex items-center justify-center space-x-2"><i
                             data-feather="download" class="w-5 h-5"></i><span>Pre-Op Checklist</span></a>
                 </div>
@@ -375,7 +347,7 @@ include __DIR__ . '/../includes/header.php';
                     <blockquote class="text-xl font-medium text-gray-800 italic mb-8 relative z-10">"My mission is not
                         just to perform surgery, but to partner with patients in their journey towards a healthier, more
                         active life."</blockquote>
-                    <a href="<?php echo $path_prefix; ?>about.php"
+                    <a href="/about"
                         class="inline-flex items-center space-x-2 bg-scod text-white px-8 py-4 rounded-full font-bold hover:bg-blue-700 transition-all shadow-lg"><span>View
                             Full Profile</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>
@@ -425,7 +397,7 @@ include __DIR__ . '/../includes/header.php';
                             class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:bg-scod hover:text-white hover:border-scod transition-all duration-300 shadow-sm bg-white"><i
                                 data-feather="chevron-right" class="w-5 h-5"></i></button>
                     </div>
-                    <a href="<?php echo $path_prefix; ?>resources.php"
+                    <a href="/resources"
                         class="inline-flex items-center space-x-2 text-scod font-bold hover:text-blue-700 transition-colors"><span>View
                             All Stories</span><i data-feather="arrow-right" class="w-4 h-4"></i></a>
                 </div>

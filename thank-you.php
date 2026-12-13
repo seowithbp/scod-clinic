@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You | SCOD Clinic</title>
-    <meta name="description" content="Thank you for contacting SCOD Clinic. Our team will get back to you shortly.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -52,7 +51,7 @@
                     </ul>
                 </div>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="index.php"
+                    <a href="/"
                         class="inline-flex items-center bg-scod text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-lg"><i
                             data-feather="home" class="w-5 h-5 mr-2"></i>Back to Home</a>
                     <a href="tel:+918130130489"

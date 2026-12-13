@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact SCOD Clinic | Locations in Delhi, Noida & Chandigarh</title>
-    <meta name="description"
-        content="Contact SCOD Clinic for expert weight loss consultation. Visit our state-of-the-art centers in Delhi, Noida, and Chandigarh. Start your life-transforming journey toward sustainable health today.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link href="./css/custom.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>

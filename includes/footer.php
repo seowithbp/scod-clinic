@@ -47,7 +47,7 @@ $footer_locations = [
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-16">
             <!-- Brand -->
             <div class="lg:col-span-5 space-y-6">
-                <a href="/index.php"
+                <a href="/"
                     class="inline-block bg-white/5 p-3 rounded-xl backdrop-blur-sm">
                     <img src="/assets/scod/Scod-Logo-Big-Size-180x74.webp" alt="SCOD Logo"
                         class="h-10 w-auto object-contain brightness-0 invert">
@@ -72,42 +72,42 @@ $footer_locations = [
                 <h3 class="text-white font-bold text-lg mb-6 relative inline-block">Quick Links<span
                         class="absolute -bottom-2 left-0 w-8 h-1 bg-scod rounded-full"></span></h3>
                 <ul class="space-y-3">
-                    <li><a href="/index.php"
+                    <li><a href="/"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Home</a>
                     </li>
-                    <li><a href="/about-clinic.php"
+                    <li><a href="/about-clinic"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>About
                             SCOD Clinic</a></li>
-                    <li><a href="/services/index.php"
+                    <li><a href="/services/"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Treatments</a>
                     </li>
-                    <li><a href="/feel-great-system.php"
+                    <li><a href="/feel-great-system"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Plant-Based
                             Nutrition (FGS)</a></li>
-                    <li><a href="/patient-journey.php"
+                    <li><a href="/patient-journey"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Patient
                             Journey</a></li>
-                    <li><a href="/resources.php"
+                    <li><a href="/resources"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Resources
                             & FAQ</a></li>
-                    <li><a href="/testimonials.php"
+                    <li><a href="/testimonials"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Success
                             Stories</a></li>
-                    <li><a href="/contact.php"
+                    <li><a href="/contact"
                             class="text-slate-400 hover:text-scod transition-colors flex items-center group text-sm"><i
                                 data-feather="arrow-right"
                                 class="w-3 h-3 mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all duration-300"></i>Contact

@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Shivani Sabharwal | Consultant Gynaecologist & Laparoscopic Surgeon</title>
-    <meta name="description"
-        content="Meet Dr. Shivani Sabharwal, an expert in minimally invasive gynaecological procedures with extensive training in laparoscopic surgery and women's healthcare.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -45,7 +43,7 @@
                         <a href="#expertise"
                             class="bg-scod text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-lg">View
                             Expertise</a>
-                        <a href="contact.php"
+                        <a href="/contact"
                             class="group flex items-center space-x-3 bg-white text-scod border border-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all"><span>Book
                                 Appointment</span></a>
                     </div>
@@ -536,10 +534,10 @@
                 <p class="text-gray-600 text-lg mb-8 max-w-2xl mx-auto">Experience comprehensive women's healthcare with
                     advanced minimally invasive techniques</p>
                 <div class="flex flex-wrap gap-4 justify-center">
-                    <a href="contact.php"
+                    <a href="/contact"
                         class="bg-scod text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-lg inline-flex items-center space-x-2"><span>Book
                             Appointment</span><i data-feather="calendar" class="w-5 h-5"></i></a>
-                    <a href="testimonials.php"
+                    <a href="/testimonials"
                         class="bg-white text-scod border-2 border-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all inline-flex items-center space-x-2"><span>Patient
                             Stories</span></a>
                 </div>

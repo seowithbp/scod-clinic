@@ -116,9 +116,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">What not to Eat after Hernia Surgery?</span>
         </nav>
@@ -465,7 +465,7 @@ include __DIR__ . '/../includes/header.php';
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
                         Previous: Why is My Stomach Bigger after Hernia Surgery?
                     </a>
-                    <a href="/blog/index.php" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         All Blog Posts
                         <i data-feather="arrow-right" class="w-4 h-4"></i>
                     </a>

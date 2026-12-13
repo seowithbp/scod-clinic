@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Success Stories & Patient Testimonials | SCOD Clinic</title>
-    <meta name="description"
-        content="Be inspired by real life-transformations. Read patient success stories and watch video testimonials about their incredible weight loss journeys and health recoveries at SCOD Clinic under our expert care.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -105,7 +103,7 @@
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="transformations-grid"></div>
             <div class="mt-16 text-center">
-                <a href="contact.php"
+                <a href="/contact"
                     class="inline-flex items-center space-x-3 bg-scod text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-blue-700 transition-all shadow-xl hover:-translate-y-1">
                     <span>Begin Your Own Journey</span>
                     <i data-feather="arrow-right" class="w-5 h-5"></i>

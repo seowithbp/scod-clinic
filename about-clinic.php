@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About SCOD Clinic | Global Leaders in Metabolic Wellness</title>
-    <meta name="description"
-        content="Discover SCOD Clinic's 100-year medical legacy. Learn about our expert multidisciplinary team, patient-centric approach, and commitment to world-class metabolic care.">
+    <?php include __DIR__ . '/includes/seo.php'; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
@@ -381,7 +379,7 @@
                             class="mt-8 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between text-sm text-gray-500 gap-4">
                             <p class="flex items-center"><i data-feather="activity" class="w-4 h-4 mr-2"></i>Integrated
                                 care with bariatric protocols.</p>
-                            <a href="contact.php" class="font-bold text-scod hover:underline flex items-center">Book
+                            <a href="/contact" class="font-bold text-scod hover:underline flex items-center">Book
                                 Appointment <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i></a>
                         </div>
                     </div>
@@ -424,7 +422,7 @@
                             class="mt-8 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between text-sm text-gray-500 gap-4">
                             <p class="flex items-center"><i data-feather="activity" class="w-4 h-4 mr-2"></i>Integrated
                                 care with bariatric protocols.</p>
-                            <a href="contact.php" class="font-bold text-scod hover:underline flex items-center">Book
+                            <a href="/contact" class="font-bold text-scod hover:underline flex items-center">Book
                                 Appointment <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i></a>
                         </div>
                     </div>
@@ -467,7 +465,7 @@
                             class="mt-8 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between text-sm text-gray-500 gap-4">
                             <p class="flex items-center"><i data-feather="activity" class="w-4 h-4 mr-2"></i>Integrated
                                 care with bariatric protocols.</p>
-                            <a href="contact.php" class="font-bold text-scod hover:underline flex items-center">Book
+                            <a href="/contact" class="font-bold text-scod hover:underline flex items-center">Book
                                 Appointment <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i></a>
                         </div>
                     </div>
@@ -509,7 +507,7 @@
                             class="mt-8 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between text-sm text-gray-500 gap-4">
                             <p class="flex items-center"><i data-feather="activity" class="w-4 h-4 mr-2"></i>Integrated
                                 care with bariatric protocols.</p>
-                            <a href="contact.php" class="font-bold text-scod hover:underline flex items-center">Book
+                            <a href="/contact" class="font-bold text-scod hover:underline flex items-center">Book
                                 Appointment <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i></a>
                         </div>
                     </div>
@@ -630,7 +628,7 @@
             <p class="text-blue-100 mb-8 max-w-2xl mx-auto">Experience world-class care rooted in a century of medical
                 excellence. Schedule your consultation today.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="contact.php"
+                <a href="/contact"
                     class="inline-flex items-center bg-white text-scod px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg"><i
                         data-feather="calendar" class="w-5 h-5 mr-2"></i>Book Consultation</a>
                 <a href="tel:+918130130489"

@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">Is Ozempic Used for Weight Loss? {Key Insights}</span>
         </nav>
@@ -105,7 +105,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="blog-content">
 <p>Ozempic, a medication originally designed to manage type 2 diabetes, has recently gained attention for its role in weight management. Many people today are searching for answers to questions like is Ozempic used for weight loss and how effective it really is. The growing interest comes from real-world results where individuals taking Ozempic have experienced noticeable weight reduction along with improved control over appetite and cravings.</p>
 
-<p>When discussing ozempic for weight loss, it is important to understand that it is not a standalone solution but part of a broader medical approach to obesity. Under proper guidance from experts such as a <strong><a href="https://scodclinic.com/services/bariatric-surgery.php">Weight Loss Surgeon in Delhi</a></strong>, Dr. Arush Sabharwal, this medication can support individuals who struggle with excess weight despite diet and exercise. With the right combination of lifestyle changes and medical supervision, Ozempic has become a promising option for achieving sustainable weight loss.</p>
+<p>When discussing ozempic for weight loss, it is important to understand that it is not a standalone solution but part of a broader medical approach to obesity. Under proper guidance from experts such as a <strong><a href="/services/bariatric-surgery">Weight Loss Surgeon in Delhi</a></strong>, Dr. Arush Sabharwal, this medication can support individuals who struggle with excess weight despite diet and exercise. With the right combination of lifestyle changes and medical supervision, Ozempic has become a promising option for achieving sustainable weight loss.</p>
 
 <h2 class="wp-block-heading"><strong>Understanding Ozempic</strong></h2>
 
@@ -171,7 +171,7 @@ include __DIR__ . '/../includes/header.php';
 <li>Have tried diet and exercise, but did not get the desired results</li>
 </ul>
 
-<p>It is important to consult a specialist, such as <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong>, to determine if this medication is suitable for you.</p>
+<p>It is important to consult a specialist, such as <strong><a href="/about">Dr. Arush Sabharwal</a></strong>, to determine if this medication is suitable for you.</p>
 
 <p><strong>How Much Weight Can You Lose with Ozempic?</strong></p>
 
@@ -307,7 +307,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>However, it is not a magic solution. For best results, it must be combined with healthy lifestyle changes and proper medical guidance.</p>
 
-<p>If you are struggling with obesity and not seeing results with traditional methods, medications like Ozempic or expert consultation with professionals such as a <strong><a href="https://scodclinic.com/services/bariatric-surgery.php">Weight Loss Surgeon in Delhi</a>, <a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a>,</strong> can help you take the next step toward a healthier life.</p>
+<p>If you are struggling with obesity and not seeing results with traditional methods, medications like Ozempic or expert consultation with professionals such as a <strong><a href="/services/bariatric-surgery">Weight Loss Surgeon in Delhi</a>, <a href="/about">Dr. Arush Sabharwal</a>,</strong> can help you take the next step toward a healthier life.</p>
 
                 <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">

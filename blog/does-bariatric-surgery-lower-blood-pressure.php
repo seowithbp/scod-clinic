@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">Does Bariatric Surgery Lower Blood Pressure?</span>
         </nav>
@@ -105,7 +105,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="blog-content">
 <p>High blood pressure (hypertension) is one of the most common health problems linked to obesity. Many people who struggle with excess weight also face issues like heart disease, diabetes, and poor circulation. A common question people ask is: Does bariatric surgery lower blood pressure? The answer is yes—bariatric surgery can significantly improve and even normalize blood pressure levels in many patients.</p>
 
-<p>When performed by an experienced specialist like <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong>, bariatric surgery not only helps in weight loss but also improves overall metabolic health, including blood pressure control.</p>
+<p>When performed by an experienced specialist like <strong><a href="/about">Dr. Arush Sabharwal</a></strong>, bariatric surgery not only helps in weight loss but also improves overall metabolic health, including blood pressure control.</p>
 
 <h2 class="wp-block-heading"><strong>Understanding Obesity and High Blood Pressure</strong></h2>
 

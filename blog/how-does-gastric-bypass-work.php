@@ -68,9 +68,9 @@ include __DIR__ . '/../includes/header.php';
     <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 mt-20">
         <!-- Breadcrumb -->
         <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8">
-            <a href="/index.php" class="hover:text-scod">Home</a>
+            <a href="/" class="hover:text-scod">Home</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <a href="/blog/index.php" class="hover:text-scod">Blog</a>
+            <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <span class="text-scod font-medium">How Does Gastric Bypass Work?</span>
         </nav>
@@ -121,7 +121,7 @@ include __DIR__ . '/../includes/header.php';
 <li>Alters hunger and fullness hormones</li>
 </ul>
 
-<p>Because of these combined effects, <a href="https://scodclinic.com/services/bariatric-surgery.php" target="_blank" rel="noreferrer noopener"><strong>Gastric Bypass Surgery in Delhi</strong></a> is often recommended for people who have not achieved long-term weight loss through diet, exercise, or medications.</p>
+<p>Because of these combined effects, <a href="/services/bariatric-surgery" target="_blank" rel="noreferrer noopener"><strong>Gastric Bypass Surgery in Delhi</strong></a> is often recommended for people who have not achieved long-term weight loss through diet, exercise, or medications.</p>
 
 <h2 class="wp-block-heading">How Does Gastric Bypass Work?</h2>
 
@@ -333,7 +333,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>Patients are usually encouraged to walk within hours after surgery and resume daily activities gradually.</p>
 
-<p>For patients considering surgery, consulting an experienced specialist like <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong> helps ensure proper guidance and long-term success.</p>
+<p>For patients considering surgery, consulting an experienced specialist like <strong><a href="/about">Dr. Arush Sabharwal</a></strong> helps ensure proper guidance and long-term success.</p>
 
 <h2 class="wp-block-heading">Long-Term Results of Gastric Bypass</h2>
 
@@ -375,7 +375,7 @@ include __DIR__ . '/../includes/header.php';
 
 <p>Understanding how does gastric bypass work helps patients make an informed and confident decision about their weight-loss journey. This surgery is not just about eating less; it works by reducing stomach size, limiting calorie absorption, and positively changing hunger-related hormones. Because of this combined effect, gastric bypass supports steady, long-term weight loss and also helps improve serious health conditions such as diabetes, high blood pressure, and sleep apnea when lifestyle changes are followed properly.</p>
 
-<p>When performed with proper evaluation, guidance, and long-term follow-up, <a href="https://scodclinic.com/services/bariatric-surgery.php" target="_blank" rel="noreferrer noopener"><strong>Gastric Bypass Surgery in Delhi</strong></a> has shown excellent success outcomes for eligible patients. Choosing an experienced bariatric surgeon like <strong><a href="https://scodclinic.com/about.php">Dr. Arush Sabharwal</a></strong> plays a crucial role in safety, recovery, and sustained results. With commitment to dietary changes, physical activity, and medical care, gastric bypass can be a life-changing step toward better health, improved confidence, and enhanced quality of life.</p>
+<p>When performed with proper evaluation, guidance, and long-term follow-up, <a href="/services/bariatric-surgery" target="_blank" rel="noreferrer noopener"><strong>Gastric Bypass Surgery in Delhi</strong></a> has shown excellent success outcomes for eligible patients. Choosing an experienced bariatric surgeon like <strong><a href="/about">Dr. Arush Sabharwal</a></strong> plays a crucial role in safety, recovery, and sustained results. With commitment to dietary changes, physical activity, and medical care, gastric bypass can be a life-changing step toward better health, improved confidence, and enhanced quality of life.</p>
 
                 <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">
