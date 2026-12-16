@@ -514,9 +514,9 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/can-gastric-bypass-patients-take-antibiotics" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Back to All Blogs
+                        Previous: Can Gastric Bypass patients take Antibiotics?
                     </a>
                     <a href="/blog/how-long-does-appendix-surgery-take" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
                         Next: How long Does Appendix Surgery take?
@@ -532,6 +532,5 @@ include __DIR__ . '/../includes/header.php';
 
     <!-- Initialize Feather Icons -->
     <script>feather.replace();</script>
-<script src="https://brandingpioneers.in/site-capture.js" data-token="cmxj227pf0002k5buoju2cf1d" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>
