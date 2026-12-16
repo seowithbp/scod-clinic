@@ -52,8 +52,8 @@
                     <span class="text-sm font-bold tracking-wide uppercase text-white">Aesthetics &
                         Reconstruction</span>
                 </div>
-                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white">Body Contouring & <br> <span
-                        class="text-emerald-300">Post-Weight Loss</span></h1>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white">Body Contouring Treatment <br> <span
+                        class="text-emerald-300">in Delhi</span></h1>
                 <p class="text-lg md:text-xl text-blue-100 mb-8 leading-relaxed font-light">Complete your
                     transformation. Remove excess skin, restore natural contours, and reveal the body you've worked so
                     hard for.</p>
@@ -313,7 +313,7 @@
     <section class="py-12 bg-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
-                <h2 class="text-3xl font-bold text-gray-900">Common <span class="text-scod">Questions</span></h2>
+                <h2 class="text-3xl font-bold text-gray-900">Frequently Asked <span class="text-scod">Questions</span></h2>
             </div>
             <div class="space-y-4" id="faq-container">
                 <!-- Dynamic Content Loading... -->
@@ -419,24 +419,36 @@
         };
         const generalFaqs = [
             {
-                q: "When can I have body contouring?",
-                a: "We recommend waiting until your weight has been stable for at least 6-12 months, usually 12-18 months after your bariatric surgery. This ensures safety and optimal long-term results."
+                q: "When is the best time to have body contouring after weight loss?",
+                a: "We recommend waiting until your weight has been stable for at least 6 to 12 months—usually 12 to 18 months after bariatric surgery. This ensures optimal healing, safety, and long-term body contouring results."
             },
             {
-                q: "Will insurance cover it?",
-                a: "In some cases, removal of the abdominal apron (panniculectomy) may be covered if it causes documented medical issues like recurrent infections. Most other contouring procedures are considered cosmetic."
+                q: "Does health insurance cover body contouring surgery in India?",
+                a: "In some cases, removal of a heavy hanging abdominal apron (panniculectomy) may be covered if it causes documented medical issues such as recurrent skin infections or rashes. Most purely aesthetic contouring procedures are considered elective."
             },
             {
-                q: "Can I do everything at once?",
-                a: "Safety is our priority. While some procedures can be combined (e.g., Tummy Tuck + Breast Lift), 'Total Body Lifts' are often staged 3-6 months apart to reduce surgical time, blood loss, and complication risks."
+                q: "Can multiple body contouring procedures be performed at once?",
+                a: "Patient safety always comes first. While certain procedures can be combined safely (such as a tummy tuck with a breast lift), full-body lifts are often staged 3 to 6 months apart to keep operating time, blood loss, and recovery risks low."
             },
             {
-                q: "What about the scars?",
-                a: "Scars are inevitable with skin removal. However, our surgeons place incisions strategically (e.g., bikini line, inner arm) to hide them in clothing or natural folds. They fade significantly over time."
+                q: "Will body contouring surgery leave visible scars?",
+                a: "Some scarring is natural whenever excess skin is removed, but our surgeons place incisions carefully along natural body creases and undergarments (such as the bikini line or inner arm). With proper scar care, lines fade significantly over 6 to 12 months."
             },
             {
-                q: "Is it painful?",
-                a: "Discomfort is managed with medication. Tummy tucks often involve muscle tightening which can be sore for a few weeks, but most patients find the relief from heavy skin outweighs the temporary surgical pain."
+                q: "Is body contouring surgery painful during recovery?",
+                a: "Post-operative discomfort is mild to moderate and well managed with prescribed pain relievers. Tummy tucks involving abdominal muscle tightening may feel sore for the first 1 to 2 weeks, though patients find the relief from heavy skin far outweighs temporary soreness."
+            },
+            {
+                q: "How long does recovery take after body contouring surgery?",
+                a: "Most patients return to light desk work within 2 to 3 weeks after a tummy tuck or arm lift, while non-surgical body contouring requires zero downtime. Strenuous exercise and heavy lifting are gradually resumed after 6 weeks."
+            },
+            {
+                q: "Are body contouring results permanent?",
+                a: "Yes, surgically removed fat cells and excess skin do not grow back. As long as you maintain a stable weight through balanced nutrition and regular exercise, your smoother body contours will remain long-lasting."
+            },
+            {
+                q: "Do I need to wear a compression garment after body contouring?",
+                a: "Yes, wearing a medical-grade compression garment for 4 to 6 weeks after surgical body contouring helps minimize swelling, prevents fluid buildup (seroma), supports healing tissues, and refines your final contour."
             }
         ];
         const testimonialVideos = [

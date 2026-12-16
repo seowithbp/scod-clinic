@@ -450,9 +450,9 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/is-body-contouring-safe" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Back to All Blogs
+                        Previous: Is Body Contouring Safe? {Complete Guide}
                     </a>
                     <a href="/blog/can-you-have-bariatric-surgery-after-a-heart-attack" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
                         Next: Can You have Bariatric Surgery after a Heart attack?
