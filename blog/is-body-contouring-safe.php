@@ -442,9 +442,9 @@ include __DIR__ . '/../includes/header.php';
 
                 <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
-                    <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
+                    <a href="/blog/how-gallbladder-stones-are-formed" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
-                        Back to All Blogs
+                        Previous: How Gallbladder Stones are formed?
                     </a>
                     <a href="/blog/can-gastric-bypass-patients-take-antibiotics" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
                         Next: Can Gastric Bypass patients take Antibiotics?
