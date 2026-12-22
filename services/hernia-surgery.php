@@ -53,7 +53,7 @@
                     <span class="text-sm font-bold tracking-wide uppercase">General & Advanced Surgery</span>
                 </div>
                 <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white">Hernia Surgery <br> <span class="text-emerald-300">in Delhi</span></h1>
-                <p class="text-lg md:text-xl text-blue-100 mb-8 leading-relaxed font-light">Keyhole and open repair for groin, belly button and incisional hernias, planned with Dr. Arush Sabharwal at SCOD Clinic.</p>
+                <p class="text-lg md:text-xl text-blue-100 mb-8 leading-relaxed font-light">Assessment and keyhole repair for groin, belly button and incisional hernias, planned with Dr. Arush Sabharwal at SCOD Clinic.</p>
                 <div class="flex flex-col sm:flex-row gap-5">
                     <a href="/contact"
                         class="bg-white text-scod px-8 py-3 rounded-full font-bold text-base hover:bg-gray-100 transition-all shadow-lg flex items-center justify-center space-x-2"><i
