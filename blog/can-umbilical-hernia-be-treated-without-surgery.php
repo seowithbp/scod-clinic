@@ -124,7 +124,7 @@ include __DIR__ . '/../includes/header.php';
                     Quick Answer for Readers
                 </h2>
                 <p class="text-gray-700 leading-relaxed">
-                    <strong>Can umbilical hernia be treated without surgery?</strong> In adults, an umbilical hernia cannot heal, shrink, or cure itself without surgical intervention. While non-surgical options like watchful waiting, wearing an abdominal binder, and avoiding heavy strain can temporarily control symptoms, surgery remains the only medical treatment that permanently repairs the tear in the abdominal wall.
+                    <strong>Can umbilical hernia be treated without surgery?</strong> In adults, an umbilical hernia cannot heal, shrink, or cure itself without surgical intervention. While non-surgical options like watchful waiting, wearing an abdominal binder, and avoiding heavy strain can temporarily control symptoms, only surgery closes the gap in the abdominal wall. A small, painless hernia can sometimes be watched. See a surgeon if it hurts, grows or cannot be pushed back.
                 </p>
             </div>
 
@@ -194,6 +194,9 @@ include __DIR__ . '/../includes/header.php';
                     <li>Avoid smoking, as chronic smoker’s cough increases abdominal strain significantly.</li>
                 </ol>
 
+                <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Umbilical Hernia Size in Adults: Does a Small One Need Surgery?</h2>
+                <div class="overflow-x-auto my-6"><table class="w-full text-left border-collapse"><thead><tr><th class="p-3 border-b border-gray-200">Size of the gap</th><th class="p-3 border-b border-gray-200">Called</th><th class="p-3 border-b border-gray-200">What is usually discussed</th></tr></thead><tbody><tr><td class="p-3 border-b border-gray-200">About 1 cm</td><td class="p-3 border-b border-gray-200">Small</td><td class="p-3 border-b border-gray-200">Can sometimes be watched if painless. Often closed with stitches if repaired.</td></tr><tr><td class="p-3 border-b border-gray-200">1 to 4 cm</td><td class="p-3 border-b border-gray-200">Medium</td><td class="p-3 border-b border-gray-200">Repair is usually advised.</td></tr><tr><td class="p-3 border-b border-gray-200">More than 4 cm</td><td class="p-3 border-b border-gray-200">Large</td><td class="p-3 border-b border-gray-200">Repair with mesh is often planned.</td></tr></tbody></table></div>
+<p>Size is only one part. Pain, growth and your general health matter as much. The <a href="https://www.nhs.uk/conditions/umbilical-hernia-repair/" target="_blank" rel="noopener noreferrer" class="text-scod hover:text-blue-700 font-semibold">NHS</a> says surgery is usually recommended for adults because the hernia is unlikely to get better by itself.</p>
                 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Risks of Leaving an Umbilical Hernia Untreated</h2>
                 <p>While waiting may seem convenient, ignoring a progressive bulge carries genuine health risks. Over time, abdominal pressure pushes organs into the gap, leading to serious surgical complications:</p>
 
@@ -216,11 +219,11 @@ include __DIR__ . '/../includes/header.php';
                 </div>
 
                 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Modern Solutions: Laparoscopic Hernia Repair</h2>
-                <p>The good news is that hernia surgery today is vastly different from traditional open operations. With advancements in modern surgical technology, patients can achieve a complete cure with minimal discomfort and rapid recovery.</p>
+                <p>The good news is that hernia surgery today is vastly different from traditional open operations. With advancements in modern surgical technology, most patients go home the same day or the next day.</p>
 
-                <p>If you are looking for advanced treatment options, opting for <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgery in Delhi</a> allows you to undergo keyhole repair through 2 to 3 microscopic incisions. During laparoscopic repair, a miniature video camera (laparoscope) guides the surgeon as they gently push the bulging tissue back into place and reinforce the abdominal wall with a surgical-grade medical mesh.</p>
+                <p>If you are looking for advanced treatment options, opting for <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgery in Delhi</a> allows you to undergo keyhole repair through 2 to 3 microscopic incisions. During laparoscopic repair, a miniature video camera (laparoscope) guides the surgeon as they gently push the bulging tissue back into place and reinforce the abdominal wall with a surgical-grade medical mesh.</p>
 
-                <p>Under the leadership of expert specialists like <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> at SCOD Clinic, patients experience minimal post-operative discomfort, near-invisible scarring, same-day or 24-hour discharge, and a quick return to normal daily routines.</p>
+                <p>Under the leadership of expert specialists like <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> at SCOD Clinic, patients are assessed first, and the type of repair is chosen by the size of the hernia and their general health.</p>
 
                 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Comparison Table: Non-Surgical Management vs. Laparoscopic Surgery</h2>
                 <p class="mb-4">Here is a quick side-by-side comparison to help you understand your choices:</p>
@@ -238,38 +241,39 @@ include __DIR__ . '/../includes/header.php';
                             <tr>
                                 <td class="px-6 py-4 font-bold text-gray-900">Curative Ability</td>
                                 <td class="px-6 py-4 text-red-600 font-medium">No (Does not repair defect)</td>
-                                <td class="px-6 py-4 text-green-600 font-medium">Yes (Definitive permanent cure)</td>
+                                <td class="px-6 py-4 text-green-600 font-medium">Yes (closes the gap)</td>
                             </tr>
                             <tr>
                                 <td class="px-6 py-4 font-bold text-gray-900">Symptom Control</td>
                                 <td class="px-6 py-4">Temporary compression only</td>
-                                <td class="px-6 py-4">Permanent relief</td>
+                                <td class="px-6 py-4">Relief for most people</td>
                             </tr>
                             <tr>
                                 <td class="px-6 py-4 font-bold text-gray-900">Risk of Complications</td>
                                 <td class="px-6 py-4">Persistent risk of trapped tissue</td>
-                                <td class="px-6 py-4">Prevents strangulation risk</td>
+                                <td class="px-6 py-4">Lowers the risk of trapped tissue; has its own surgical risks</td>
                             </tr>
                             <tr>
                                 <td class="px-6 py-4 font-bold text-gray-900">Recovery Time</td>
                                 <td class="px-6 py-4">N/A (Ongoing management)</td>
-                                <td class="px-6 py-4">3 to 7 days for light routine</td>
+                                <td class="px-6 py-4">1 to 2 weeks off desk work; up to 4 to 6 weeks for full recovery</td>
                             </tr>
                             <tr>
                                 <td class="px-6 py-4 font-bold text-gray-900">Recurrence Rate</td>
                                 <td class="px-6 py-4">High (Bulge persists)</td>
-                                <td class="px-6 py-4">Extremely low (< 1-2% with mesh)</td>
+                                <td class="px-6 py-4">Low, but a hernia can come back</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
                 <h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">Conclusion</h2>
-                <p>To summarize, if you are asking <strong>is umbilical hernia curable without surgery</strong>, the medical consensus is clear: while temporary non-surgical strategies can help manage comfort in mild or high-risk cases, surgery remains the only definitive cure for adult umbilical hernias. Attempting to cure a hernia with home remedies, belts, or heavy exercises can often cause more harm than good.</p>
+                <p>To summarize, if you are asking <strong>is umbilical hernia curable without surgery</strong>, the medical consensus is clear: while temporary non-surgical strategies can help manage comfort in mild or high-risk cases, surgery is the only treatment that closes an adult umbilical hernia. Attempting to cure a hernia with home remedies, belts, or heavy exercises can often cause more harm than good.</p>
 
-                <p>If you or a loved one notice a belly button bulge, scheduling an evaluation with an experienced surgical team is the best step forward. At SCOD Clinic, <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> and our dedicated medical professionals specialize in state-of-the-art keyhole repairs. With advanced <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgery in Delhi</a>, you can enjoy a safe, hassle-free recovery and regain full peace of mind.</p>
+                <p>If you or a loved one notice a belly button bulge, scheduling an evaluation with an experienced surgical team is the best step forward. At SCOD Clinic, <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> and our dedicated medical professionals specialize in state-of-the-art keyhole repairs. With advanced <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgery in Delhi</a>, you get a clear plan for the repair and the weeks after it.</p>
 
-                                <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
+                                <p class="text-sm text-gray-500 mt-8"><strong>Sources:</strong> <a href="https://www.nhs.uk/conditions/umbilical-hernia-repair/" target="_blank" rel="noopener noreferrer" class="underline">NHS: Umbilical hernia</a>.</p>
+<div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">
                         Frequently Asked Questions
                     </h2>

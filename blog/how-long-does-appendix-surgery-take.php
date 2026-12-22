@@ -163,7 +163,7 @@ include __DIR__ . '/../includes/header.php';
                     <span>Quick Answer: How Long Does Appendix Surgery Take?</span>
                 </div>
                 <p class="text-gray-800 text-base leading-relaxed">
-                    An uncomplicated appendix removal surgery (appendectomy) usually takes 30 to 60 minutes from the first incision to closing the skin. When you include anesthesia preparation before the operation and waking up in the recovery room afterward, the total time away from your family is typically 2 to 3 hours. If the appendix has ruptured or formed an abscess, surgery may take 60 to 120 minutes.
+                    An uncomplicated appendix removal surgery (appendectomy) usually takes 30 to 60 minutes from the first incision to closing the skin. When you include anesthesia preparation before the operation and waking up in the recovery room afterward, the total time away from your family is typically 2 to 3 hours. If the appendix has ruptured or formed an abscess, surgery may take 60 to 120 minutes. Having keyhole surgery? See the <a href="/blog/how-long-does-laparoscopic-appendectomy-surgery-take" class="text-scod font-semibold hover:underline">laparoscopic appendectomy time</a> by type of case.
                 </p>
             </div>
 

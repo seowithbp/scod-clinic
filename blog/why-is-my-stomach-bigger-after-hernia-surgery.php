@@ -35,7 +35,7 @@ include __DIR__ . '/../includes/header.php';
         }
       },
       "datePublished": "2026-10-03",
-      "dateModified": "2026-10-03"
+      "dateModified": "2026-12-22"
     }
     </script>
     <script type="application/ld+json">
@@ -43,6 +43,7 @@ include __DIR__ . '/../includes/header.php';
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "Will my stomach go down after hernia surgery?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for most people. Swelling is worst in the first few days and usually settles over 2 to 6 weeks. Belly fat, loose skin or separated stomach muscles will not change with a hernia repair. Call your surgeon if the swelling is growing, very painful or comes with fever or vomiting."}},
         {
           "@type": "Question",
           "name": "Why is my stomach bigger after hernia surgery?",
@@ -158,7 +159,7 @@ include __DIR__ . '/../includes/header.php';
                         Direct Answer / Quick Summary
                     </h2>
                     <p class="text-gray-700 leading-relaxed">
-                        If you are wondering Why is My Stomach Bigger after Hernia Surgery, the simple answer is that postoperative abdominal distension is a standard, expected part of healing. It is caused by four primary factors: <strong>surgical inflammation and tissue edema</strong>, <strong>residual carbon dioxide gas</strong> from laparoscopic procedures, <strong>temporary bowel sluggishness (constipation and trapped intestinal gas)</strong> caused by anesthesia and painkillers, and benign <strong>fluid pockets called seromas</strong> that fill the space where the hernia used to be. In most patients, visible stomach swelling after hernia surgery peaks during the first 72 hours and gradually disappears over 2 to 6 weeks.
+                        If you are wondering Why is My Stomach Bigger after Hernia Surgery, the simple answer is that postoperative abdominal distension is common and usually part of normal healing. It is caused by four primary factors: <strong>surgical inflammation and tissue edema</strong>, <strong>residual carbon dioxide gas</strong> from laparoscopic procedures, <strong>temporary bowel sluggishness (constipation and trapped intestinal gas)</strong> caused by anesthesia and painkillers, and benign <strong>fluid pockets called seromas</strong> that fill the space where the hernia used to be. In most patients, visible stomach swelling after hernia surgery peaks during the first 72 hours and gradually disappears over 2 to 6 weeks.
                     </p>
                 </div>
 
@@ -171,7 +172,7 @@ include __DIR__ . '/../includes/header.php';
                 </p>
 
                 <p class="mb-6 leading-relaxed">
-                    Seeing your Stomach Bigger after Hernia Surgery is one of the most common post-operative experiences. This 2026 guide explains why post-surgical abdominal enlargement happens, how to differentiate normal swelling from red flags, and how to recover smoothly with expert advice from a leading <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgeon in Delhi NCR</a> like <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a>.
+                    Seeing your Stomach Bigger after Hernia Surgery is one of the most common post-operative experiences. This 2026 guide explains why post-surgical abdominal enlargement happens, how to differentiate normal swelling from red flags, and how to recover smoothly with expert advice from a leading <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgeon in Delhi NCR</a> like <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a>.
                 </p>
 
                 <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">7 Reasons Why Your Stomach Looks or Feels Bigger After Hernia Surgery</h2>
@@ -433,6 +434,10 @@ include __DIR__ . '/../includes/header.php';
                     </ul>
                 </div>
 
+                <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Will My Stomach Shrink After Hernia Repair?</h2>
+                <p class="mb-6 leading-relaxed">The swelling will. For most people the belly gets smaller over 2 to 6 weeks as the gas, fluid and constipation settle. A lump at the old hernia site can take a few months to go. The bulge from the hernia itself should also be gone.</p>
+                <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Can You Have a Flat Stomach After Hernia Surgery?</h2>
+                <p class="mb-6 leading-relaxed">Hernia repair closes a gap in the muscle. It does not remove belly fat or loose skin, and it does not bring together stomach muscles that separated after pregnancy (diastasis recti). If your belly was round before surgery for these reasons, it will still be round after the swelling goes. Once your surgeon allows it, usually after 4 to 6 weeks, walking, gradual core exercise and weight loss can help. Losing extra weight also puts less strain on the repair.</p>
                 <h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">When to Contact Your Surgeon: Warning Signs and Red Flags</h2>
 
                 <p class="mb-6 leading-relaxed">
@@ -455,16 +460,26 @@ include __DIR__ . '/../includes/header.php';
                 </p>
 
                 <p class="mb-6 leading-relaxed">
-                    As a renowned <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgeon in Delhi NCR</a>, <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> uses cutting-edge keyhole and robotic techniques that preserve abdominal wall integrity and dramatically reduce recovery time. If you have concerns about post-surgical swelling or need an expert evaluation, our surgical team is here to support you at every stage.
+                    As a renowned <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold">Laparoscopic Hernia Surgeon in Delhi NCR</a>, <a href="https://scodclinic.com/about" class="text-scod hover:text-blue-700 font-semibold">Dr. Arush Sabharwal</a> uses cutting-edge keyhole and robotic techniques that preserve abdominal wall integrity and dramatically reduce recovery time. If you have concerns about post-surgical swelling or need an expert evaluation, our surgical team is here to support you at every stage.
                 </p>
 
                 <!-- FAQ Section -->
-                                <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
+                                <p class="text-sm text-gray-500 mt-8"><strong>Sources:</strong> <a href="https://www.nhs.uk/conditions/inguinal-hernia-repair/" target="_blank" rel="noopener noreferrer" class="underline">NHS: Inguinal hernia repair</a>.</p>
+<div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">
                         Frequently Asked Questions
                     </h2>
 
                     <div class="space-y-4">
+                        <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
+                                <span class="pr-4">Will my stomach go down after hernia surgery?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
+                                Yes, for most people. Swelling is worst in the first few days and usually settles over 2 to 6 weeks. Belly fat, loose skin or separated stomach muscles will not change with a hernia repair. Call your surgeon if the swelling is growing, very painful or comes with fever or vomiting.
+                            </div>
+                        </details>
                         <!-- FAQ 1 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">

@@ -204,7 +204,7 @@ include __DIR__ . '/../includes/header.php';
 
                 <p class="mb-6">It is important to understand that abdominal hernias—including hernias that develop after keyhole operations—do not heal on their own with time, exercise, or medications. Because a hernia is a physical structural gap in the muscle wall, definitive correction requires surgical repair.</p>
 
-                <p class="mb-6">Fortunately, modern surgical advancements make hernia repair safe, highly successful, and minimally invasive. When addressed promptly, a port-site hernia can usually be repaired through advanced <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a>.</p>
+                <p class="mb-6">Fortunately, modern surgical advancements make hernia repair safe, highly successful, and minimally invasive. When addressed promptly, a port-site hernia can usually be repaired through advanced <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a>.</p>
 
                 <div class="space-y-6 my-6">
                     <div class="border-l-4 border-scod pl-4">

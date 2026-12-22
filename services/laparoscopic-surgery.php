@@ -140,6 +140,7 @@
             <div class="min-h-[400px]" id="procedure-content-container">
                 <!-- Populated by JS -->
             </div>
+            <p class="text-center mt-8 text-gray-600">Have a groin, belly button or scar hernia? Read about <a href="/services/hernia-surgery" class="text-scod font-semibold hover:underline">hernia surgery in Delhi</a>.</p>
         </div>
     </section>
     <!-- DOCTOR PROFILE SECTION -->

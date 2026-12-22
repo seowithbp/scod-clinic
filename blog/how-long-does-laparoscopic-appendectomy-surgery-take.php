@@ -36,7 +36,7 @@ include __DIR__ . '/../includes/header.php';
         }
       },
       "datePublished": "2026-02-13",
-      "dateModified": "2026-02-13"
+      "dateModified": "2026-12-22"
     }
     </script>
     <script type="application/ld+json">
@@ -44,6 +44,7 @@ include __DIR__ . '/../includes/header.php';
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "How long does a lap appy take if the appendix has burst?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 60 to 90 minutes, sometimes longer. The surgeon has to wash out the infection and may leave a small drain. You will also need a longer course of antibiotics and a longer hospital stay."}},
         {
           "@type": "Question",
           "name": "How long does a laparoscopic appendectomy take?",
@@ -103,15 +104,17 @@ include __DIR__ . '/../includes/header.php';
 
             <!-- Article Content -->
             <div class="blog-content">
+<div class="bg-blue-50 border-l-4 border-scod p-5 rounded-r-xl my-6">
+                    <p class="text-sm font-semibold text-scod uppercase tracking-wide mb-1">Quick answer</p>
+                    <p class="text-gray-800 text-base leading-relaxed m-0">A laparoscopic appendectomy usually takes <strong>30 to 60 minutes</strong>. If the appendix has burst or formed an abscess, it can take <strong>60 to 90 minutes or more</strong>. With anaesthesia and time to wake up, expect to be away from your family for about <strong>2 to 3 hours</strong>. Most people go home in 1 to 2 days.</p>
+                </div>
 <p>When someone is diagnosed with appendicitis, one of the first questions they ask is: how long does laparoscopic appendectomy surgery take? It is completely natural to want to know how much time the surgery will take, how long you will stay in the hospital, and how soon you can return to normal life.</p>
 
-<p>A laparoscopic appendectomy is a minimally invasive procedure used to remove an inflamed appendix. Compared with open surgery, it usually involves smaller incisions, less pain, and a faster recovery. In this detailed guide, we will explain the laparoscopic appendectomy surgery time, the factors that affect it, what happens before after surgery, and what you can expect during recovery.</p>
+<p>A laparoscopic appendectomy is a minimally invasive procedure used to remove an inflamed appendix. Compared with open surgery, it usually involves smaller incisions, less pain, and a faster recovery. In this detailed guide, we will explain the laparoscopic appendectomy surgery time, the factors that affect it, what happens before and after surgery, and what you can expect during recovery.</p>
 
 
-    <h2 class="pigmentation-cta-title">How Long Does Laparoscopic Appendectomy Surgery Take?</h2>
-    <p class="pigmentation-cta-text">
-    Learn how long laparoscopic appendectomy surgery takes, factors affecting timing, recovery steps, and what to expect before and after the procedure.
-    </p>
+    <h2 class="pigmentation-cta-title">Been told you need your appendix removed?</h2>
+    <p class="pigmentation-cta-text">Bring your scan and blood reports. Our surgical team will explain the operation, the stay and the recovery. If the pain is severe, go straight to an emergency department.</p>
     <a class="pigmentation-cta-button" href="https://scodclinic.com/contact" target="_blank">
       Book Your Appointment Today
     </a>
@@ -139,7 +142,9 @@ include __DIR__ . '/../includes/header.php';
 
 <h2 class="wp-block-heading">How Long Does Laparoscopic Appendectomy Surgery Take?</h2>
 
-<p>The most common question remains: how long does laparoscopic appendectomy surgery take.</p>
+<p>Here is the usual time for each type of case, from the first cut to the last stitch:</p>
+<div class="overflow-x-auto my-6"><table class="w-full text-left border-collapse"><thead><tr><th class="p-3 border-b border-gray-200">Situation</th><th class="p-3 border-b border-gray-200">Operation time</th><th class="p-3 border-b border-gray-200">Usual hospital stay</th></tr></thead><tbody><tr><td class="p-3 border-b border-gray-200">Simple appendicitis, keyhole surgery</td><td class="p-3 border-b border-gray-200">30 to 60 minutes</td><td class="p-3 border-b border-gray-200">1 to 2 days</td></tr><tr><td class="p-3 border-b border-gray-200">Burst appendix or abscess</td><td class="p-3 border-b border-gray-200">60 to 90 minutes, sometimes longer</td><td class="p-3 border-b border-gray-200">2 to 3 days or more, with antibiotics</td></tr><tr><td class="p-3 border-b border-gray-200">Keyhole changed to open surgery</td><td class="p-3 border-b border-gray-200">Longer than planned</td><td class="p-3 border-b border-gray-200">Depends on the infection</td></tr></tbody></table></div>
+<p>The <a href="https://www.nhs.uk/conditions/appendicitis/" target="_blank" rel="noopener noreferrer">NHS</a> gives about one hour as the usual time.</p>
 
 <h3 class="wp-block-heading"><strong>Average Surgery Time</strong></h3>
 
@@ -153,9 +158,10 @@ include __DIR__ . '/../includes/header.php';
 
 <p>However, this is just the operating time. The total time spent in the operating room may be slightly longer because of <a href="https://en.wikipedia.org/wiki/Anesthesia">anaesthesia</a> preparation and positioning.</p>
 
+<h2 class="wp-block-heading">Why Does It Take 2 to 3 Hours If Surgery Is Only One Hour?</h2>
+<ul><li><strong>Before:</strong> checks, drip, antibiotics and anaesthesia.</li><li><strong>Surgery:</strong> three small cuts, removing the appendix, cleaning the area and closing.</li><li><strong>After:</strong> waking up in the recovery room before you go to the ward.</li></ul>
+<p>If your family is waiting, a longer operation does not always mean a problem. Ask the ward staff for an update. For open surgery times and a step-by-step day plan, see <a href="/blog/how-long-does-appendix-surgery-take">how long appendix surgery takes, stage by stage</a>.</p>
 <h2 class="wp-block-heading">Factors That Affect Laparoscopic Appendectomy Surgery Time</h2>
-
-<figure class="wp-block-image size-full"><img src="https://scodclinic.com/blog/wp-content/uploads/2026/02/visual-selection-2026-02-19T155216.921.png" alt="Factors That Affect Laparoscopic Appendectomy Surgery Time" class="wp-image-220"/></figure>
 
 <p>The duration of surgery can vary from patient to patient. Here are the main factors that influence how long laparoscopic appendectomy surgery takes:</p>
 
@@ -263,9 +269,7 @@ include __DIR__ . '/../includes/header.php';
 
 <h2 class="wp-block-heading">Is Laparoscopic Appendectomy Safe?</h2>
 
-<figure class="wp-block-image size-large"><img src="https://scodclinic.com/blog/wp-content/uploads/2026/02/visual-selection-2026-02-19T155442.297-1024x608.png" alt="Is Laparoscopic Appendectomy Safe" class="wp-image-224"/></figure>
-
-<p>Yes, it is considered a safe and standard procedure worldwide.</p>
+<p>It is a common, standard operation, and serious problems are uncommon.</p>
 
 <p>Common benefits include:</p>
 
@@ -316,10 +320,8 @@ include __DIR__ . '/../includes/header.php';
 <p>Recovery is usually smoother compared to open surgery.</p>
 
 
-    <h2 class="pigmentation-cta-title">How Long Does Laparoscopic Appendectomy Surgery Take?</h2>
-    <p class="pigmentation-cta-text">
-    Learn how long laparoscopic appendectomy surgery takes, factors affecting timing, recovery steps, and what to expect before and after the procedure.
-    </p>
+    <h2 class="pigmentation-cta-title">Been told you need your appendix removed?</h2>
+    <p class="pigmentation-cta-text">Bring your scan and blood reports. Our surgical team will explain the operation, the stay and the recovery. If the pain is severe, go straight to an emergency department.</p>
     <a class="pigmentation-cta-button" href="https://scodclinic.com/contact" target="_blank">
       Book Your Appointment Today
     </a>
@@ -329,14 +331,25 @@ include __DIR__ . '/../includes/header.php';
 
 <p>Laparoscopic appendectomy is a safe, minimally invasive procedure that usually takes a short time and offers faster recovery compared to traditional open surgery. Most patients are able to resume light activities within a few days and return to normal routines within a few weeks. Early diagnosis and timely treatment play an important role in ensuring smooth surgery and avoiding complications.</p>
 
-<p>Choosing experienced specialists who regularly perform <strong><a href="https://scodclinic.com/services/laparoscopic-surgery">Laparoscopic Surgery in Delhi</a></strong> can further enhance surgical safety and recovery outcomes. With proper post-operative care, follow-up, and a balanced lifestyle, patients can expect a complete recovery and return to their daily lives without long-term restrictions.</p>
+<p>Choosing experienced specialists who regularly perform <strong><a href="https://scodclinic.com/services/laparoscopic-surgery">Laparoscopic Surgery in Delhi</a></strong> can further enhance surgical safety and recovery outcomes. With proper post-operative care, follow-up, and a balanced lifestyle, most patients recover well and return to their daily lives.</p>
 
-                <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
+                <p>Read next: <a href="/blog/what-to-eat-after-appendix-surgery">what to eat after appendix surgery</a>, <a href="/blog/how-to-get-rid-of-co2-after-laparoscopic-surgery">how to ease gas pain after keyhole surgery</a> and <a href="/blog/what-is-the-normal-size-of-appendix">normal appendix size in mm</a>.</p>
+<p class="text-sm text-gray-500 mt-8"><strong>Sources:</strong> <a href="https://www.nhs.uk/conditions/appendicitis/" target="_blank" rel="noopener noreferrer" class="underline">NHS: Appendicitis</a>; <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/treatment" target="_blank" rel="noopener noreferrer" class="underline">NIDDK: Treatment for appendicitis</a>.</p>
+<div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">
                         Frequently Asked Questions
                     </h2>
 
                     <div class="space-y-4">
+                        <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
+                                <span class="pr-4">How long does a lap appy take if the appendix has burst?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
+                                Usually 60 to 90 minutes, sometimes longer. The surgeon has to wash out the infection and may leave a small drain. You will also need a longer course of antibiotics and a longer hospital stay.
+                            </div>
+                        </details>
                         <!-- FAQ 1 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">

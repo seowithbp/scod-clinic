@@ -347,7 +347,7 @@ include __DIR__ . '/../includes/header.php';
                         Many patients avoid treatment because they fear old-fashioned open surgery, which involved large incisions and prolonged hospital stays. Fortunately, modern medicine has completely revolutionized hernia care through keyhole surgery.
                     </p>
                     <p>
-                        For patients across the National Capital Region, opting for advanced <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a> provides a minimally invasive, high-precision solution.
+                        For patients across the National Capital Region, opting for advanced <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a> provides a minimally invasive, high-precision solution.
                     </p>
 
                     <h3 class="text-xl font-bold text-gray-900 mt-6 mb-3">How Laparoscopic Keyhole Hernia Repair Works:</h3>

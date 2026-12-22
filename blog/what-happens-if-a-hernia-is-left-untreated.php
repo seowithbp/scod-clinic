@@ -307,7 +307,7 @@ include __DIR__ . '/../includes/header.php';
                 <section id="expert-hernia-care" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Safe Laparoscopic Hernia Care at SCOD Clinic</h2>
                     <p>
-                        Do not wait for a manageable bulge to turn into a painful blockage. For patients seeking <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod font-semibold hover:underline">Laparoscopic Hernia Surgery in Delhi</a>, SCOD Clinic provides precision keyhole hernia repair designed for minimal scarring, low postoperative discomfort, and rapid return to daily work.
+                        Do not wait for a manageable bulge to turn into a painful blockage. For patients seeking <a href="/services/hernia-surgery" class="text-scod font-semibold hover:underline">Laparoscopic Hernia Surgery in Delhi</a>, SCOD Clinic provides precision keyhole hernia repair designed for minimal scarring, low postoperative discomfort, and rapid return to daily work.
                     </p>
                     <p>
                         Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our surgical team evaluates inguinal, umbilical, ventral, and incisional hernias carefully to recommend the safest, most durable repair tailored to your health and lifestyle.

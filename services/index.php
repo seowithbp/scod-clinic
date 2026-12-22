@@ -203,7 +203,7 @@
                     </div>
                     <div class="p-8 flex flex-col flex-grow justify-between">
                         <p class="text-gray-600 mb-6 leading-relaxed flex-grow">Minimally invasive solutions for
-                            gallstones, hernias, and other abdominal conditions.</p>
+                            gallstones, <a href="/services/hernia-surgery" class="text-scod font-semibold hover:underline">hernias</a>, and other abdominal conditions.</p>
                         <a href="/services/laparoscopic-surgery"
                             class="inline-flex items-center font-bold text-indigo-700 hover:text-indigo-800 hover:underline mt-auto">
                             Learn More <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>

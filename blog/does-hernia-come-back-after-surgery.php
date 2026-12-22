@@ -405,7 +405,7 @@ include __DIR__ . '/../includes/header.php';
                 </p>
 
                 <p class="mb-6 leading-relaxed">
-                    Because previous surgery creates internal scar tissue, revision repairs require specialized surgical skill. Today, minimally invasive <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a> is the treatment of choice for recurrent hernias.
+                    Because previous surgery creates internal scar tissue, revision repairs require specialized surgical skill. Today, minimally invasive <a href="/services/hernia-surgery" class="text-scod hover:text-blue-700 font-semibold underline">Laparoscopic Hernia Surgery in Delhi</a> is the treatment of choice for recurrent hernias.
                 </p>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">

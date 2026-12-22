@@ -16,6 +16,7 @@ include __DIR__ . '/../includes/header.php';
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "Is an 8 mm or 10 mm gallbladder stone dangerous?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. If it causes no pain, it usually needs no treatment. If you get pain under the right ribs after meals, see a surgeon. Go to an emergency department if you have fever, yellow eyes, repeated vomiting or severe pain."}},
         {
           "@type": "Question",
           "name": "Which size of gallbladder stone is most dangerous?",
@@ -61,7 +62,7 @@ include __DIR__ . '/../includes/header.php';
           "name": "When is surgery needed for a gallbladder stone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Surgery is recommended whenever gallstones cause pain, nausea, fever, or jaundice, or even without symptoms if stones are larger than 20 to 30 mm, accompanied by a porcelain gallbladder, or found in patients with diabetes."
+            "text": "Surgery is usually advised when gallstones cause pain, infection, jaundice or pancreatitis, or when a stone is in the bile duct. Stones that cause no symptoms usually need no treatment. A surgeon may still discuss removal for stones of about 3 cm or more, or for a porcelain gallbladder."
           }
         },
         {
@@ -109,7 +110,7 @@ include __DIR__ . '/../includes/header.php';
         }
       },
       "datePublished": "2026-11-27",
-      "dateModified": "2026-11-27"
+      "dateModified": "2026-12-22"
     }
     </script>
 
@@ -163,7 +164,7 @@ include __DIR__ . '/../includes/header.php';
                     <span>Quick Answer: Which Gallstone Size Is Dangerous?</span>
                 </div>
                 <p class="text-gray-800 text-base leading-relaxed">
-                    Both very small gallbladder stones (under 5 mm) and very large stones (over 20 to 30 mm, or 2 to 3 cm) are dangerous, though for opposite reasons. Small stones under 5 mm can slip out of the gallbladder and block the common bile duct or pancreatic duct, triggering severe jaundice or acute pancreatitis. Large stones over 20 mm get trapped inside the gallbladder, causing painful acute cholecystitis, wall thickening, infection, and a higher long-term risk of gallbladder cancer.
+                    No size is safe or dangerous on its own. Small stones, <strong>under 5 mm</strong>, can slip into the bile duct and cause jaundice or pancreatitis. Large stones, <strong>over 20 to 30 mm</strong>, can block the gallbladder, and stones of 3 cm or more carry a higher long-term cancer risk. Most stones that cause no pain need no treatment. Pain, fever or yellow eyes matter more than the size.
                 </p>
             </div>
 
@@ -177,6 +178,7 @@ include __DIR__ . '/../includes/header.php';
                     <li><a href="#understanding-gallbladder-stones" class="hover:text-scod hover:underline">Understanding Gallbladder Stones</a></li>
                     <li><a href="#small-vs-large-gallstones" class="hover:text-scod hover:underline">Small vs. Large Gallstones: Why Both Extremes Are Risky</a></li>
                     <li><a href="#gallstone-size-chart" class="hover:text-scod hover:underline">Gallstone Size Chart in Millimeters (mm) and Centimeters (cm)</a></li>
+                    <li><a href="#size-and-surgery" class="hover:text-scod hover:underline">5 mm, 8 mm, 10 mm, 15 mm or 20 mm Stone: Do You Need Surgery?</a></li>
                     <li><a href="#why-small-stones-are-dangerous" class="hover:text-scod hover:underline">Why Small Gallbladder Stones (Under 5 mm) Cause Sudden Emergencies</a></li>
                     <li><a href="#medium-gallstones-and-biliary-colic" class="hover:text-scod hover:underline">Medium Gallbladder Stones (5 mm to 20 mm) and Biliary Colic</a></li>
                     <li><a href="#why-large-stones-are-dangerous" class="hover:text-scod hover:underline">Why Large Gallstones (Over 20–30 mm) Are High-Risk</a></li>
@@ -257,6 +259,13 @@ include __DIR__ . '/../includes/header.php';
                     </div>
                 </section>
 
+                <section id="size-and-surgery" class="space-y-4">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">5 mm, 8 mm, 10 mm, 15 mm or 20 mm Stone: Do You Need Surgery?</h2>
+                    <p>Your symptoms decide this, not the number on the report.</p>
+                    <div class="overflow-x-auto my-6"><table class="w-full text-left border-collapse"><thead><tr><th class="p-3 border-b border-gray-200">Your situation</th><th class="p-3 border-b border-gray-200">What is usually advised</th></tr></thead><tbody><tr><td class="p-3 border-b border-gray-200">Any size, no pain, found by chance</td><td class="p-3 border-b border-gray-200">Usually no treatment. Know the warning signs below.</td></tr><tr><td class="p-3 border-b border-gray-200">Any size, repeated pain after meals</td><td class="p-3 border-b border-gray-200">See a surgeon. Removal of the gallbladder is usually discussed.</td></tr><tr><td class="p-3 border-b border-gray-200">Any size, with fever, yellow eyes, vomiting or severe pain</td><td class="p-3 border-b border-gray-200">Emergency care the same day.</td></tr><tr><td class="p-3 border-b border-gray-200">About 30 mm (3 cm) or more, no pain</td><td class="p-3 border-b border-gray-200">Ask a surgeon. The long-term risk is higher, so removal may be discussed.</td></tr></tbody></table></div>
+
+                </section>
+
                 <!-- Section 3 -->
                 <section id="why-small-stones-are-dangerous" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Why Small Gallbladder Stones (Under 5 mm) Cause Sudden Emergencies</h2>
@@ -317,14 +326,14 @@ include __DIR__ . '/../includes/header.php';
                 <section id="when-surgery-is-needed" class="space-y-4">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">When Is Gallbladder Removal Surgery Recommended?</h2>
                     <p>
-                        If you have silent gallstones (no pain or symptoms at all) measuring between 6 mm and 15 mm, your doctor may discuss careful observation. However, surgical removal—called laparoscopic cholecystectomy—is strongly advised in the following situations:
+                        If your gallstones cause no pain or symptoms, you <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment" target="_blank" rel="noopener noreferrer" class="text-scod font-semibold hover:underline">probably do not need treatment</a>, whatever the size on the report. Surgery to remove the gallbladder (laparoscopic cholecystectomy) is usually discussed in these situations:
                     </p>
                     <ul class="list-disc list-inside space-y-2 pl-2">
                         <li>Pain, bloating, or nausea after meals</li>
-                        <li>Stones measuring 20 to 30 mm (2 to 3 cm) or larger, even if painless</li>
+                        <li>Stones of about 30 mm (3 cm) or larger, where removal may be discussed even without pain</li>
                         <li>Multiple small stones under 5 mm with pancreatitis or bile duct sludge</li>
                         <li>Thickened gallbladder wall, polyps with stones, or a porcelain gallbladder</li>
-                        <li>Diabetes, which increases silent gallbladder infection risk</li>
+                        <li>Gallstones that have moved into the bile duct</li>
                     </ul>
                     <p>
                         Unlike kidney stones, gallstones cannot be blasted with shockwaves, and dissolving pills rarely work on larger stones. Learning about the <a href="/blog/is-laparoscopic-surgery-safe" class="text-scod font-semibold hover:underline">safety of keyhole surgery</a> reassures patients, as tiny-incision removal takes under an hour.
@@ -369,13 +378,23 @@ include __DIR__ . '/../includes/header.php';
                 </div>
 
                 <!-- FAQs Section -->
-                <section id="frequently-asked-questions" class="space-y-6 pt-6">
+                <p class="text-sm text-gray-500 mt-8"><strong>Sources:</strong> <a href="https://www.nhs.uk/conditions/gallstones/" target="_blank" rel="noopener noreferrer" class="underline">NHS: Gallstones</a>; <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment" target="_blank" rel="noopener noreferrer" class="underline">NIDDK: Treatment for gallstones</a>.</p>
+<section id="frequently-asked-questions" class="space-y-6 pt-6">
                     <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Frequently Asked Questions</h2>
                     <p class="text-gray-600 text-sm md:text-base">
                         Here are clear answers to the most common questions patients ask about gallbladder stone sizes, risks, and laparoscopic removal:
                     </p>
 
                     <div class="space-y-4">
+                        <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
+                                <span class="pr-4">Is an 8 mm or 10 mm gallbladder stone dangerous?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </summary>
+                            <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
+                                Not by itself. If it causes no pain, it usually needs no treatment. If you get pain under the right ribs after meals, see a surgeon. Go to an emergency department if you have fever, yellow eyes, repeated vomiting or severe pain.
+                            </div>
+                        </details>
                         <!-- FAQ 1 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
@@ -450,7 +469,7 @@ include __DIR__ . '/../includes/header.php';
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                Surgery is recommended whenever gallstones cause pain, nausea, fever, or jaundice, or even without symptoms if stones are larger than 20 to 30 mm, accompanied by a porcelain gallbladder, or found in patients with diabetes.
+                                Surgery is usually advised when gallstones cause pain, infection, jaundice or pancreatitis, or when a stone is in the bile duct. Stones that cause no symptoms usually need no treatment. A surgeon may still discuss removal for stones of about 3 cm or more, or for a porcelain gallbladder.
                             </div>
                         </details>
 
