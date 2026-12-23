@@ -1,9 +1,9 @@
 <?php
 $path_prefix = '../';
 $is_home = false;
-$page_title = 'How long Does Appendix Surgery take?';
-$meta_title = 'How long Does Appendix Surgery take?';
-$meta_description = 'How long does appendix surgery take? Learn the exact duration of laparoscopic vs. open appendectomy, operating room timeline, hospital stay, and recovery by Dr. Arush Sabharwal.';
+$page_title = 'How Long Does Appendix Surgery Take?';
+$meta_title = 'How Long Does Appendix Surgery Take? Time and Stay';
+$meta_description = 'Appendix surgery usually takes about 30 to 60 minutes, and longer if the appendix has burst. See total hospital time, days in hospital and recovery.';
 $canonical_url = 'https://scodclinic.com/blog/how-long-does-appendix-surgery-take';
 $meta_robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 $og_image = 'https://scodclinic.com/blog/media/images/how-long-does-appendix-surgery-take.jpg';
@@ -12,105 +12,97 @@ include __DIR__ . '/../includes/header.php';
 
     <!-- Schema Markup for AEO & Search Engines -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How long does appendix surgery take on average?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A standard uncomplicated laparoscopic appendectomy usually takes 30 to 60 minutes of actual surgical time. When you include anesthesia preparation and waking up in the recovery room, expect to be away from your family for about 2 to 3 hours."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does open appendix surgery take compared to laparoscopic surgery?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both uncomplicated laparoscopic and open appendectomies typically take 30 to 60 minutes. However, open surgery is often used when an appendix has burst, which can extend operating time to 60 to 90 minutes or more because the abdomen must be cleaned thoroughly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does surgery take if the appendix has ruptured?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "If the appendix has perforated or ruptured, surgery typically takes 60 to 120 minutes. The surgeon needs extra time to wash out infected fluid, check surrounding tissues, and sometimes place a temporary surgical drain."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many days do you stay in the hospital after appendix removal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "After an uncomplicated laparoscopic appendix operation, most patients stay 24 hours (one night) or sometimes go home the same day. If the appendix burst before surgery, a 3 to 5 day hospital stay for intravenous antibiotics is common."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take to wake up from anesthesia after appendectomy?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You usually wake up within 10 to 15 minutes after the surgery finishes, and spend 45 to 60 minutes in the recovery room while nurses monitor your vitals and comfort before moving you back to your room."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When can I return to work or school after appendix surgery?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients return to school or desk work within 1 week after laparoscopic appendectomy. Jobs requiring heavy lifting or strenuous physical activity usually need 2 to 4 weeks of healing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is appendix surgery painful afterward?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pain is usually mild to moderate after keyhole surgery and is well controlled with oral pain relievers. Temporary shoulder or upper belly discomfort from surgical gas is common for 1 to 2 days."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you live a completely normal life without an appendix?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Removing an inflamed appendix has no negative effect on digestion, immunity, or long-term health. Once healed, you can eat your normal diet and exercise without restrictions."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "How long does appendix surgery take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The operation usually takes about 30 to 60 minutes. With preparation, anesthesia and recovery, the family may wait about 2 to 3 hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does surgery take for a burst appendix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often about 1 to 2 hours, because infected fluid has to be cleaned out. The time varies with how far the infection has spread."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does appendix surgery take in adults?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is usually about 30 to 60 minutes for simple appendicitis. Earlier belly surgery, severe infection or a hard-to-reach appendix can make it longer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many days do you stay in hospital after appendix removal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many people go home the next day after keyhole surgery for simple appendicitis. After open surgery or a burst appendix, the stay is usually several days."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When can I go back to work or school?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many people return to light work or school within 1 to 2 weeks after keyhole surgery. Heavy work and sport need longer, so ask your surgeon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is appendix surgery painful?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You are asleep during the operation. The cuts are usually sore for some days and pain medicine helps. Shoulder pain from the gas used in keyhole surgery can also happen for a day or two."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you live a normal life without an appendix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. People digest food normally and live normally after the appendix is removed."
+      }
     }
+  ]
+}
     </script>
 
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://scodclinic.com/blog/how-long-does-appendix-surgery-take"
-      },
-      "headline": "How long Does Appendix Surgery take?",
-      "description": "How long does appendix surgery take? Learn the exact duration of laparoscopic vs. open appendectomy, operating room timeline, hospital stay, and recovery by Dr. Arush Sabharwal.",
-      "image": "https://scodclinic.com/blog/media/images/how-long-does-appendix-surgery-take.jpg",
-      "author": {
-        "@type": "Organization",
-        "name": "SCOD Clinic",
-        "url": "https://scodclinic.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SCOD Clinic",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://scodclinic.com/assets/scod/favicon/scod-favicon.PNG"
-        }
-      },
-      "datePublished": "2026-12-06",
-      "dateModified": "2026-12-06"
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://scodclinic.com/blog/how-long-does-appendix-surgery-take"
+  },
+  "headline": "How Long Does Appendix Surgery Take?",
+  "description": "Appendix surgery usually takes about 30 to 60 minutes, and longer if the appendix has burst. See total hospital time, days in hospital and recovery.",
+  "image": "https://scodclinic.com/blog/media/images/how-long-does-appendix-surgery-take.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "SCOD Clinic",
+    "url": "https://scodclinic.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SCOD Clinic",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://scodclinic.com/assets/scod/favicon/scod-favicon.PNG"
     }
+  },
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-24"
+}
     </script>
 
     <!-- Blog Post Content -->
@@ -121,14 +113,14 @@ include __DIR__ . '/../includes/header.php';
             <i data-feather="chevron-right" class="w-4 h-4"></i>
             <a href="/blog/" class="hover:text-scod">Blog</a>
             <i data-feather="chevron-right" class="w-4 h-4"></i>
-            <span class="text-scod font-medium"><?php echo $page_title; ?></span>
+            <span class="text-scod font-medium">How Long Does Appendix Surgery Take?</span>
         </nav>
 
         <!-- Article -->
         <article>
             <header class="mb-10">
                 <span class="inline-block bg-scod text-white text-xs font-bold px-3 py-1 rounded-full mb-4">Laparoscopic Care</span>
-                <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4"><?php echo $page_title; ?></h1>
+                <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">How Long Does Appendix Surgery Take?</h1>
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2">
                         <i data-feather="calendar" class="w-4 h-4"></i>
@@ -148,309 +140,161 @@ include __DIR__ . '/../includes/header.php';
             <!-- Medical Disclaimer -->
             <?php include __DIR__ . '/../includes/medical-disclaimer.php'; ?>
 
+            <div class="bg-blue-50 border-l-4 border-scod p-6 rounded-r-xl mb-10 shadow-sm">
+                <p class="text-gray-800 text-base md:text-lg leading-relaxed"><strong>Appendix surgery usually takes about 30 to 60 minutes.</strong> It can take longer if the appendix has burst or there is a lot of infection. With preparation, anesthesia and time in the recovery room, your family may wait about 2 to 3 hours. Many people go home the next day after keyhole surgery.</p>
+            </div>
+
             <!-- Featured Image -->
             <figure class="mb-10">
-                <img src="/blog/media/images/how-long-does-appendix-surgery-take.jpg" alt="How long Does Appendix Surgery take?" class="w-full rounded-2xl shadow-lg border border-gray-100">
-                <figcaption class="text-xs text-gray-500 mt-2 text-center italic">
-                    <span class="font-semibold text-gray-600">[Surgical Guide]</span> Understanding how long laparoscopic and open appendix surgery take, from operating room prep to home recovery.
-                </figcaption>
+                <img src="/blog/media/images/how-long-does-appendix-surgery-take.jpg" alt="Illustration of keyhole instruments reaching the appendix" width="1024" height="576" class="w-full h-auto rounded-2xl shadow-lg border border-gray-100">
+                <figcaption class="text-xs text-gray-500 mt-2 text-center italic"><span class="font-semibold text-gray-600">[Surgical Guide]</span> How long laparoscopic and open appendix surgery take, from operating room prep to home recovery.</figcaption>
             </figure>
 
-            <!-- AEO Quick Answer Box -->
-            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-scod p-6 rounded-r-2xl mb-10 shadow-sm">
-                <div class="flex items-center gap-2 text-scod font-bold text-lg mb-2">
-                    <i data-feather="zap" class="w-5 h-5 text-scod"></i>
-                    <span>Quick Answer: How Long Does Appendix Surgery Take?</span>
-                </div>
-                <p class="text-gray-800 text-base leading-relaxed">
-                    An uncomplicated appendix removal surgery (appendectomy) usually takes 30 to 60 minutes from the first incision to closing the skin. When you include anesthesia preparation before the operation and waking up in the recovery room afterward, the total time away from your family is typically 2 to 3 hours. If the appendix has ruptured or formed an abscess, surgery may take 60 to 120 minutes. Having keyhole surgery? See the <a href="/blog/how-long-does-laparoscopic-appendectomy-surgery-take" class="text-scod font-semibold hover:underline">laparoscopic appendectomy time</a> by type of case.
-                </p>
-            </div>
+            <!-- Article Content -->
+            <div class="blog-content text-gray-700 text-base md:text-lg">
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Appendix operation time at a glance</h2>
+<div class="overflow-x-auto my-6" style="overflow-x:auto"><table class="w-full bg-white border border-gray-200 shadow-sm" style="min-width:540px"><thead><tr class="bg-scod text-white text-left text-sm font-semibold"><th class="px-4 py-3">Situation</th><th class="px-4 py-3">Usual operation time</th><th class="px-4 py-3">Usual hospital stay</th></tr></thead><tbody class="divide-y divide-gray-200 text-sm md:text-base text-gray-700">
+<tr><td class="px-4 py-3 align-top"><strong>Simple appendicitis, keyhole surgery</strong></td><td class="px-4 py-3 align-top">About 30 to 60 minutes</td><td class="px-4 py-3 align-top">Often home the next day</td></tr>
+<tr><td class="px-4 py-3 align-top"><strong>Simple appendicitis, open surgery</strong></td><td class="px-4 py-3 align-top">About an hour</td><td class="px-4 py-3 align-top">A few days</td></tr>
+<tr><td class="px-4 py-3 align-top"><strong>Burst appendix or abscess</strong></td><td class="px-4 py-3 align-top">About 1 to 2 hours. It varies a lot.</td><td class="px-4 py-3 align-top">Several days, with antibiotics through a drip</td></tr>
+</tbody></table></div>
+<p class="mb-5 leading-relaxed">The <a class="text-scod font-semibold hover:underline" href="https://www.nhs.uk/conditions/appendicitis/" target="_blank" rel="noopener">NHS</a> says the operation usually takes about an hour. In one <a class="text-scod font-semibold hover:underline" href="https://pubmed.ncbi.nlm.nih.gov/17617333/" target="_blank" rel="noopener">hospital study of complicated appendicitis</a>, the average was 55 minutes for keyhole surgery and 70 minutes for open surgery. For more detail, see <a class="text-scod font-semibold hover:underline" href="/blog/how-long-does-laparoscopic-appendectomy-surgery-take">laparoscopic appendectomy time</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Why the total time is longer than the operation</h2>
+<ul class="list-disc pl-6 mb-6 space-y-2">
+<li><strong>Before surgery (about 30 to 60 minutes):</strong> the team checks you, gives fluids and antibiotics through a drip and confirms your details.</li>
+<li><strong>Anesthesia (about 15 to 20 minutes):</strong> you are put to sleep, so you do not feel the operation.</li>
+<li><strong>The operation:</strong> the surgeon removes the appendix through small cuts or one larger cut.</li>
+<li><strong>Recovery room (about an hour):</strong> nurses watch your breathing, blood pressure and pain as you wake up.</li>
+</ul>
+<p class="mb-5 leading-relaxed">If the family waits longer than expected, it does not always mean something is wrong. An emergency theater may be busy, or the surgeon may need to clean out infection.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">What can make appendix surgery take longer?</h2>
+<ul class="list-disc pl-6 mb-6 space-y-2">
+<li><strong>A burst appendix:</strong> infected fluid has to be cleaned out, and a drain may be left for a few days.</li>
+<li><strong>Position:</strong> the appendix may sit behind the bowel, where it is harder to reach.</li>
+<li><strong>Old scar tissue:</strong> earlier operations can make tissues stick together.</li>
+<li><strong>A change of plan:</strong> sometimes keyhole surgery has to become open surgery for safety.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">How long does surgery take if the appendix has burst?</h2>
+<p class="mb-5 leading-relaxed">Often about 1 to 2 hours, but it depends on how far the infection has spread. Some people with an abscess are first treated with antibiotics or a drain, and surgery is planned later. Your surgeon decides after the scan.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Keyhole or open surgery: is there a time difference?</h2>
+<p class="mb-5 leading-relaxed">For simple appendicitis the times are similar. The bigger difference is in recovery. Keyhole surgery uses small cuts, and most people go home and return to normal activity sooner. Read <a class="text-scod font-semibold hover:underline" href="/blog/is-laparoscopic-surgery-safe">is laparoscopic surgery safe</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">How long is recovery after appendix surgery?</h2>
+<div class="overflow-x-auto my-6" style="overflow-x:auto"><table class="w-full bg-white border border-gray-200 shadow-sm" style="min-width:540px"><thead><tr class="bg-scod text-white text-left text-sm font-semibold"><th class="px-4 py-3">Time</th><th class="px-4 py-3">What to expect</th></tr></thead><tbody class="divide-y divide-gray-200 text-sm md:text-base text-gray-700">
+<tr><td class="px-4 py-3 align-top"><strong>First few days</strong></td><td class="px-4 py-3 align-top">Sore cuts, bloating or shoulder pain from the gas. Short walks help.</td></tr>
+<tr><td class="px-4 py-3 align-top"><strong>1 to 2 weeks</strong></td><td class="px-4 py-3 align-top">Many people go back to light work or school after keyhole surgery.</td></tr>
+<tr><td class="px-4 py-3 align-top"><strong>After that</strong></td><td class="px-4 py-3 align-top">Avoid heavy lifting and hard exercise until your surgeon says it is fine. This takes longer after open surgery or a burst appendix.</td></tr>
+</tbody></table></div>
+<p class="mb-5 leading-relaxed">See <a class="text-scod font-semibold hover:underline" href="/blog/what-to-eat-after-appendix-surgery">what to eat after appendix surgery</a> and <a class="text-scod font-semibold hover:underline" href="/blog/how-to-get-rid-of-co2-after-laparoscopic-surgery">how to ease gas pain</a>.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-4">When is it an emergency?</h2>
+<p class="mb-5 leading-relaxed"><strong>Go to hospital right away</strong> if you have belly pain that moves to the lower right side, is getting worse, or comes with fever or vomiting. Do not wait for the pain to settle. An inflamed appendix can burst.</p>
+<p class="mb-5 leading-relaxed">After surgery, call your surgeon for fever, pain that is getting worse, vomiting that does not stop, or redness and pus at a cut.</p>
+<p class="mb-5 leading-relaxed">SCOD Clinic offers <a class="text-scod font-semibold hover:underline" href="/services/laparoscopic-surgery">laparoscopic surgery in Delhi</a>. You can also read about <a class="text-scod font-semibold hover:underline" href="/blog/is-laparoscopic-surgery-covered-by-insurance">insurance cover for laparoscopic surgery</a>.</p>
+<div class="bg-gradient-to-br from-blue-50 via-teal-50/50 to-slate-50 border border-blue-100/80 rounded-[2.5rem] py-10 px-6 my-10 text-center shadow-lg">
+<h3 class="text-gray-900 text-2xl font-bold tracking-tight mb-3">Have a Question About Appendix Surgery?</h3>
+<p class="text-gray-600 text-base max-w-3xl mx-auto mb-6 leading-relaxed">Speak to the team at SCOD Clinic about your reports, the operation and recovery. For severe belly pain, go to the nearest emergency department.</p>
+<a href="/contact" class="inline-flex items-center justify-center bg-[#b88c4c] hover:bg-[#a67c3e] text-white font-semibold text-base px-8 py-3.5 rounded-full transition-all duration-300 shadow-md hover:shadow-lg">Book an Appointment</a>
+</div>
+<div class="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-200 shadow-sm flex flex-col md:flex-row gap-6 items-center my-10">
+<img src="/assets/scod/dr-arush-final-image.png" alt="Dr. Arush Sabharwal" width="96" height="96" loading="lazy" class="w-24 h-24 rounded-full object-cover shadow-md border-2 border-scod shrink-0">
+<div class="space-y-2 text-center md:text-left">
+<h3 class="text-lg font-bold text-gray-900"><a href="/about" class="hover:underline">Dr. Arush Sabharwal</a></h3>
+<p class="text-sm text-gray-600">MBBS, MS, Fellowship in Bariatric &amp; Advanced Laparoscopic Surgery. Founder, SCOD Clinic, Delhi.</p>
+</div>
+</div>
 
-            <!-- Table of Contents -->
-            <div class="bg-white rounded-2xl p-6 md:p-8 border border-gray-200 mb-10 shadow-sm">
-                <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-                    <i data-feather="list" class="w-5 h-5 text-scod"></i>
-                    Table of Contents
-                </h3>
-                <ol class="space-y-2 text-sm md:text-base text-gray-600 list-decimal list-inside">
-                    <li><a href="#understanding-appendix-surgery" class="hover:text-scod hover:underline">Understanding Appendicitis and Appendix Surgery</a></li>
-                    <li><a href="#laparoscopic-vs-open-duration" class="hover:text-scod hover:underline">Laparoscopic vs. Open Appendix Surgery Time</a></li>
-                    <li><a href="#step-by-step-or-timeline" class="hover:text-scod hover:underline">Step-by-Step Timeline: Prep, Surgery, and Wake-Up</a></li>
-                    <li><a href="#factors-that-affect-time" class="hover:text-scod hover:underline">Factors That Can Make Appendix Surgery Take Longer</a></li>
-                    <li><a href="#hospital-stay-after-removal" class="hover:text-scod hover:underline">Hospital Stay After Appendix Removal</a></li>
-                    <li><a href="#appendicitis-recovery-timeline" class="hover:text-scod hover:underline">Home Recovery Timeline: Week by Week</a></li>
-                    <li><a href="#expert-appendix-care" class="hover:text-scod hover:underline">Expert Laparoscopic Appendix Care at SCOD Clinic</a></li>
-                    <li><a href="#final-thoughts" class="hover:text-scod hover:underline">Final Thoughts</a></li>
-                    <li><a href="#frequently-asked-questions" class="hover:text-scod hover:underline">Frequently Asked Questions</a></li>
-                </ol>
-            </div>
-
-            <!-- Blog Post Body Text -->
-            <div class="prose prose-blue max-w-none space-y-8 text-gray-700 leading-relaxed text-base md:text-lg">
-
-                <!-- Opening Paragraphs -->
-                <div class="space-y-4">
-                    <p>
-                        When sharp lower-right belly pain suddenly turns into a diagnosis of appendicitis, everything tends to move very quickly. Between emergency blood tests, an abdominal ultrasound or CT scan, and signing surgical consent forms, patients and their families naturally want to know one practical detail right away: how long will the operation actually take?
-                    </p>
-                    <p>
-                        Knowing the realistic surgical clock—including anesthesia preparation time, the keyhole procedure itself, and recovery room monitoring—takes away much of the anxiety for loved ones waiting outside. Whether your surgery is a straightforward early appendicitis or a more complex case, understanding each stage helps you prepare calmly for both the operation and the quick recovery ahead.
-                    </p>
-                </div>
-
-                <!-- Section 1 -->
-                <section id="understanding-appendix-surgery" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Understanding Appendicitis and Appendix Surgery</h2>
-                    <p>
-                        Your appendix is a small, finger-shaped pouch attached to the start of your large intestine on the lower right side of your belly. When its narrow opening becomes blocked by hardened stool, swollen lymph tissue, or infection, bacteria multiply inside, causing painful inflammation known as appendicitis.
-                    </p>
-                    <p>
-                        Because an inflamed appendix can swell and burst within 24 to 72 hours, doctors usually recommend prompt surgical removal, medically called an <a href="https://en.wikipedia.org/wiki/Appendectomy" target="_blank" rel="noopener noreferrer" class="text-scod hover:underline font-medium">appendectomy</a>. Removing the appendix cures the infection permanently and does not affect digestion or daily life afterward.
-                    </p>
-                </section>
-
-                <!-- Section 2 -->
-                <section id="laparoscopic-vs-open-duration" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Laparoscopic vs. Open Appendix Surgery Time</h2>
-                    <p>
-                        Today, surgeons perform most appendix removals using minimally invasive keyhole tools rather than a single large cut. Both methods are safe and effective, though their surgical duration and recovery feel quite different:
-                    </p>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
-                        <div class="bg-gray-50 rounded-xl p-5 border border-gray-200">
-                            <h4 class="font-bold text-gray-900 mb-2">Laparoscopic Appendectomy (30 to 60 Minutes)</h4>
-                            <p class="text-sm text-gray-600">
-                                Using three tiny keyhole openings, the surgeon inserts a slim camera and delicate instruments to remove the appendix. Laparoscopic appendectomy duration is typically 30 to 60 minutes, with minimal scarring and fast discharge.
-                            </p>
-                        </div>
-                        <div class="bg-gray-50 rounded-xl p-5 border border-gray-200">
-                            <h4 class="font-bold text-gray-900 mb-2">Open Appendectomy (45 to 90+ Minutes)</h4>
-                            <p class="text-sm text-gray-600">
-                                Performed through one 5 to 10 cm incision in the lower right abdomen. Open appendectomy time is similar for simple cases, but is often chosen when a ruptured appendix requires thorough abdominal cleaning.
-                            </p>
-                        </div>
-                    </div>
-                    <p>
-                        Most patients feel much calmer once they understand the <a href="/blog/is-laparoscopic-surgery-safe" class="text-scod font-semibold hover:underline">safety of keyhole surgery</a> and why modern laparoscopic techniques keep operating time short.
-                    </p>
-                </section>
-
-                <!-- Section 3 -->
-                <section id="step-by-step-or-timeline" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Step-by-Step Timeline: Prep, Surgery, and Wake-Up</h2>
-                    <p>
-                        Even when the surgeon finishes removing the appendix in 40 minutes, your family will usually wait 2 to 3 hours before seeing you back in your room. That extra time covers essential safety steps before and after the operation:
-                    </p>
-                    <ul class="list-disc list-inside space-y-2 pl-2">
-                        <li>Pre-Op Holding &amp; IV Setup (20 to 30 Minutes): Nurses check vital signs, start intravenous fluids and antibiotics, and confirm your medical history.</li>
-                        <li>Anesthesia Preparation Time (15 to 20 Minutes): Inside the operating theater, the anesthesiologist administers general anesthesia so you sleep comfortably and feel zero pain.</li>
-                        <li>Keyhole Appendix Operation (30 to 60 Minutes): The surgeon gently inflates the belly with harmless gas, identifies the inflamed appendix, seals its base, and removes it safely.</li>
-                        <li>Recovery Room Monitoring (45 to 60 Minutes): After waking up within 10 to 15 minutes, nurses monitor your breathing, blood pressure, and pain comfort before moving you to your hospital bed.</li>
-                    </ul>
-                </section>
-
-                <!-- Section 4 -->
-                <section id="factors-that-affect-time" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Factors That Can Make Appendix Surgery Take Longer</h2>
-                    <p>
-                        While 30 to 60 minutes is standard for an early, uncomplicated appendicitis, certain situations naturally require more careful time in the operating room:
-                    </p>
-                    <ul class="list-disc list-inside space-y-2 pl-2">
-                        <li>Ruptured Appendix Surgery: If the appendix bursts before you reach the operating room, surgery can take 60 to 120 minutes so the surgeon can suction out infected fluid, irrigate the abdomen cleanly, and place a temporary drain if needed.</li>
-                        <li>Unusual Appendix Position: Sometimes the appendix tucks behind the colon (retrocecal position), requiring extra gentle dissection to free it safely.</li>
-                        <li>Prior Abdominal Scar Tissue: Previous surgeries or pelvic infections can leave adhesions that take additional time to clear safely under camera guidance.</li>
-                        <li>Switching from Keyhole to Open Repair: In rare, heavily inflamed cases where visibility is limited, your surgeon may convert to an open incision for maximum safety.</li>
-                    </ul>
-                </section>
-
-                <!-- Section 5 -->
-                <section id="hospital-stay-after-removal" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Hospital Stay After Appendix Removal</h2>
-                    <p>
-                        Your hospital stay after appendix removal depends mostly on whether the appendix was intact or ruptured at the time of surgery. For uncomplicated laparoscopic appendectomy, most patients walk within 4 to 6 hours, sip clear liquids that evening, and go home the very next morning (around 24 hours).
-                    </p>
-                    <p>
-                        If your appendix had ruptured or formed an abscess, you will typically stay in the hospital for 3 to 5 days to receive intravenous antibiotics until fever subsides, white blood cell counts normalize, and normal bowel movements return. You can also plan your finances smoothly ahead of time by <a href="/blog/is-laparoscopic-surgery-covered-by-insurance" class="text-scod font-semibold hover:underline">understanding surgical insurance coverage</a>.
-                    </p>
-                </section>
-
-                <!-- Section 6 -->
-                <section id="appendicitis-recovery-timeline" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Home Recovery Timeline: Week by Week</h2>
-                    <p>
-                        Recovery at home after keyhole appendix surgery is remarkably smooth. Most people follow this simple appendicitis recovery timeline:
-                    </p>
-                    <ul class="list-disc list-inside space-y-2 pl-2">
-                        <li>Days 1 to 3: Mild soreness around tiny keyhole incisions and brief bloating or shoulder stiffness are normal. Simple tips for <a href="/blog/how-to-get-rid-of-co2-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">managing post-operative gas pain</a>—especially short indoor walks—help discomfort fade quickly.</li>
-                        <li>Days 4 to 7: Appetite returns steadily when you follow gentle <a href="/blog/what-to-eat-after-laparoscopic-surgery" class="text-scod font-semibold hover:underline">post-surgery digestive diet guidelines</a>, starting with light soups, khichdi, and soft foods.</li>
-                        <li>Week 1 to 2: Most students and office workers comfortably return to classes or desk jobs around day 7, and drive once off strong pain medicine.</li>
-                        <li>Weeks 2 to 4: Avoid lifting heavy weights over 5 to 10 kilograms or doing core gym exercises for 3 to 4 weeks until deep abdominal layers seal securely.</li>
-                    </ul>
-                </section>
-
-                <!-- Section 7 -->
-                <section id="expert-appendix-care" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Expert Laparoscopic Appendix Care at SCOD Clinic</h2>
-                    <p>
-                        Prompt diagnosis and skilled surgical execution keep appendix surgery short, safe, and virtually scar-free. For patients needing <a href="https://scodclinic.com/services/laparoscopic-surgery" class="text-scod font-semibold hover:underline">Laparoscopic Appendix Surgery in Delhi</a>, SCOD Clinic provides rapid emergency evaluation and precision keyhole appendectomy focused on minimal pain and quick discharge.
-                    </p>
-                    <p>
-                        Led by <a href="https://scodclinic.com/about" class="text-scod font-semibold hover:underline">Dr. Arush Sabharwal</a>, our surgical team combines advanced laparoscopic equipment, attentive anesthesia care, and structured post-operative guidance so you return to normal life smoothly and safely.
-                    </p>
-                </section>
-
-                <!-- Final Thoughts -->
-                <section id="final-thoughts" class="space-y-4">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Final Thoughts</h2>
-                    <p>
-                        Knowing how long appendix surgery takes brings welcome peace of mind during an unexpected medical situation. In most uncomplicated cases, keyhole appendectomy takes just 30 to 60 minutes of actual operating time, followed by a brief overnight hospital stay and a steady return to normal routines within a week.
-                    </p>
-                    <p>
-                        Because an inflamed appendix can worsen rapidly if delayed, seeking medical care at the first signs of persistent lower-right abdominal pain, fever, or nausea is the safest step you can take. Prompt laparoscopic treatment keeps the procedure short, reduces recovery discomfort, and allows you to return home healthy and worry-free.
-                    </p>
-                </section>
-
-                <!-- Author Bio Box -->
-                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-200 shadow-sm flex flex-col md:flex-row gap-6 items-center my-10">
-                    <img src="/assets/scod/dr-arush-final-image.png" alt="Dr. Arush Sabharwal" class="w-24 h-24 rounded-full object-cover shadow-md border-2 border-scod shrink-0">
-                    <div class="space-y-2 text-center md:text-left">
-                        <div class="flex flex-col md:flex-row md:items-center gap-2">
-                            <h4 class="text-lg font-bold text-gray-900">Dr. Arush Sabharwal</h4>
-                            <span class="text-xs font-semibold bg-blue-100 text-scod px-2.5 py-0.5 rounded-full inline-block">Bariatric &amp; Metabolic Surgeon</span>
-                        </div>
-                        <p class="text-xs text-gray-500 font-medium">MBBS, MS, Fellowship in Bariatric &amp; Advanced Laparoscopic Surgery | Founder, SCOD Clinic</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Dr. Arush Sabharwal is an internationally recognized expert in laparoscopic and metabolic surgery in Delhi with over two decades of surgical experience, dedicated to treating appendicitis, hernias, gallbladder disease, and obesity through minimally invasive care.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQs Section -->
-                <section id="frequently-asked-questions" class="space-y-6 pt-6">
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Frequently Asked Questions</h2>
-                    <p class="text-gray-600 text-sm md:text-base">
-                        Here are clear answers to the most common questions patients ask about appendix surgery duration, hospital stay, and recovery:
-                    </p>
-
+                <div id="frequently-asked-questions" class="mt-14 pt-8 border-t border-gray-200">
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6">Frequently Asked Questions</h2>
                     <div class="space-y-4">
-                        <!-- FAQ 1 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">How long does appendix surgery take on average?</span>
+                                <span class="pr-4">How long does appendix surgery take?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                A standard uncomplicated laparoscopic appendectomy usually takes 30 to 60 minutes of actual surgical time. When you include anesthesia preparation and waking up in the recovery room, expect to be away from your family for about 2 to 3 hours.
+                                The operation usually takes about 30 to 60 minutes. With preparation, anesthesia and recovery, the family may wait about 2 to 3 hours.
                             </div>
                         </details>
-
-                        <!-- FAQ 2 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">How long does open appendix surgery take compared to laparoscopic surgery?</span>
+                                <span class="pr-4">How long does surgery take for a burst appendix?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                Both uncomplicated laparoscopic and open appendectomies typically take 30 to 60 minutes. However, open surgery is often used when an appendix has burst, which can extend operating time to 60 to 90 minutes or more because the abdomen must be cleaned thoroughly.
+                                Often about 1 to 2 hours, because infected fluid has to be cleaned out. The time varies with how far the infection has spread.
                             </div>
                         </details>
-
-                        <!-- FAQ 3 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">How long does surgery take if the appendix has ruptured?</span>
+                                <span class="pr-4">How long does appendix surgery take in adults?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                If the appendix has perforated or ruptured, surgery typically takes 60 to 120 minutes. The surgeon needs extra time to wash out infected fluid, check surrounding tissues, and sometimes place a temporary surgical drain.
+                                It is usually about 30 to 60 minutes for simple appendicitis. Earlier belly surgery, severe infection or a hard-to-reach appendix can make it longer.
                             </div>
                         </details>
-
-                        <!-- FAQ 4 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">How many days do you stay in the hospital after appendix removal?</span>
+                                <span class="pr-4">How many days do you stay in hospital after appendix removal?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                After an uncomplicated laparoscopic appendix operation, most patients stay 24 hours (one night) or sometimes go home the same day. If the appendix burst before surgery, a 3 to 5 day hospital stay for intravenous antibiotics is common.
+                                Many people go home the next day after keyhole surgery for simple appendicitis. After open surgery or a burst appendix, the stay is usually several days.
                             </div>
                         </details>
-
-                        <!-- FAQ 5 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">How long does it take to wake up from anesthesia after appendectomy?</span>
+                                <span class="pr-4">When can I go back to work or school?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                You usually wake up within 10 to 15 minutes after the surgery finishes, and spend 45 to 60 minutes in the recovery room while nurses monitor your vitals and comfort before moving you back to your room.
+                                Many people return to light work or school within 1 to 2 weeks after keyhole surgery. Heavy work and sport need longer, so ask your surgeon.
                             </div>
                         </details>
-
-                        <!-- FAQ 6 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">When can I return to work or school after appendix surgery?</span>
+                                <span class="pr-4">Is appendix surgery painful?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                Most patients return to school or desk work within 1 week after laparoscopic appendectomy. Jobs requiring heavy lifting or strenuous physical activity usually need 2 to 4 weeks of healing.
+                                You are asleep during the operation. The cuts are usually sore for some days and pain medicine helps. Shoulder pain from the gas used in keyhole surgery can also happen for a day or two.
                             </div>
                         </details>
-
-                        <!-- FAQ 7 -->
                         <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
                             <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">Is appendix surgery painful afterward?</span>
+                                <span class="pr-4">Can you live a normal life without an appendix?</span>
                                 <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </summary>
                             <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                Pain is usually mild to moderate after keyhole surgery and is well controlled with oral pain relievers. Temporary shoulder or upper belly discomfort from surgical gas is common for 1 to 2 days.
-                            </div>
-                        </details>
-
-                        <!-- FAQ 8 -->
-                        <details class="group bg-white rounded-2xl border border-gray-200 p-5 md:p-6 transition-all duration-200 shadow-sm hover:border-gray-300 [&_summary::-webkit-details-marker]:hidden">
-                            <summary class="flex items-center justify-between cursor-pointer list-none select-none text-gray-900 font-bold text-base md:text-lg">
-                                <span class="pr-4">Can you live a completely normal life without an appendix?</span>
-                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-300 group-open:rotate-180 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </summary>
-                            <div class="mt-4 pt-4 border-t border-gray-100 text-gray-600 text-sm md:text-base leading-relaxed">
-                                Yes. Removing an inflamed appendix has no negative effect on digestion, immunity, or long-term health. Once healed, you can eat your normal diet and exercise without restrictions.
+                                Yes. People digest food normally and live normally after the appendix is removed.
                             </div>
                         </details>
                     </div>
-                </section>
+                </div>
 
-                <!-- Post Navigation -->
                 <nav class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-12 pt-8 border-t border-gray-200">
                     <a href="/blog/" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm">
                         <i data-feather="arrow-left" class="w-4 h-4"></i>
                         Back to All Blogs
                     </a>
                     <a href="/blog/can-i-smoke-after-gallbladder-surgery" class="flex items-center gap-2 text-gray-700 hover:text-scod font-semibold text-sm text-right">
-                        Next: Can I Smoke After Gallbladder Surgery? {Complete Guide}
+                        Next: Can I Smoke After Gallbladder Surgery? 
                         <i data-feather="arrow-right" class="w-4 h-4"></i>
                     </a>
                 </nav>
-
             </div>
         </article>
     </main>
